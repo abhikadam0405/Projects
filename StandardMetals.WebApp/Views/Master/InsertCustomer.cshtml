@@ -1,0 +1,312 @@
+﻿
+@model StandardMetals.MODEL.CustomerMasterModel
+@{
+    ViewBag.Title = "InsertCustomer";
+}
+@Scripts.Render("~/bundles/jqueryval")
+<div class="modal-body form-group-sm">
+    @if (ViewBag.ErrorMessage != null)
+    {
+        <div class="alert alert-danger">@ViewBag.ErrorMessage</div>
+    }
+    <div class="box-body">
+        @using (Html.BeginForm("SaveCustomer", "Master", FormMethod.Post, new { id = "frmSaveCustomer" }))
+        {
+            @Html.AntiForgeryToken()
+            @Html.HiddenFor(m => m.Id)
+            @Html.HiddenFor(m => m.ItemRowsJson, new { id = "ItemRowsJson" })
+
+            <table class="table-condensed table-hover table-responsive" width="100%">
+                <tr>
+                    <th width="15%">@Html.LabelFor(m => m.CustCode, "Customer Code")</th>
+                    <td width="35%">@Html.TextBoxFor(m => m.CustCode, new { @class = "form-control", placeholder = "Customer Code", @readonly = "readonly" }) @Html.ValidationMessageFor(m => m.CustCode, "", new { @class = "text-danger" })</td>
+                    <th width="15%">@Html.LabelFor(m => m.CustName, "Customer Name")</th>
+                    <td width="35%">@Html.TextBoxFor(m => m.CustName, new { @class = "form-control", placeholder = "Customer Name" }) @Html.ValidationMessageFor(m => m.CustName, "", new { @class = "text-danger" })</td>
+                </tr>
+                <tr>
+                    <th>@Html.LabelFor(m => m.ContactPerson)</th>
+                    <td>@Html.TextBoxFor(m => m.ContactPerson, new { @class = "form-control", placeholder = "Contact Person" }) @Html.ValidationMessageFor(m => m.ContactPerson, "", new { @class = "text-danger" })</td>
+                    <th>@Html.LabelFor(m => m.Branch)</th>
+                    <td>@Html.TextBoxFor(m => m.Branch, new { @class = "form-control", placeholder = "Branch" }) @Html.ValidationMessageFor(m => m.Branch, "", new { @class = "text-danger" })</td>
+                </tr>
+                <tr>
+                    <th>@Html.LabelFor(m => m.Address1, "Address 1")</th>
+                    <td>@Html.TextBoxFor(m => m.Address1, new { @class = "form-control", placeholder = "Address 1" }) @Html.ValidationMessageFor(m => m.Address1, "", new { @class = "text-danger" })</td>
+                    <th>@Html.LabelFor(m => m.Address2, "Address 2")</th>
+                    <td>@Html.TextBoxFor(m => m.Address2, new { @class = "form-control", placeholder = "Address 2" }) @Html.ValidationMessageFor(m => m.Address2, "", new { @class = "text-danger" })</td>
+                </tr>
+                <tr>
+                    <th>@Html.LabelFor(m => m.Country, "Country")</th>
+                    <td>
+                        @Html.DropDownListFor(m => m.CountryId, new SelectList(ViewBag.BindCountry, "CountryId", "Country", Model.CountryId), "Select Country", new { @class = "form-control", id = "CountryId" })
+                        @Html.ValidationMessageFor(m => m.CountryId, "", new { @class = "text-danger" })
+                    </td>
+                    <th>@Html.LabelFor(m => m.State, "State")</th>
+                    <td>
+                        @Html.DropDownListFor(m => m.StateId, new SelectList(ViewBag.BindState, "StateId", "State", Model.StateId), "--Select State--", new { @class = "form-control", id = "StateId" })
+                        @Html.ValidationMessageFor(m => m.StateId, "", new { @class = "text-danger" })
+                    </td>
+                </tr>
+                <tr>
+                    <th>@Html.LabelFor(m => m.CityId, "City")</th>
+                    <td>
+                        @Html.DropDownListFor(m => m.CityId, new SelectList(ViewBag.BindCity, "CityId", "City", Model.CityId), "--Select City--", new { @class = "form-control", id = "CityId" })
+                        @Html.ValidationMessageFor(m => m.CityId, "", new { @class = "text-danger" })
+                    </td>
+                    <th>@Html.LabelFor(m => m.PinCode)</th>
+                    <td>@Html.TextBoxFor(m => m.PinCode, new { @class = "form-control", placeholder = "Pin Code" }) @Html.ValidationMessageFor(m => m.PinCode, "", new { @class = "text-danger" })</td>
+                </tr>
+                <tr>
+                    <th>@Html.LabelFor(m => m.EmailID, "Email ID")</th>
+                    <td>@Html.TextBoxFor(m => m.EmailID, new { @class = "form-control", placeholder = "Email ID" }) @Html.ValidationMessageFor(m => m.EmailID, "", new { @class = "text-danger" })</td>
+                    <th>@Html.LabelFor(m => m.Mobile)</th>
+                    <td>@Html.TextBoxFor(m => m.Mobile, new { @class = "form-control", placeholder = "Mobile" }) @Html.ValidationMessageFor(m => m.Mobile, "", new { @class = "text-danger" })</td>
+                </tr>
+                <tr>
+                    <th>@Html.LabelFor(m => m.Telephone)</th>
+                    <td>@Html.TextBoxFor(m => m.Telephone, new { @class = "form-control", placeholder = "Telephone" })</td>
+                    <th>@Html.LabelFor(m => m.Fax)</th>
+                    <td>@Html.TextBoxFor(m => m.Fax, new { @class = "form-control", placeholder = "Fax" })</td>
+                </tr>
+                <tr>
+                    <th>@Html.LabelFor(m => m.Website)</th>
+                    <td>@Html.TextBoxFor(m => m.Website, new { @class = "form-control", placeholder = "Website" })</td>
+                    <th>@Html.LabelFor(m => m.GSTIN)</th>
+                    <td>@Html.TextBoxFor(m => m.GSTIN, new { @class = "form-control", placeholder = "GSTIN" })</td>
+                </tr>
+                <tr>
+                    <th>@Html.LabelFor(m => m.Remarks)</th>
+                    <td colspan="3">@Html.TextAreaFor(m => m.Remarks, new { @class = "form-control", rows = "2", placeholder = "Remarks" })</td>
+                </tr>
+                <!-- CUSTOMER VS ITEM MAPPING -->
+                <tr>
+                    <th colspan="4"><h4>Customer vs Item Mapping</h4></th>
+                </tr>
+                <tr>
+                    <th>Item Code</th>
+                    <td>
+                        <select id="SelectedItemCode" class="form-control">
+                            <option value="">-- Select Item Code --</option>
+                            @if (ViewBag.ItemList != null)
+                            {
+                                foreach (var item in ViewBag.ItemList)
+                                {
+                                    <option value="@item.Id">@item.ItemCode</option>
+                                }
+                            }
+                        </select>
+                    </td>
+                    <th>Item Name</th>
+                    <td>
+                        <select id="SelectedItemName" class="form-control">
+                            <option value="">-- Select Item Name --</option>
+                            @if (ViewBag.ItemList != null)
+                            {
+                                foreach (var item in ViewBag.ItemList)
+                                {
+                                    <option value="@item.Id">@item.ItemName</option>
+                                }
+                            }
+                        </select>
+                    </td>
+                </tr>
+                <tr>
+                    <td colspan="4" class="text-center">
+                        <button type="button" id="btnAddCustomerItem" class="btn btn-primary">Add Item</button>
+                    </td>
+                </tr>
+                <tr>
+                    <td colspan="4">
+                        <table class="table table-bordered table-hover" id="customerItemTable">
+                            <thead>
+                                <tr>
+                                    <th>Item Code</th>
+                                    <th>Item Name</th>
+                                    <th>Action</th>
+                                </tr>
+                            </thead>
+                            <tbody id="customerItemTableBody">
+                                <tr><td colspan="3" class="text-center">No item added</td></tr>
+                            </tbody>
+                        </table>
+                    </td>
+                </tr>
+                <!-- BUTTONS -->
+                <tr>
+                    <td colspan="4" class="text-center" style="padding-top:20px;">
+                        <button type="submit" class="btn btn-success"><i class="fa fa-save"></i> Save Customer</button>
+                        <button type="button" class="btn btn-default" data-dismiss="modal">Close</button>
+                    </td>
+                </tr>
+            </table>
+        }
+    </div>
+</div>
+<script>
+$(document).ready(function () {
+
+    var formSelector = "#frmSaveCustomer";
+    var itemRows = [];
+
+    try {
+        itemRows = JSON.parse($("#ItemRowsJson").val() || "[]");
+    } catch (e) {
+        itemRows = [];
+    }
+
+    var form = $(formSelector);
+    form.removeData("validator");
+    form.removeData("unobtrusiveValidation");
+    $.validator.unobtrusive.parse(form);
+
+    // COUNTRY CHANGE
+    $(document).off("change.customerCountry", "#CountryId").on("change.customerCountry", "#CountryId", function () {
+
+        var countryId = $(this).val();
+
+        $("#StateId").empty().append('<option value="">--Select State--</option>');
+        $("#CityId").empty().append('<option value="">--Select City--</option>');
+
+        if (countryId) {
+            $.getJSON('@Url.Action("GetCustomerStates", "Master")', { CountryId: countryId }, function (data) {
+                $.each(data, function (i, item) {
+                    $("#StateId").append($("<option></option>").val(item.Value).text(item.Text));
+                });
+            });
+        }
+    });
+
+    // STATE CHANGE
+    $(document).off("change.customerState", "#StateId").on("change.customerState", "#StateId", function () {
+
+        var stateId = $(this).val();
+
+        $("#CityId").empty().append('<option value="">--Select City--</option>');
+
+        if (stateId) {
+            $.getJSON('@Url.Action("GetCustomerCities", "Master")', { StateId: stateId }, function (data) {
+                $.each(data, function (i, item) {
+                    $("#CityId").append($("<option></option>").val(item.Value).text(item.Text));
+                });
+            });
+        }
+    });
+
+    // ITEM CODE CHANGE
+    $(document).off("change.customerItemCode", "#SelectedItemCode").on("change.customerItemCode", "#SelectedItemCode", function () {
+        $("#SelectedItemName").val($(this).val());
+    });
+
+    // ITEM NAME CHANGE
+    $(document).off("change.customerItemName", "#SelectedItemName").on("change.customerItemName", "#SelectedItemName", function () {
+        $("#SelectedItemCode").val($(this).val());
+    });
+
+    // ADD ITEM
+    $(document).off("click.customerAddItem", "#btnAddCustomerItem").on("click.customerAddItem", "#btnAddCustomerItem", function () {
+
+        var itemId = $("#SelectedItemCode").val();
+
+        if (!itemId) {
+            alert("Please select an Item Code.");
+            return;
+        }
+
+        var itemCode = $("#SelectedItemCode option:selected").text();
+        var itemName = $("#SelectedItemName option:selected").text();
+
+        var exists = itemRows.some(function (x) {
+            return parseInt(x.ItemId) === parseInt(itemId);
+        });
+
+        if (exists) {
+            alert("This item is already added.");
+            return;
+        }
+
+        itemRows.push({
+            ItemId: parseInt(itemId),
+            ItemCode: itemCode,
+            ItemName: itemName
+        });
+
+        renderCustomerItems();
+
+        $("#SelectedItemCode").val("");
+        $("#SelectedItemName").val("");
+    });
+
+    // DISPLAY ITEM GRID
+    function renderCustomerItems() {
+
+        var tbody = $("#customerItemTableBody");
+        tbody.empty();
+
+        if (itemRows.length === 0) {
+            tbody.append('<tr><td colspan="3" class="text-center">No item added</td></tr>');
+        } else {
+            $.each(itemRows, function (index, item) {
+
+                var tr = $("<tr></tr>");
+                tr.append($("<td></td>").text(item.ItemCode));
+                tr.append($("<td></td>").text(item.ItemName));
+
+                var removeButton = $("<button></button>")
+                    .attr("type", "button")
+                    .addClass("btn btn-danger btn-sm")
+                    .text("Remove");
+
+                removeButton.on("click", function () {
+                    itemRows.splice(index, 1);
+                    renderCustomerItems();
+                });
+
+                tr.append($("<td></td>").append(removeButton));
+                tbody.append(tr);
+            });
+        }
+
+        $("#ItemRowsJson").val(JSON.stringify(itemRows));
+    }
+
+    renderCustomerItems();
+
+    // AJAX SAVE CUSTOMER
+    $(document).off("submit.customerSave", formSelector).on("submit.customerSave", formSelector, function (e) {
+
+        e.preventDefault();
+
+        var form = $(this);
+
+        $.validator.unobtrusive.parse(form);
+
+        if (!form.valid()) {
+            return false;
+        }
+
+        $("#ItemRowsJson").val(JSON.stringify(itemRows));
+
+        $.ajax({
+            url: form.attr("action"),
+            type: "POST",
+            data: form.serialize(),
+            success: function (response) {
+
+                if (response.success) {
+                    alert("Customer saved successfully!");
+                    window.location.href = response.redirectUrl;
+                } else {
+                    alert(response.message || "Please check customer details.");
+                }
+            },
+            error: function (xhr) {
+                console.log(xhr.responseText);
+                alert("Error while saving customer.");
+            }
+        });
+
+        return false;
+    });
+
+});
+</script>

@@ -1,0 +1,150 @@
+﻿@model StandardMetals.MODEL.ItemMaster_MODEL_27March
+
+@using (Html.BeginForm("UpdateItem", "Master",
+    FormMethod.Post, new { id = "editItemForm" }))
+{
+    @Html.AntiForgeryToken()
+    @Html.HiddenFor(m => m.Id)
+
+    <div id="editError" class="alert alert-danger" style="display:none;"></div>
+    <div class="row">
+
+        <div class="col-md-6">
+            <label>Item Code</label>
+            @Html.TextBoxFor(m => m.ItemCode,new { @class = "form-control",@readonly="readonly" })
+        </div>
+
+        <div class="col-md-6">
+            <label>Item Name</label>
+            @Html.TextBoxFor(m => m.ItemName,new { @class = "form-control" })
+        </div>
+
+        <div class="col-md-6">
+            <label>Manufacturer</label>
+            @Html.DropDownListFor(m => m.ManufacturerId,
+                new SelectList(
+                    ViewBag.ManufacturerList,
+                    "ManufacturerId",
+                    "ManufacturerName",
+                    Model.ManufacturerId),
+                "-- Select Manufacturer --",
+                new { @class = "form-control" })
+        </div>
+
+        <div class="col-md-6">
+            <label>Material</label>
+            @Html.TextBoxFor(m => m.Material,
+                new { @class = "form-control" })
+        </div>
+
+        <div class="col-md-6">
+            <label>Category</label>
+            @Html.DropDownListFor(m => m.ItemCategeryId,
+                new SelectList(
+                    ViewBag.BindingCategory,
+                    "CategoryId",
+                    "CategoryName",
+                    Model.ItemCategeryId),
+                "-- Select Category --",
+                new
+                {
+                    @class = "form-control",
+                    id = "EditCategoryId"
+                })
+        </div>
+
+        <div class="col-md-6">
+            <label>Subcategory</label>
+            @Html.DropDownListFor(m => m.ItemSubCatogoryId,
+                new SelectList(
+                    ViewBag.BindingSubCategory,
+                    "SubCategoryId",
+                    "SubCategoryName",
+                    Model.ItemSubCatogoryId),
+                "-- Select Subcategory --",
+                new
+                {
+                    @class = "form-control",
+                    id = "EditSubCategoryId"
+                })
+        </div>
+
+        <div class="col-md-6">
+            <label>Colour</label>
+            @Html.DropDownListFor(m => m.ColourId,
+                new SelectList(
+                    ViewBag.BindingColour,
+                    "ColourId",
+                    "ColourName",
+                    Model.ColourId),
+                "-- Select Colour --",
+                new { @class = "form-control" })
+        </div>
+
+        <div class="col-md-6">
+            <label>Unit</label>
+            @Html.DropDownListFor(m => m.UOMId,
+                new SelectList(
+                    ViewBag.BindUOM,
+                    "UOMId",
+                    "UOMName",
+                    Model.UOMId),
+                "-- Select Unit --",
+                new { @class = "form-control" })
+        </div>
+
+        <div class="col-md-6">
+            <label>HSN Code</label>
+            @Html.TextBoxFor(m => m.HSNCODE,
+                new { @class = "form-control" })
+        </div>
+
+        <div class="col-md-6">
+            <label>GST Rate</label>
+            @Html.TextBoxFor(m => m.GSTRate,
+                new
+                {
+                    @class = "form-control",
+                    type = "number",
+                    step = "any"
+                })
+        </div>
+
+        <div class="col-md-6">
+            <label>Purchase Cost</label>
+            @Html.TextBoxFor(m => m.PurchaseCost,
+                new
+                {
+                    @class = "form-control",
+                    type = "number",
+                    step = "any"
+                })
+        </div>
+
+        <div class="col-md-6">
+            <label>Selling Price</label>
+            @Html.TextBoxFor(m => m.SellingPrice,
+                new
+                {
+                    @class = "form-control",
+                    type = "number",
+                    step = "any"
+                })
+        </div>
+
+    </div>
+
+    <hr />
+
+    <button type="submit"
+            class="btn btn-primary"
+            id="btnUpdateItem">
+        Update
+    </button>
+
+    <button type="button"
+            class="btn btn-default"
+            data-dismiss="modal">
+        Cancel
+    </button>
+}

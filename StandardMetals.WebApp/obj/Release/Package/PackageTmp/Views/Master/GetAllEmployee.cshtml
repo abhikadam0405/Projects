@@ -1,0 +1,312 @@
+﻿@model IEnumerable<StandardMetals.MODEL.EmployeeMasterModel>
+@{
+    ViewBag.Title = "GetAllEmployee";
+    Layout = "~/Views/Shared/_Layout.cshtml";
+
+    var grid = new WebGrid(source: Model, canPage: true, rowsPerPage: 5, canSort: false);
+}
+<br />
+<div class="row" style="margin-bottom:15px;">
+    <div class="col-md-8 col-sm-12">
+        <button type="button" class="btn btn-primary" id="btnAddEmployee">
+            <i class="fa fa-plus"></i> Add Employee
+        </button>
+        <button type="button" class="btn btn-success" id="btnExportEmployee">
+            <i class="fa fa-file-excel-o"></i> Export Excel
+        </button>
+        <button type="button" class="btn btn-primary" id="btnPrintEmployee">
+            <i class="fa fa-print"></i> Print
+        </button>
+    </div>
+    <div class="col-md-4 col-sm-12">
+        <div class="input-group" style="max-width:300px;margin-left:auto;">
+            <input type="text"
+                   id="txtEmployeeSearch"
+                   class="form-control"
+                   placeholder="Search employees..."
+                   value="@ViewBag.SearchText" />
+            <span class="input-group-btn">
+                <button type="button" class="btn btn-primary" id="btnEmployeeSearch">
+                    <i class="fa fa-search"></i>
+                </button>
+            </span>
+        </div>
+    </div>
+</div>
+
+<section id="Bdy">
+    <div class="row">
+        <div class="col-lg-12 col-md-12 col-sm-12 col-xs-12">
+            <div class="box box-info">
+                <div class="box-header with-border">
+                    <h3 class="box-title">Employee List</h3>
+                    <div class="box-tools pull-right">
+                        <button type="button" class="btn btn-box-tool" data-widget="collapse">
+                            <i class="fa fa-minus"></i>
+                        </button>
+                    </div>
+                </div>
+                <div class="box-body">
+                    <div class="table-responsive">
+                        <table id="employeeMasterTable"
+                               class="table table-bordered table-striped table-hover">
+                            <thead>
+                                <tr style="background-color:aliceblue;">
+                                    <th>Employee Code</th>
+                                    <th>Employee Name</th>
+                                    <th>Mobile No</th>
+                                    <th>Contact No</th>
+                                    <th>Email</th>
+                                    <th>Date of Birth</th>
+                                    <th>Gender</th>
+                                    <th>Blood Group</th>
+                                    <th>Department</th>
+                                    <th>Designation</th>
+                                    <th>Qualification</th>
+                                    <th>Category</th>
+                                    <th>Date of Joining</th>
+                                    <th>CTC</th>
+                                    <th>Gross Amount</th>
+                                    <th style="min-width:90px;">Action</th>
+                                </tr>
+                            </thead>
+                            <tbody>
+                                @foreach (var row in grid.Rows)
+                                {
+                                    var item = (StandardMetals.MODEL.EmployeeMasterModel)row.Value;
+
+                                    <tr>
+                                        <td>@item.EmpCode</td>
+                                        <td>
+                                            @item.FirstName
+                                            @item.MiddleName
+                                            @item.LastName
+                                        </td>
+                                        <td>@item.MobileNo</td>
+                                        <td>@item.ContactNo</td>
+                                        <td>@item.EmailId</td>
+                                        <td>
+                                            @(item.DOB.HasValue ? item.DOB.Value.ToString("dd-MM-yyyy") : "")
+                                        </td>
+                                        <td>@item.GenderName</td>
+                                        <td>@item.BloodGroupName</td>
+                                        <td>@item.DepartmentName</td>
+                                        <td>@item.DesignationName</td>
+                                        <td>@item.QualificationName</td>
+                                        <td>@item.CategoryName</td>
+                                        <td>
+                                            @(item.DateofJoin.HasValue ? item.DateofJoin.Value.ToString("dd-MM-yyyy") : "")
+                                        </td>
+                                        <td>@item.CTC</td>
+                                        <td>@item.GrossAmount</td>
+                                        <td style="white-space:nowrap;">
+                                            <button type="button"
+                                                    class="btn btn-success btn-sm btnEditEmployee"
+                                                    data-id="@item.ESrNo">
+                                                Edit
+                                            </button>
+                                        </td>
+                                    </tr>
+                                }
+                            </tbody>
+                        </table>
+                    </div>
+
+                    <!-- CUSTOM PAGINATION -->
+                    @if (grid.PageCount > 0)
+                    {
+                        <div class="custom-pagination">
+                            <a href="@grid.GetPageUrl(0)" class="btn btn-default">
+                                First
+                            </a>
+                            <a href="@grid.GetPageUrl(Math.Max(0, grid.PageIndex - 1))"
+                               class="btn btn-default">
+                                Previous
+                            </a>
+                            @{
+                                int totalPages = grid.PageCount;
+                                int currentPage = grid.PageIndex;
+
+                                int startPage = Math.Max(0, currentPage - 2);
+                                int endPage = Math.Min(totalPages - 1, currentPage + 2);
+                            }
+                            @if (startPage > 0)
+                            {
+                                <a href="@grid.GetPageUrl(0)" class="btn btn-default">1</a>
+
+                                if (startPage > 1)
+                                {
+                                    <span>...</span>
+                                }
+                            }
+                            @for (int i = startPage; i <= endPage; i++)
+                            {
+                                <a href="@grid.GetPageUrl(i)"
+                                   class="btn @(i == currentPage ? "btn-success" : "btn-default")">
+                                    @(i + 1)
+                                </a>
+                            }
+                            @if (endPage < totalPages - 1)
+                            {
+                                if (endPage < totalPages - 2)
+                                {
+                                    <span>...</span>
+                                }
+
+                                <a href="@grid.GetPageUrl(totalPages - 1)"
+                                   class="btn btn-default">
+                                    @totalPages
+                                </a>
+                            }
+                            <a href="@grid.GetPageUrl(Math.Min(totalPages - 1, currentPage + 1))"
+                               class="btn btn-default">
+                                Next
+                            </a>
+                            <a href="@grid.GetPageUrl(totalPages - 1)" class="btn btn-default">
+                                Last
+                            </a>
+                        </div>
+                    }
+                </div>
+            </div>
+        </div>
+    </div>
+</section>
+
+<!-- EMPLOYEE MODAL -->
+<div class="modal fade" id="EmployeeModal" tabindex="-1" role="dialog">
+    <div class="modal-dialog modal-lg" role="document">
+        <div class="modal-content">
+            <div class="modal-header">
+                <button type="button" class="close" data-dismiss="modal">
+                    <span>&times;</span>
+                </button>
+                <h4 class="modal-title" id="EmployeeModalTitle"></h4>
+            </div>
+            <div class="modal-body" id="EmployeeModalBody">
+                <p>Loading...</p>
+            </div>
+        </div>
+    </div>
+</div>
+
+<script>
+
+    $(document).ready(function () {
+
+        // ADD EMPLOYEE
+        $("#btnAddEmployee").click(function () {
+
+            $("#EmployeeModalTitle").text("Add Employee");
+
+            $("#EmployeeModal").modal("show");
+
+            $("#EmployeeModalBody").load(
+                '@Url.Action("InsertEmployee", "Master")'
+            );
+
+        });
+
+
+        // EDIT EMPLOYEE
+        $(document).on("click", ".btnEditEmployee", function () {
+
+            var id = $(this).data("id");
+
+            $("#EmployeeModalTitle").text("Edit Employee");
+
+            $("#EmployeeModalBody").html("<p>Loading employee details...</p>");
+
+            $("#EmployeeModal").modal("show");
+
+            $("#EmployeeModalBody").load(
+                '@Url.Action("EditEmployeePartial", "Master")?id=' + id
+            );
+
+        });
+
+
+        // SEARCH EMPLOYEE
+        $("#btnEmployeeSearch").click(function () {
+
+            var searchText = $("#txtEmployeeSearch").val();
+
+            window.location.href =
+                '@Url.Action("GetAllEmployee", "Master")' +
+                '?searchText=' + encodeURIComponent(searchText);
+
+        });
+
+
+        // SEARCH ON ENTER
+        $("#txtEmployeeSearch").keypress(function (e) {
+
+            if (e.which == 13) {
+                $("#btnEmployeeSearch").click();
+            }
+
+        });
+
+
+        // EXPORT EMPLOYEES
+        $("#btnExportEmployee").click(function () {
+
+            var searchText = $("#txtEmployeeSearch").val();
+
+            window.location.href =
+                '@Url.Action("ExportEmployeeToExcel", "Master")' +
+                '?searchText=' + encodeURIComponent(searchText);
+
+        });
+
+
+        // PRINT
+        $("#btnPrintEmployee").click(function () {
+            window.print();
+        });
+
+    });
+
+</script>
+
+<style>
+
+
+    .custom-pagination {
+        display: flex;
+        justify-content: center;
+        align-items: center;
+        flex-wrap: wrap;
+        gap: 5px;
+        margin: 20px 0;
+    }
+
+    @@media print {
+
+        body * {
+            visibility: hidden;
+        }
+
+        #employeeMasterTable,
+        #employeeMasterTable * {
+            visibility: visible;
+        }
+
+        #employeeMasterTable {
+            position: absolute;
+            left: 0;
+            top: 0;
+            width: 100%;
+        }
+
+            #employeeMasterTable th:last-child,
+            #employeeMasterTable td:last-child {
+                display: none !important;
+            }
+
+        @@page {
+            size: landscape;
+            margin: 10mm;
+        }
+    }
+</style>

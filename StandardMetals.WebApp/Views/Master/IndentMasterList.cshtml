@@ -1,0 +1,359 @@
+﻿
+@model IEnumerable<StandardMetals.MODEL.IndentListModel>
+@{
+    ViewBag.Title = "IndentMasterList";
+    Layout = "~/Views/Shared/_Layout.cshtml";
+    var grid = new WebGrid(source: Model, canPage: true, rowsPerPage: 5, canSort: false, pageFieldName: "page");
+}
+@if (TempData["SuccessMessage"] != null)
+{
+    <div class="alert alert-success">@TempData["SuccessMessage"]</div>
+}
+<br />
+<div class="row" style="margin-bottom:15px;">
+    <div class="col-md-8">
+        <button type="button" class="btn btn-primary" id="btnAddIndent">
+            <i class="fa fa-plus"></i> Create New Indent
+        </button>
+        <button type="button" class="btn btn-success" id="btnExportIndent">
+            <i class="fa fa-file-excel-o"></i> Export Excel
+        </button>
+        <button type="button" class="btn btn-danger" id="btnExportPdf">
+            <i class="fa fa-file-pdf-o"></i> Export PDF
+        </button>
+    </div>
+    <div class="col-md-4">
+        @using (Html.BeginForm("IndentMasterList", "Master", FormMethod.Get, new { id = "frmIndentSearch" }))
+        {
+            <div class="input-group">
+                <input type="text" name="searchText" id="txtIndentSearch"
+                       class="form-control"
+                       placeholder="Search Indent..."
+                       value="@(ViewBag.SearchText ?? "")" />
+                <span class="input-group-btn">
+                    <button type="submit" class="btn btn-primary">
+                        <i class="fa fa-search"></i>
+                    </button>
+                </span>
+            </div>
+        }
+    </div>
+</div>
+<section id="Bdy">
+    <div class="row">
+        <div class="col-lg-12">
+            <div class="box box-info">
+                <div class="box-header with-border">
+                    <h3 class="box-title">Indent Master List</h3>
+                </div>
+                <div class="box-body">
+                    <div class="table-responsive">
+                        <table class="table table-bordered table-striped table-hover">
+                            <thead>
+                                <tr style="background-color:aliceblue;">
+                                    <th>Indent No</th>
+                                    <th>Date</th>
+                                    <th>Time</th>
+                                    <th>Indent Type</th>
+                                    <th>Department</th>
+                                    <th>Purpose</th>
+                                    <th>Required Date</th>
+                                    <th>Created By</th>
+                                    <th>Action</th>
+                                    <th>Remark</th>
+                                    <th>Status</th>
+                                </tr>
+                            </thead>
+                            <tbody>
+                                @if (grid.Rows.Count > 0)
+                                {
+                                    foreach (var row in grid.Rows)
+                                    {
+                                        var item = (StandardMetals.MODEL.IndentListModel)row.Value;
+                                        <tr class="indent-master-row" data-id="@item.IndentId">
+                                            <td>
+                                                <a href="javascript:void(0)"class="btnViewIndent"data-id="@item.IndentId">
+                                                    @item.IndentNoAutoGen
+                                                </a>
+                                            </td>
+                                            <td>@(item.IndentDate.HasValue ? item.IndentDate.Value.ToString("dd-MM-yyyy") : "")</td>
+                                            <td>@item.IndentTime</td>
+                                            <td>@item.IndentType</td>
+                                            <td>@item.DepartmentName</td>
+                                            <td>@item.Purpose</td>
+                                            <td>@(item.RequiredDate.HasValue ? item.RequiredDate.Value.ToString("dd-MM-yyyy") : "")</td>
+                                            <td>@item.CreatedBy</td>
+                                            <td>
+                                                @if (item.StoredApproved == true)
+                                                {
+                                                    <span class="label label-success">Approved</span>
+                                                }
+                                                else
+                                                {
+                                                    <span class="label label-warning">Pending</span>
+                                                }
+                                            </td>
+                                            <td>@item.Remark</td>
+                                            <td>
+                                                <button type="button"
+                                                        class="btn btn-info btn-sm btnViewIndent"
+                                                        data-id="@item.IndentId">
+                                                    View
+                                                </button>
+                                                <button type="button"
+                                                        class="btn btn-primary btn-sm btnEditIndent"
+                                                        data-id="@item.IndentId">
+                                                    <i class="fa fa-edit"></i> Edit
+                                                </button>
+                                            </td>
+                                        </tr>
+
+                                        @*<tr>
+                    <td>
+                        <a href="@Url.Action("IndentDetails", "Master", new { indentId = item.IndentId })">
+                            @item.IndentNoAutoGen
+                        </a>
+                    </td>
+                    <td>@(item.IndentDate.HasValue ? item.IndentDate.Value.ToString("dd-MM-yyyy") : "")</td>
+                    <td>@item.IndentTime</td>
+                    <td>@item.IndentType</td>
+                    <td>@item.DepartmentName</td>
+                    <td>@item.Purpose</td>
+                    <td>@(item.RequiredDate.HasValue ? item.RequiredDate.Value.ToString("dd-MM-yyyy") : "")</td>
+                    <td>@item.CreatedBy</td>
+
+                    <td>
+                        @if (item.StoredApproved == true)
+                        {
+                            <span class="label label-success">Approved</span>
+                        }
+                        else
+                        {
+                            <span class="label label-warning">Pending</span>
+                        }
+                    </td>
+                    <td>
+                        <a href="@Url.Action("IndentDetails", "Master", new { indentId = item.IndentId })"
+                           class="btn btn-info btn-sm">
+                            <i class="fa fa-eye"></i> View
+                        </a>
+                    </td>
+                </tr>*@
+                                    }
+                                }
+                                else
+                                {
+                                    <tr>
+                                        <td colspan="18" class="text-center">No Indent Records Found</td>
+                                    </tr>
+                                }
+                            </tbody>
+                        </table>
+                    </div>
+                    @if (grid.PageCount > 1)
+                    {
+                        <div class="custom-pagination">
+                            <a href="@Url.Action("IndentMasterList", "Master", new { searchText = ViewBag.SearchText, page = 0 })"
+                               class="btn btn-default">First</a>
+                            <a href="@grid.GetPageUrl(Math.Max(0, grid.PageIndex - 1))"
+                               class="btn btn-default">Previous</a>
+                            @{
+                                int totalPages = grid.PageCount;
+                                int currentPage = grid.PageIndex;
+                                int startPage = Math.Max(0, currentPage - 2);
+                                int endPage = Math.Min(totalPages - 1, currentPage + 2);
+                            }
+                            @if (startPage > 0)
+                            {
+                                <a href="@grid.GetPageUrl(0)" class="btn btn-default">1</a>
+
+                                if (startPage > 1)
+                                {
+                                    <span>...</span>
+                                }
+                            }
+                            @for (int i = startPage; i <= endPage; i++)
+                            {
+                                <a href="@grid.GetPageUrl(i)"
+                                   class="btn @(i == currentPage ? "btn-success" : "btn-default")">
+                                    @(i + 1)
+                                </a>
+                            }
+                            @if (endPage < totalPages - 1)
+                            {
+                                if (endPage < totalPages - 2)
+                                {
+                                    <span>...</span>
+                                }
+
+                                <a href="@grid.GetPageUrl(totalPages - 1)"
+                                   class="btn btn-default">@totalPages</a>
+                            }
+                            <a href="@grid.GetPageUrl(Math.Min(totalPages - 1, currentPage + 1))"
+                               class="btn btn-default">Next</a>
+                            <a href="@grid.GetPageUrl(totalPages - 1)"
+                               class="btn btn-default">Last</a>
+                        </div>
+                    }
+                    <div class="text-center" style="margin-top:10px;">
+                        Showing @grid.Rows.Count of @grid.TotalRowCount records
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+</section>
+<div class="box box-info" id="indentDetailsPanel" style="display:none;">
+    <div class="box-header with-border">
+        <h3 class="box-title" id="indentDetailsTitle">
+            Indent Details
+        </h3>
+    </div>
+    <div class="box-body" id="indentDetailsBody">
+        Loading...
+    </div>
+</div>
+<!--Edit modal-->
+<div class="modal fade" id="editIndentModal">
+    <div class="modal-dialog" style="width:90%;">
+        <div class="modal-content">
+            <div class="modal-header">
+                <button type="button" class="close"
+                        data-dismiss="modal">
+                    &times;
+                </button>
+                <h4 class="modal-title">Edit Indent</h4>
+            </div>
+            <div class="modal-body" id="editIndentModalBody">
+                Loading...
+            </div>
+        </div>
+    </div>
+</div>
+<!-- CREATE INDENT MODAL -->
+<div class="modal fade" id="indentModal" tabindex="-1" role="dialog">
+    <div class="modal-dialog modal-lg" style="width:95%;" role="document">
+        <div class="modal-content">
+            <div class="modal-header">
+                <button type="button" class="close" data-dismiss="modal">&times;</button>
+                <h4 class="modal-title">Create New Indent</h4>
+            </div>
+            <div class="modal-body" id="indentModalBody">
+                Loading...
+            </div>
+        </div>
+    </div>
+</div>
+<style>
+
+    .custom-pagination {
+        display: flex;
+        justify-content: center;
+        flex-wrap: wrap;
+        gap: 5px;
+        margin-top: 20px;
+    }
+    #indentModal .modal-dialog {
+        width: 80%;
+        max-width: 80%;
+        margin: 20px auto;
+    }
+
+    .table th,
+    .table td {
+        vertical-align: middle !important;
+        white-space: nowrap;
+    }
+
+    @@media print {
+        .no-print, button, .custom-pagination {
+            display: none !important;
+        }
+    }
+</style>
+<script>
+    $(document).ready(function () {
+
+        // CREATE INDENT
+        $("#btnAddIndent").click(function () {
+            $("#indentModalBody").html("Loading...");
+            $("#indentModal").modal("show");
+
+            $("#indentModalBody").load(
+                '@Url.Action("CreateIndentPartial", "Master")'
+            );
+        });
+
+        // EXPORT EXCEL
+        $("#btnExportIndent").click(function () {
+            var searchText = $("#txtIndentSearch").val();
+
+            window.location.href =
+                '@Url.Action("ExportIndentMasterToExcel", "Master")'
+                + '?searchText=' + encodeURIComponent(searchText);
+        });
+
+        // EXPORT PDF
+        $("#btnExportPdf").click(function () {
+            var searchText = $("#txtIndentSearch").val();
+
+            window.open(
+                '@Url.Action("PrintIndentMaster", "Master")'
+                + '?searchText=' + encodeURIComponent(searchText),
+                "_blank"
+            );
+        });
+
+        // VIEW INDENT DETAILS BELOW MASTER GRID
+$(document).on("click", ".btnViewIndent", function () {
+
+    var indentId = $(this).data("id");
+
+    $(".indent-master-row").removeClass("info");
+    $(this).closest("tr").addClass("info");
+
+    $("#indentDetailsPanel").show();
+
+    $("#indentDetailsTitle").text("Indent Details - " + indentId);
+
+    $("#indentDetailsBody").html("Loading...");
+
+    $.get('@Url.Action("GetIndentDetailsPartial", "Master")',
+        { indentId: indentId },
+        function (html) {
+            $("#indentDetailsBody").html(html);
+        }
+    );
+
+    $('html, body').animate({
+        scrollTop: $("#indentDetailsPanel").offset().top
+    }, 400);
+});
+
+$(document).on("click", ".btnEditIndent", function () {
+
+    var indentId = $(this).data("id");
+
+    $("#editIndentModalBody").html("Loading...");
+
+    $("#editIndentModal").modal("show");
+
+    $.ajax({
+        url: '@Url.Action("EditIndentMasterPartial", "Master")',
+        type: "GET",
+        data: { indentId: indentId },
+
+        success: function (html) {
+            $("#editIndentModalBody").html(html);
+        },
+
+        error: function (xhr) {
+            console.log(xhr.responseText);
+            $("#editIndentModalBody").html('<p class="text-danger">Unable to load Indent details.</p>');
+        }
+    });
+});
+
+
+    });
+</script>

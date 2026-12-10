@@ -1,0 +1,443 @@
+﻿@model StandardMetals.MODEL.ItemMaster_MODEL_27March
+
+@Scripts.Render("~/bower_componentsJS")
+@Scripts.Render("~/bundles/jquery")
+@Scripts.Render("~/bundles/jqueryval")
+
+
+
+<div class="modal-dialog" style="height: 750px;">
+    <div class="modal-content">
+        <div class="modal-header">
+            <button type="button" class="close" data-dismiss="modal">
+                &times;
+            </button>
+            <h4 class="modal-title">Item InforMation</h4>
+        </div>
+        <div class="modal-body form-group-sm">
+            <div class="col-lg-12 col-md-12">
+                <div class="box box-info">
+                    @using (Html.BeginForm())
+                    {
+                        @Html.AntiForgeryToken()
+                        <div class="box-body">
+                            <table class="table-condensed table-hover table-responsive" width="100%">
+
+                                <tr>
+                                    <th width="15%">
+                                        @Html.LabelFor(model => model.ItemCode, htmlAttributes: new { @class = "control-label col-md-2" })
+                                    </th>
+                                    <td width="35%">
+                                        @Html.EditorFor(model => model.ItemCode, new { htmlAttributes = new { @class = "form-control" } })
+                                        @Html.ValidationMessageFor(model => model.ItemCode, "", new { @class = "text-danger" })
+                                    </td>
+
+                                    <th width="15%">
+                                        @Html.LabelFor(model => model.ItemFullName, htmlAttributes: new { @class = "control-label col-md-2" })
+                                    </th>
+                                    <td width="35%">
+                                        @Html.EditorFor(model => model.ItemFullName, new { htmlAttributes = new { @class = "form-control" } })
+                                        @Html.ValidationMessageFor(model => model.ItemFullName, "", new { @class = "text-danger" })
+                                        <span id="itemNameDuplicateError"
+                                              class="text-danger"></span>
+                                    </td>
+
+                                </tr>
+
+                                <tr>
+                                    <th width="15%">
+                                        @Html.LabelFor(model => model.ManufacturerId, htmlAttributes: new { @class = "control-label col-md-2" })
+                                    </th>
+                                    <td width="35%">
+                                        @Html.DropDownListFor(model => model.ManufacturerId, new SelectList(ViewBag.list3, "ManufacturerId", "ManufacturerName"), "Select", htmlAttributes: new { @class = "form-control" })
+                                        @*@Html.EditorFor(model => model.ManufacturerId, new { htmlAttributes = new { @class = "form-control" } })*@
+                                        @Html.ValidationMessageFor(model => model.ManufacturerId, "", new { @class = "text-danger" })
+                                    </td>
+
+                                    <th width="15%">
+                                        @Html.LabelFor(model => model.Material, htmlAttributes: new { @class = "control-label col-md-1" })
+                                    </th>
+                                    <td width="35%">
+                                        @Html.EditorFor(model => model.Material, new { htmlAttributes = new { @class = "form-control" } })
+                                        @Html.ValidationMessageFor(model => model.Material, "", new { @class = "text-danger" })
+                                    </td>
+
+                                </tr>
+
+                                <tr>
+                                    <th width="15%">
+                                        @Html.LabelFor(model => model.ItemCategoryId, htmlAttributes: new { @class = "control-label col-md-2" })
+                                    </th>
+                                    <td width="35%">
+                                        @Html.DropDownListFor(model => model.ItemCategoryId, new SelectList(ViewBag.list, "ItemCategoryId", "ItemCategoryName"), "Select", htmlAttributes: new { @class = "form-control" })
+                                        @*@Html.EditorFor(model => model.ItemCategoryId, new { htmlAttributes = new { @class = "form-control" } })*@
+                                        @Html.ValidationMessageFor(model => model.ItemCategoryId, "", new { @class = "text-danger" })
+                                    </td>
+
+                                    <th width="15%">
+                                        @Html.LabelFor(model => model.ItemSubCategoryId, htmlAttributes: new { @class = "control-label col-md-" })
+                                    </th>
+                                    <td width="35%">
+                                        @Html.DropDownListFor(model => model.ItemSubCategoryId, new SelectList(ViewBag.list1, "ItemSubCategoryId", "ItemSubCategoryName"), "Select", htmlAttributes: new { @class = "form-control" })
+                                        @*@Html.EditorFor(model => model.ItemSubCategoryId, new { htmlAttributes = new { @class = "form-control" } })*@
+                                        @Html.ValidationMessageFor(model => model.ItemSubCategoryId, "", new { @class = "text-danger" })
+                                    </td>
+                                </tr>
+
+                                <tr>
+                                    <th width="15%">
+                                        @Html.LabelFor(model => model.ColourId, htmlAttributes: new { @class = "control-label col-md-1" })
+                                    </th>
+                                    <td width="35%">
+                                        @Html.DropDownListFor(model => model.ColourId, new SelectList(ViewBag.list4, "ColourId", "ColourName"), "Select", htmlAttributes: new { @class = "form-control" })
+                                        @*@Html.EditorFor(model => model.ColourId, new { htmlAttributes = new { @class = "form-control" } })*@
+                                        @Html.ValidationMessageFor(model => model.ColourId, "", new { @class = "text-danger" })
+                                    </td>
+
+                                    <th width="15%">
+                                        @Html.LabelFor(model => model.UnitId, htmlAttributes: new { @class = "control-label col-md-1" })
+                                    </th>
+                                    <td width="35%">
+                                        @Html.DropDownListFor(model => model.UnitId, new SelectList(ViewBag.list2, "UnitId", "UnitName"), "Select", htmlAttributes: new { @class = "form-control" })
+                                        @*@Html.EditorFor(model => model.UnitId, new { htmlAttributes = new { @class = "form-control" } })*@
+                                        @Html.ValidationMessageFor(model => model.UnitId, "", new { @class = "text-danger" })
+                                    </td>
+                                </tr>
+
+                                <tr>
+                                    <th width="15%">
+                                        @Html.LabelFor(model => model.HSNCODE, htmlAttributes: new { @class = "control-label col-md-1" })
+                                    </th>
+                                    <td width="35%">
+                                        @Html.EditorFor(model => model.HSNCODE, new { htmlAttributes = new { @class = "form-control" } })
+                                        @Html.ValidationMessageFor(model => model.HSNCODE, "", new { @class = "text-danger" })
+                                    </td>
+
+                                    <th width="15%">
+                                        @Html.LabelFor(model => model.GSTRate, htmlAttributes: new { @class = "control-label col-md-1" })
+                                    </th>
+                                    <td width="35%">
+                                        @Html.EditorFor(model => model.GSTRate, new { htmlAttributes = new { @class = "form-control" } })
+                                        @Html.ValidationMessageFor(model => model.GSTRate, "", new { @class = "text-danger" })
+                                    </td>
+                                </tr>
+
+                                <tr>
+                                    <th width="15%">
+                                        @Html.LabelFor(model => model.PurchaseCost, htmlAttributes: new { @class = "control-label col-md-1" })
+                                    </th>
+                                    <td width="35%">
+                                        @Html.EditorFor(model => model.PurchaseCost, new { htmlAttributes = new { @class = "form-control" } })
+                                        @Html.ValidationMessageFor(model => model.PurchaseCost, "", new { @class = "text-danger" })
+                                    </td>
+
+                                    <th width="15%">
+                                        @Html.LabelFor(model => model.SellingPrice, htmlAttributes: new { @class = "control-label col-md-1" })
+                                    </th>
+                                    <td width="35%">
+                                        @Html.EditorFor(model => model.SellingPrice, new { htmlAttributes = new { @class = "form-control" } })
+                                        @Html.ValidationMessageFor(model => model.SellingPrice, "", new { @class = "text-danger" })
+                                    </td>
+                                </tr>
+                                <tr>
+                                    <td></td>
+                                    <td>
+
+
+                                        @*string ss =
+
+                                            @if (ss == null)
+                                            {
+                                            <input type="submit" value="Save" class="btn btn-success" />
+                                            }
+                                            else
+                                            {
+                                            <input type="submit" value="Update" class="btn btn-success" />
+                                            }*@
+                                    </td>
+                                    <td>
+                                        @*<input type="submit" value="Update" class="btn btn-primary" />*@
+                                        &nbsp;
+                                    </td>
+                                    <td>
+                                        @*<button type="button" id="btnUpdateItem" class="btn btn-primary" onclick="return Update();" style="display:none;">Update Item </button>*@
+                                        <button type="button" class="btn btn-close" data-dismiss="modal">Close</button>
+                                    </td>
+                                </tr>
+
+
+                            </table>
+                        </div>
+
+
+                        <!-- SUPPLIER DETAILS -->
+                        <div class="box box-info" id="supplierSection">
+                            <div class="box-header with-border">
+                                <h3 class="box-title">Supplier Details</h3>
+                                <div class="box-tools pull-right">
+                                    <button type="button"
+                                            class="btn btn-box-tool"
+                                            data-widget="collapse">
+                                        <i class="fa fa-minus"></i>
+                                    </button>
+                                </div>
+                            </div>
+                            <div class="box-body">
+                                <div class="row">
+                                    <div class="col-md-5 form-group">
+                                        <label>Supplier Code</label>
+                                        @Html.DropDownList(
+                                            "SupplierCode",
+                                            new SelectList(ViewBag.SupplierList,
+                                                "SuppCode", "SuppCode"),
+                                            "Select Supplier Code",
+                                            new { @class = "form-control", id = "SupplierCode" })
+                                    </div>
+                                    <div class="col-md-5 form-group">
+                                        <label>Supplier Name</label>
+                                        @Html.DropDownList(
+                                            "SupplierName",
+                                            new SelectList(ViewBag.SupplierList,
+                                                "SuppCode", "SuppName"),
+                                            "Select Supplier Name",
+                                            new { @class = "form-control", id = "SupplierName" })
+                                    </div>
+                                    <div class="col-md-2 form-group">
+                                        <label>&nbsp;</label>
+                                        <button type="button"
+                                                id="btnAddSupplier"
+                                                class="btn btn-primary form-control">
+                                            <i class="fa fa-plus"></i> Add
+                                        </button>
+                                    </div>
+                                </div>
+                                <div class="table-responsive">
+                                    <table class="table table-bordered table-hover"
+                                           id="supplierTable">
+                                        <thead>
+                                            <tr>
+                                                <th>Supplier Code</th>
+                                                <th>Supplier Name</th>
+                                                <th style="width:100px;">Action</th>
+                                            </tr>
+                                        </thead>
+                                        <tbody id="supplierTableBody">
+                                            <tr id="noSupplierRow">
+                                                <td colspan="3" class="text-center text-muted">
+                                                    No supplier added
+                                                </td>
+                                            </tr>
+                                        </tbody>
+                                    </table>
+                                </div>
+                                @Html.HiddenFor(m =>m.raw,
+                                    new { id = "SupplierRowsJson" })
+                            </div>
+                        </div>
+
+
+                    }
+                    <!-- /.box-header -->
+                    <!-- /.box-body -->
+                </div>
+                <!-- /.box -->
+            </div>
+        </div>
+        <div class="modal-footer">
+
+        </div>
+    </div>
+</div>
+<script>
+    $(function () {
+
+    var supplierRows = [];
+
+    // Store dropdown options for matching
+    var supplierData = [];
+
+    $("#SupplierCode option").each(function () {
+
+        var code = $(this).val();
+
+        if (code) {
+            supplierData.push({
+                code: code,
+                name: $(this).text()
+            });
+        }
+    });
+
+    // Code selection -> Name selection
+    $("#SupplierCode").on("change", function () {
+
+        var code = $(this).val();
+
+        var supplier = supplierData.find(function (x) {
+            return x.code === code;
+        });
+
+        $("#SupplierName").val(supplier ? supplier.code : "");
+    });
+
+    // Name selection -> Code selection
+    $("#SupplierName").on("change", function () {
+
+        var code = $(this).val();
+
+        var supplier = supplierData.find(function (x) {
+            return x.code === code;
+        });
+
+        $("#SupplierCode").val(supplier ? supplier.code : "");
+    });
+
+    // Add supplier
+    $("#btnAddSupplier").on("click", function () {
+
+        var code = $("#SupplierCode").val();
+
+        if (!code) {
+            alert("Please select a supplier.");
+            return;
+        }
+
+        var supplier = supplierData.find(function (x) {
+            return x.code === code;
+        });
+
+        if (!supplier) {
+            alert("Invalid supplier.");
+            return;
+        }
+
+        // Duplicate validation
+        var exists = supplierRows.some(function (x) {
+            return x.SuppCode.toLowerCase() ===
+                   supplier.code.toLowerCase();
+        });
+
+        if (exists) {
+            alert("This supplier is already added.");
+            return;
+        }
+
+        supplierRows.push({
+            SuppCode: supplier.code,
+            SuppName: supplier.name
+        });
+
+        renderSupplierGrid();
+
+        $("#SupplierCode").val("");
+        $("#SupplierName").val("");
+    });
+
+    // Display grid
+    function renderSupplierGrid() {
+
+        var tbody = $("#supplierTableBody");
+
+        tbody.empty();
+
+        if (supplierRows.length === 0) {
+
+            tbody.append(
+                '<tr id="noSupplierRow">
+    ' +
+    '
+    <td colspan="3" class="text-center text-muted">
+        ' +
+        'No supplier added' +
+        '
+    </td>
+</tr>'
+            );
+        }
+
+        $.each(supplierRows, function (index, item) {
+
+            var row = $("<tr>
+    ");
+
+    $("
+    <td>
+        ").text(item.SuppCode).appendTo(row);
+        $("
+    <td>
+        ").text(item.SuppName).appendTo(row);
+
+        var button = $("<button>
+            ")
+            .attr("type", "button")
+            .addClass("btn btn-danger btn-sm")
+            .text("Remove")
+            .on("click", function () {
+
+            supplierRows.splice(index, 1);
+
+            renderSupplierGrid();
+            });
+
+            $("
+    <td>
+        ").append(button).appendTo(row);
+
+        tbody.append(row);
+        });
+
+        // Send grid data with item form
+        $("#SupplierRowsJson").val(
+        JSON.stringify(supplierRows)
+        );
+        }
+
+        // Initial hidden field
+        renderSupplierGrid();
+
+        });
+
+
+
+    //////hdhfhh
+    $("#ItemName").on("blur", function () {
+
+    var itemName = $.trim($(this).val());
+
+    $("#itemNameDuplicateError").text("");
+
+    if (itemName === "") {
+        return;
+    }
+
+    $.ajax({
+        url: '@Url.Action("CheckItemName", "Master")',
+        type: 'GET',
+        data: { itemName: itemName },
+
+        success: function (response) {
+
+            if (!response.isAvailable) {
+
+                $("#itemNameDuplicateError")
+                    .text("This Item Name already exists.");
+
+                $("#ItemName").val("");
+                $("#ItemName").focus();
+            }
+        },
+
+        error: function () {
+            $("#itemNameDuplicateError")
+                .text("Unable to validate Item Name.");
+        }
+    });
+});
+</script>
+
+
+
+
+
+
+

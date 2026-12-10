@@ -1,0 +1,484 @@
+﻿@model StandardMetals.MODEL.ItemMaster_MODEL_27March
+
+@{
+    ViewBag.Title = "itemMasterFrm";
+    Layout = "~/Views/Shared/_Layout.cshtml";
+}
+
+@if (ViewBag.ErrorMessage != null)
+{
+    <div class="alert alert-danger">
+        <pre style="white-space:pre-wrap">@ViewBag.ErrorMessage</pre>
+    </div>
+}
+@section HeadScripts {
+
+    <script>
+        $(document).ready(function () {
+
+            $("#ItemCategeryId").change(function () {
+
+                var categoryId = $(this).val();
+
+                $("#ItemSubCatogoryId")
+                    .empty()
+                    .append('<option value="">Select</option>');
+
+                if (categoryId == "" || categoryId == "0") {
+                    return;
+                }
+
+                $.ajax({
+                    type: "POST",
+                    url: '@Url.Action("GetItemSubCategoryAjax", "Master")',
+                    data: { CategoryId: categoryId },
+                    dataType: "json",
+
+                    success: function (response) {
+
+                        $.each(response, function (i, item) {
+
+                            $("#ItemSubCatogoryId").append($("<option></option>").val(item.ItemSubCatogoryId).text(item.SubCategoryName));
+
+                        });
+
+                    },
+
+                    error: function () {
+                        alert("Error loading SubCategory");
+                    }
+                });
+
+            });
+
+        });
+    </script>
+
+}
+@using (Html.BeginForm("_itemMasterFrm", "Master", FormMethod.Post))
+{
+    @Html.AntiForgeryToken()
+
+    @Html.ValidationSummary(false, "", new { @class = "text-danger" })
+
+    @* Keep your existing form fields here *@
+}
+
+
+@using (Html.BeginForm("itemMasterFrm", "Master", FormMethod.Post))
+{
+    @Html.ValidationSummary(false, "", new { @class = "text-danger" })
+
+    @Html.AntiForgeryToken()
+    <section id="Bdy">
+        <br />
+        <br />
+        <div class="col-lg-12 col-md-12">
+            <div class="box box-info">
+                <div class="box-header with-border">
+                    <h3 class="box-title">Item Information</h3>
+                    <div class="box-tools pull-right">
+                        <button type="button" class="btn btn-box-tool" data-widget="collapse">
+                            <i class="fa fa-minus"></i>
+                        </button>
+                    </div>
+                </div>
+                <div class="box-body">
+                    <table class="table-condensed  table-responsive" width="100%">
+                        <tbody>
+                            <tr>
+                                @*<th width="15%">Item Name</th>
+                                    <td width="35%">
+                                    <input type="text" id="Id"
+                                    class="form-control input-sm" />
+                                    </td>*@
+
+                                <th width="15%">Item Name</th>
+                                <td width="35%">
+                                    @Html.EditorFor(model => model.ItemName,
+                                        new { htmlAttributes = new { @class = "form-control" } })
+                                </td>
+                                <th width="15%">Item Code</th>
+                                <td width="35%">
+                                    @Html.EditorFor(model => model.ItemCode,
+                                        new { htmlAttributes = new { @class = "form-control" } })
+                                </td>
+                            </tr>
+
+                            <tr>
+                                <th width="15%">Material</th>
+                                <td width="35%">
+                                    @Html.EditorFor(model => model.Material,
+                                        new { htmlAttributes = new { @class = "form-control" } })
+                                </td>
+                            </tr>
+                        </tbody>
+                    </table>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Item  -->
+    <section id="ItemDetails">
+        <div class="col-lg-12 col-md-12">
+            <div class="box box-info">
+
+                <div class="box-header with-border">
+                    <h3 class="box-title">Item Details</h3>
+
+                    <div class="box-tools pull-right">
+                        <button type="button" class="btn btn-box-tool"
+                                data-widget="collapse">
+                            <i class="fa fa-minus"></i>
+                        </button>
+                    </div>
+                </div>
+
+                <div class="box-body">
+
+                    <div class="col-md-4">
+                        <strong>Manufacturer</strong>
+                        @Html.DropDownListFor(model => model.ManufacturerId, new SelectList(ViewBag.ManufacturerList, "ManufacturerId", "ManufacturerName"), "Select", htmlAttributes: new { @class = "form-control" })
+                    </div>
+
+                    <div class="col-md-4">
+                        <strong>Category</strong>
+
+                        @Html.DropDownListFor(model => model.ItemCategeryId, new SelectList(ViewBag.BindingCategory, "CategoryId", "CategoryName"), "Select", new { @class = "form-control" })
+                    </div>
+
+                    <div class="col-md-4">
+                        <strong>Sub Category</strong>
+                        @Html.DropDownListFor(model => model.ItemSubCatogoryId, Enumerable.Empty<SelectListItem>(), "Select", new { @class = "form-control" })
+                    </div>
+
+                    <div class="col-md-4">
+                        <strong>Colour</strong>
+                        @Html.DropDownListFor(model => model.ColourId, new SelectList(ViewBag.BindingColour, "ColourId", "ColourName"), "Select", htmlAttributes: new { @class = "form-control" })
+                    </div>
+
+                    <div class="col-md-4">
+                        <strong>UOM</strong>
+                        @Html.DropDownListFor(model => model.UOMId, new SelectList(ViewBag.BindUOM, "UOMId", "UOMName"), "Select", htmlAttributes: new { @class = "form-control" })
+
+                    </div>
+
+                    @*<div class="col-md-4">
+                            <strong>Item Type</strong>
+                            <select id="ItemType" class="form-control select2">
+                                <option value="">-- Select Item Type --</option>
+                            </select>
+                        </div>
+                        <div class="col-md-4">
+                            <strong>Item Sub Type</strong>
+                            <select id="ItemSubType" class="form-control select2">
+                                <option value="">-- Select Item Sub Type --</option>
+                            </select>
+                        </div>*@
+
+
+
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- GstPricing -->
+    <section id="GstPrice">
+        <div class="col-lg-12 col-md-12">
+            <div class="box box-info">
+
+                <div class="box-header with-border">
+                    <h3 class="box-title">GST and Pricing</h3>
+
+                    <div class="box-tools pull-right">
+                        <button type="button" class="btn btn-box-tool"
+                                data-widget="collapse">
+                            <i class="fa fa-minus"></i>
+                        </button>
+                    </div>
+                </div>
+
+                <div class="box-body">
+
+                    <div class="col-md-6">
+                        <strong>HSN Code</strong>
+                        @Html.EditorFor(model => model.HSNCODE, new { htmlAttributes = new { @class = "form-control" } })
+                        @*<input type="text" id="HSNCODE" class="form-control" />*@
+                    </div>
+
+                    <div class="col-md-6">
+                        <strong>GST Rate</strong>
+                        @*@Html.EditorFor(model => model.PurchaseCost, new { htmlAttributes = new { @class = "form-control" } })*@
+                        <input type="number" id="GSTRate"
+                               class="form-control" step="0.01" />
+                    </div>
+
+                    <div class="col-md-6">
+                        @*@Html.EditorFor(model => model.PurchaseCost, new { htmlAttributes = new { @class = "form-control" } })*@
+                        <strong>Purchase Cost</strong>
+                        <input type="number" id="PurchaseCost"
+                               class="form-control" step="0.01" />
+                    </div>
+
+                    <div class="col-md-6">
+                        <strong>Selling Price</strong>
+                        @*@Html.EditorFor(model => model.SellingPrice, new { htmlAttributes = new { @class = "form-control" } })*@
+                        <input type="number" id="SellingPrice"
+                               class="form-control" step="0.01" />
+                    </div>
+
+                </div>
+            </div>
+        </div>
+
+    </section>
+    <section id="actionBtn">
+
+        <div>
+
+            <div class="panel-body text-center">
+
+                <button type="submit" id="btnSubmit"
+                        class="btn btn-success">
+                    Submit
+                </button>
+
+
+                <a href="@Url.Action("ItemMasterList", "Master")" class="btn btn-primary">
+                View All 
+                </a>
+
+
+                @*<button type="button" id="btnEdit"
+                class="btn btn-warning">
+            Edit
+        </button>
+
+        <button type="button" id="btnUpdate"
+                class="btn btn-primary">
+            Update
+        </button>
+
+        <button type="button" id="btnClear"
+                class="btn btn-danger">
+            Clear
+        </button>*@
+
+            </div>
+
+        </div>
+
+    </section>
+}
+
+
+
+@*@using (Html.BeginForm())
+    {
+        @Html.AntiForgeryToken()
+
+        <div class="form-horizontal">
+            <h4>ItemMaster_MODEL_27March</h4>
+            <hr />
+            @Html.ValidationSummary(true, "", new { @class = "text-danger" })
+            <div class="form-group">
+                @Html.LabelFor(model => model.loginUserId, htmlAttributes: new { @class = "control-label col-md-2" })
+                <div class="col-md-10">
+                    @Html.EditorFor(model => model.loginUserId, new { htmlAttributes = new { @class = "form-control" } })
+                    @Html.ValidationMessageFor(model => model.loginUserId, "", new { @class = "text-danger" })
+                </div>
+            </div>
+
+            <div class="form-group">
+                @Html.LabelFor(model => model.branchId, htmlAttributes: new { @class = "control-label col-md-2" })
+                <div class="col-md-10">
+                    @Html.EditorFor(model => model.branchId, new { htmlAttributes = new { @class = "form-control" } })
+                    @Html.ValidationMessageFor(model => model.branchId, "", new { @class = "text-danger" })
+                </div>
+            </div>
+
+            <div class="form-group">
+                @Html.LabelFor(model => model.isActive, htmlAttributes: new { @class = "control-label col-md-2" })
+                <div class="col-md-10">
+                    <div class="checkbox">
+                        @Html.EditorFor(model => model.isActive)
+                        @Html.ValidationMessageFor(model => model.isActive, "", new { @class = "text-danger" })
+                    </div>
+                </div>
+            </div>
+
+            <div class="form-group">
+                @Html.LabelFor(model => model.systemEntryDate, htmlAttributes: new { @class = "control-label col-md-2" })
+                <div class="col-md-10">
+                    @Html.EditorFor(model => model.systemEntryDate, new { htmlAttributes = new { @class = "form-control" } })
+                    @Html.ValidationMessageFor(model => model.systemEntryDate, "", new { @class = "text-danger" })
+                </div>
+            </div>
+
+            <div class="form-group">
+                @Html.LabelFor(model => model.ItemCode, htmlAttributes: new { @class = "control-label col-md-2" })
+                <div class="col-md-10">
+                    @Html.EditorFor(model => model.ItemCode, new { htmlAttributes = new { @class = "form-control" } })
+                    @Html.ValidationMessageFor(model => model.ItemCode, "", new { @class = "text-danger" })
+                </div>
+            </div>
+
+            <div class="form-group">
+                @Html.LabelFor(model => model.ItemCodeNo, htmlAttributes: new { @class = "control-label col-md-2" })
+                <div class="col-md-10">
+                    @Html.EditorFor(model => model.ItemCodeNo, new { htmlAttributes = new { @class = "form-control" } })
+                    @Html.ValidationMessageFor(model => model.ItemCodeNo, "", new { @class = "text-danger" })
+                </div>
+            </div>
+
+            <div class="form-group">
+                @Html.LabelFor(model => model.ItemName, htmlAttributes: new { @class = "control-label col-md-2" })
+                <div class="col-md-10">
+                    @Html.EditorFor(model => model.ItemName, new { htmlAttributes = new { @class = "form-control" } })
+                    @Html.ValidationMessageFor(model => model.ItemName, "", new { @class = "text-danger" })
+                </div>
+            </div>
+
+            <div class="form-group">
+                @Html.LabelFor(model => model.ItemFullName, htmlAttributes: new { @class = "control-label col-md-2" })
+                <div class="col-md-10">
+                    @Html.EditorFor(model => model.ItemFullName, new { htmlAttributes = new { @class = "form-control" } })
+                    @Html.ValidationMessageFor(model => model.ItemFullName, "", new { @class = "text-danger" })
+                </div>
+            </div>
+
+            <div class="form-group">
+                @Html.LabelFor(model => model.ManufacturerId, htmlAttributes: new { @class = "control-label col-md-2" })
+                <div class="col-md-10">
+                    @Html.EditorFor(model => model.ManufacturerId, new { htmlAttributes = new { @class = "form-control" } })
+                    @Html.ValidationMessageFor(model => model.ManufacturerId, "", new { @class = "text-danger" })
+                </div>
+            </div>
+
+            <div class="form-group">
+                @Html.LabelFor(model => model.Material, htmlAttributes: new { @class = "control-label col-md-2" })
+                <div class="col-md-10">
+                    @Html.EditorFor(model => model.Material, new { htmlAttributes = new { @class = "form-control" } })
+                    @Html.ValidationMessageFor(model => model.Material, "", new { @class = "text-danger" })
+                </div>
+            </div>
+
+            <div class="form-group">
+                @Html.LabelFor(model => model.ItemCategeryId, htmlAttributes: new { @class = "control-label col-md-2" })
+                <div class="col-md-10">
+                    @Html.EditorFor(model => model.ItemCategeryId, new { htmlAttributes = new { @class = "form-control" } })
+                    @Html.ValidationMessageFor(model => model.ItemCategeryId, "", new { @class = "text-danger" })
+                </div>
+            </div>
+
+            <div class="form-group">
+                @Html.LabelFor(model => model.ItemSubCatogoryId, htmlAttributes: new { @class = "control-label col-md-2" })
+                <div class="col-md-10">
+                    @Html.EditorFor(model => model.ItemSubCatogoryId, new { htmlAttributes = new { @class = "form-control" } })
+                    @Html.ValidationMessageFor(model => model.ItemSubCatogoryId, "", new { @class = "text-danger" })
+                </div>
+            </div>
+
+            <div class="form-group">
+                @Html.LabelFor(model => model.ColourId, htmlAttributes: new { @class = "control-label col-md-2" })
+                <div class="col-md-10">
+                    @Html.EditorFor(model => model.ColourId, new { htmlAttributes = new { @class = "form-control" } })
+                    @Html.ValidationMessageFor(model => model.ColourId, "", new { @class = "text-danger" })
+                </div>
+            </div>
+
+            <div class="form-group">
+                @Html.LabelFor(model => model.UOMId, htmlAttributes: new { @class = "control-label col-md-2" })
+                <div class="col-md-10">
+                    @Html.EditorFor(model => model.UOMId, new { htmlAttributes = new { @class = "form-control" } })
+                    @Html.ValidationMessageFor(model => model.UOMId, "", new { @class = "text-danger" })
+                </div>
+            </div>
+
+            <div class="form-group">
+                @Html.LabelFor(model => model.HSNCODE, htmlAttributes: new { @class = "control-label col-md-2" })
+                <div class="col-md-10">
+                    @Html.EditorFor(model => model.HSNCODE, new { htmlAttributes = new { @class = "form-control" } })
+                    @Html.ValidationMessageFor(model => model.HSNCODE, "", new { @class = "text-danger" })
+                </div>
+            </div>
+
+            <div class="form-group">
+                @Html.LabelFor(model => model.GSTRate, htmlAttributes: new { @class = "control-label col-md-2" })
+                <div class="col-md-10">
+                    @Html.EditorFor(model => model.GSTRate, new { htmlAttributes = new { @class = "form-control" } })
+                    @Html.ValidationMessageFor(model => model.GSTRate, "", new { @class = "text-danger" })
+                </div>
+            </div>
+
+            <div class="form-group">
+                @Html.LabelFor(model => model.PurchaseCost, htmlAttributes: new { @class = "control-label col-md-2" })
+                <div class="col-md-10">
+                    @Html.EditorFor(model => model.PurchaseCost, new { htmlAttributes = new { @class = "form-control" } })
+                    @Html.ValidationMessageFor(model => model.PurchaseCost, "", new { @class = "text-danger" })
+                </div>
+            </div>
+
+            <div class="form-group">
+                @Html.LabelFor(model => model.SellingPrice, htmlAttributes: new { @class = "control-label col-md-2" })
+                <div class="col-md-10">
+                    @Html.EditorFor(model => model.SellingPrice, new { htmlAttributes = new { @class = "form-control" } })
+                    @Html.ValidationMessageFor(model => model.SellingPrice, "", new { @class = "text-danger" })
+                </div>
+            </div>
+
+            <div class="form-group">
+                @Html.LabelFor(model => model.RawMaterial, htmlAttributes: new { @class = "control-label col-md-2" })
+                <div class="col-md-10">
+                    <div class="checkbox">
+                        @Html.EditorFor(model => model.RawMaterial)
+                        @Html.ValidationMessageFor(model => model.RawMaterial, "", new { @class = "text-danger" })
+                    </div>
+                </div>
+            </div>
+
+            <div class="form-group">
+                @Html.LabelFor(model => model.ItemType, htmlAttributes: new { @class = "control-label col-md-2" })
+                <div class="col-md-10">
+                    @Html.EditorFor(model => model.ItemType, new { htmlAttributes = new { @class = "form-control" } })
+                    @Html.ValidationMessageFor(model => model.ItemType, "", new { @class = "text-danger" })
+                </div>
+            </div>
+
+            <div class="form-group">
+                @Html.LabelFor(model => model.ItemSubType, htmlAttributes: new { @class = "control-label col-md-2" })
+                <div class="col-md-10">
+                    @Html.EditorFor(model => model.ItemSubType, new { htmlAttributes = new { @class = "form-control" } })
+                    @Html.ValidationMessageFor(model => model.ItemSubType, "", new { @class = "text-danger" })
+                </div>
+            </div>
+
+            <div class="form-group">
+                @Html.LabelFor(model => model.UserId, htmlAttributes: new { @class = "control-label col-md-2" })
+                <div class="col-md-10">
+                    @Html.EditorFor(model => model.UserId, new { htmlAttributes = new { @class = "form-control" } })
+                    @Html.ValidationMessageFor(model => model.UserId, "", new { @class = "text-danger" })
+                </div>
+            </div>
+
+            <div class="form-group">
+                @Html.LabelFor(model => model.LoginBranchId, htmlAttributes: new { @class = "control-label col-md-2" })
+                <div class="col-md-10">
+                    @Html.EditorFor(model => model.LoginBranchId, new { htmlAttributes = new { @class = "form-control" } })
+                    @Html.ValidationMessageFor(model => model.LoginBranchId, "", new { @class = "text-danger" })
+                </div>
+            </div>
+
+            <div class="form-group">
+                <div class="col-md-offset-2 col-md-10">
+                    <input type="submit" value="Create" class="btn btn-default" />
+                </div>
+            </div>
+        </div>
+    }
+
+    <div>
+        @Html.ActionLink("Back to List", "Index")
+    </div>*@

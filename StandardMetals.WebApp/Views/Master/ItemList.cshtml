@@ -1,0 +1,146 @@
+﻿@model IEnumerable<StandardMetals.MODEL.ItemMasterMVCModal>
+
+@{
+    ViewBag.Title = "ItemList";
+    Layout = "~/Views/Shared/_Layout.cshtml";
+}
+
+<h2>ItemList</h2>
+
+<p>
+    @*@Html.ActionLink("Create New", "Create")*@
+    <script src="https://ajax.googleapis.com/ajax/libs/jquery/3.3.1/jquery.min.js"></script>
+
+    <button type="button" class="btn-primary" style="width:225px">Create new Employee</button>
+    <div class="modal fade" id="myModal" role="dialog" data-url='@Url.Action("CreateItem","Master")'></div>
+
+    <script type="text/javascript">
+        $(document).ready(function () {
+
+            $('.btn-primary').click(function () {
+                var url = $('#myModal').data('url');
+                $.get(url, function (data) {
+
+                    $("#myModal").html(data);
+                    $("#myModal").modal('show');
+                });
+            });
+
+        });
+    </script>
+</p>
+<div class="container mt-2 bg-gray" style="height:1200px;width:98%" id="FirstDivId">
+
+    <div style="width: 100%; height: 500px;  overflow:scroll; clear: both; border: 1px solid #808080;" id="secondDivId">
+        <table class="table table-striped" border="1" style="background-color:azure" id="example">
+            <tr style="background-color:lightblue">
+               
+                <th>
+                    @Html.DisplayNameFor(model => model.ItemCode)
+                </th>
+                <th>
+                    @Html.DisplayNameFor(model => model.ItemFullName)
+                </th>
+                <th>
+                    @Html.DisplayNameFor(model => model.ManufacturerName)
+                </th>
+                <th>
+                    @Html.DisplayNameFor(model => model.Material)
+                </th>
+                <th>
+                    @Html.DisplayNameFor(model => model.ItemCategoryName)
+                </th>
+                <th>
+                    @Html.DisplayNameFor(model => model.ItemSubCategoryName)
+                </th>
+                <th>
+                    @Html.DisplayNameFor(model => model.ColourName)
+                </th>
+                <th>
+                    @Html.DisplayNameFor(model => model.UnitName)
+                </th>
+                <th>
+                    @Html.DisplayNameFor(model => model.HSNCODE)
+                </th>
+                <th>
+                    @Html.DisplayNameFor(model => model.GSTRate)
+                </th>
+                <th>
+                    @Html.DisplayNameFor(model => model.PurchaseCost)
+                </th>
+                <th>
+                    @Html.DisplayNameFor(model => model.SellingPrice)
+                </th>
+                <th></th>
+
+            </tr>
+
+            @foreach (var item in Model)
+            {
+                <tr>
+                    <td>
+                        @Html.DisplayFor(modelItem => item.ItemCode)
+                    </td>
+                    <td>
+                        @Html.DisplayFor(modelItem => item.ItemFullName)
+                    </td>
+                    <td>
+                        @Html.DisplayFor(modelItem => item.ManufacturerName)
+                    </td>
+                    <td>
+                        @Html.DisplayFor(modelItem => item.Material)
+                    </td>
+                    <td>
+                        @Html.DisplayFor(modelItem => item.ItemCategoryName)
+                    </td>
+                    <td>
+                        @Html.DisplayFor(modelItem => item.ItemSubCategoryName)
+                    </td>
+                    <td>
+                        @Html.DisplayFor(modelItem => item.ColourName)
+                    </td>
+                    <td>
+                        @Html.DisplayFor(modelItem => item.UnitName)
+                    </td>
+                    <td>
+                        @Html.DisplayFor(modelItem => item.HSNCODE)
+                    </td>
+                    <td>
+                        @Html.DisplayFor(modelItem => item.GSTRate)
+                    </td>
+                    <td>
+                        @Html.DisplayFor(modelItem => item.PurchaseCost)
+                    </td>
+                    <td>
+                        @Html.DisplayFor(modelItem => item.SellingPrice)
+                    </td>
+                    <td>
+                        @*@Html.ActionLink("Edit", "Edit", new { /* id=item.PrimaryKey */ }) |
+                            @Html.ActionLink("Details", "Details", new { /* id=item.PrimaryKey */ }) |
+                            @Html.ActionLink("Delete", "Delete", new { /* id=item.PrimaryKey */ })*@
+
+
+                        <button type="button" class="BtnEdit_@item.ItemCode btn-success" style="width:65px">Edit</button>
+                        <div class="modal fade" id="myModal1_@item.ItemCode" role="dialog" data-url='@Url.Action("EditItem","Master", new { id=item.ItemCode})'></div>
+
+                        <script type="text/javascript">
+                    $(document).ready(function () {
+
+                        $('.BtnEdit_@item.ItemCode').click(function () {
+                            var url = $('#myModal1_@item.ItemCode').data('url');
+                            $.get(url, function (data) {
+
+                                $("#myModal1_@item.ItemCode").html(data);
+                                $("#myModal1_@item.ItemCode").modal('show');
+                            });
+                        });
+
+                    });
+                        </script>
+                    </td>
+                </tr>
+            }
+
+        </table>
+    </div>
+</div>

@@ -1,0 +1,1119 @@
+Log Date = 28-11-2026 9.55.03 AM
+Step= --ItemMaster List Open
+---------------------------------------xxxxxxxx------------------------------------
+Log Date = 28-11-2026 9.55.03 AM
+Step= --GetallItemmaster BAL Called
+--------------------xxxxxxxx----------------------
+Log Date = 28-11-2026 9.55.03 AM
+Step= --GetAllItem DAL Fetching Data
+--------------------xxxxxxxx----------------------
+Log Date = 28-11-2026 9.55.09 AM
+Step= --GetAllItem Fill Fetched Data
+--------------------xxxxxxxx----------------------
+Log Date = 28-11-2026 9.55.09 AM
+Step= --GetAllItem DAL Fetched  Data returning
+--------------------xxxxxxxx----------------------
+Log Date = 28-11-2026 9.56.02 AM
+Step= --ItemMaster List Open
+--------------------xxxxxxxx----------------------
+Log Date = 28-11-2026 9.56.02 AM
+Step= --GetallItemmaster BAL Called
+--------------------xxxxxxxx----------------------
+Log Date = 28-11-2026 9.56.02 AM
+Step= --GetAllItem DAL Fetching Data
+--------------------xxxxxxxx----------------------
+Log Date = 28-11-2026 9.56.53 AM
+Step= --ItemMaster List Open
+--------------------xxxxxxxx----------------------
+Log Date = 28-11-2026 9.56.53 AM
+Step= --GetallItemmaster BAL Called
+--------------------xxxxxxxx----------------------
+Log Date = 28-11-2026 9.56.53 AM
+Step= --GetAllItem DAL Fetching Data
+--------------------xxxxxxxx----------------------
+Log Date = 28-11-2026 9.57.21 AM
+Step= --ItemMaster List Open
+--------------------xxxxxxxx----------------------
+Log Date = 28-11-2026 9.57.21 AM
+Step= --GetallItemmaster BAL Called
+--------------------xxxxxxxx----------------------
+Log Date = 28-11-2026 9.57.21 AM
+Step= --GetAllItem DAL Fetching Data
+--------------------xxxxxxxx----------------------
+Log Date = 28-11-2026 9.58.41 AM
+Step= --ItemMaster List Open
+--------------------xxxxxxxx----------------------
+Log Date = 28-11-2026 9.58.41 AM
+Step= --GetallItemmaster BAL Called
+--------------------xxxxxxxx----------------------
+Log Date = 28-11-2026 9.58.41 AM
+Step= --GetAllItem DAL Fetching Data
+--------------------xxxxxxxx----------------------
+Log Date = 28-11-2026 10.02.56 AM
+Step= --ItemMaster List Open
+--------------------xxxxxxxx----------------------
+Log Date = 28-11-2026 10.02.56 AM
+Step= --GetallItemmaster BAL Called
+--------------------xxxxxxxx----------------------
+Log Date = 28-11-2026 10.02.56 AM
+Step= --GetAllItem DAL Fetching Data
+--------------------xxxxxxxx----------------------
+Log Date = 28-11-2026 10.03.01 AM
+Step= --GetAllItem Fill Fetched Data
+--------------------xxxxxxxx----------------------
+Log Date = 28-11-2026 10.03.01 AM
+Step= --GetAllItem DAL Fetched  Data returning
+--------------------xxxxxxxx----------------------
+Log Date = 28-11-2026 10.03.14 AM
+Step= --Create Popup opened
+--------------------xxxxxxxx----------------------
+Log Date = 28-11-2026 10.03.14 AM
+Step= --GetAllItem BAl Called
+--------------------xxxxxxxx----------------------
+Log Date = 28-11-2026 10.03.14 AM
+Step= --GetAllItem DAL Fetching Data
+--------------------xxxxxxxx----------------------
+Log Date = 28-11-2026 10.03.14 AM
+Step= --GetAllItem DAL Found Data
+--------------------xxxxxxxx----------------------
+Log Date = 28-11-2026 10.03.14 AM
+Step= --GetAllItem DAL Fetched Data
+--------------------xxxxxxxx----------------------
+Log Date = 28-11-2026 10.06.56 AM
+Step= --ItemMaster List Open
+--------------------xxxxxxxx----------------------
+Log Date = 28-11-2026 10.06.56 AM
+Step= --GetallItemmaster BAL Called
+--------------------xxxxxxxx----------------------
+Log Date = 28-11-2026 10.06.56 AM
+Step= --GetAllItem DAL Fetching Data
+--------------------xxxxxxxx----------------------
+Log Date = 28-11-2026 10.07.01 AM
+Step= --GetAllItem Fill Fetched Data
+--------------------xxxxxxxx----------------------
+Log Date = 28-11-2026 10.07.01 AM
+Step= --GetAllItem DAL Fetched  Data returning
+--------------------xxxxxxxx----------------------
+Log Date = 28-11-2026 10.07.10 AM
+Step= --Create Popup opened
+--------------------xxxxxxxx----------------------
+Log Date = 28-11-2026 10.07.10 AM
+Step= --GetAllItem BAl Called
+--------------------xxxxxxxx----------------------
+Log Date = 28-11-2026 10.07.10 AM
+Step= --GetAllItem DAL Fetching Data
+--------------------xxxxxxxx----------------------
+Log Date = 28-11-2026 10.07.11 AM
+Step= --GetAllItem DAL Found Data
+--------------------xxxxxxxx----------------------
+Log Date = 28-11-2026 10.07.11 AM
+Step= --GetAllItem DAL Fetched Data
+--------------------xxxxxxxx----------------------
+Log Date = 28-11-2026 10.12.31 AM
+Step= --ItemMaster List Open
+--------------------xxxxxxxx----------------------
+Log Date = 28-11-2026 10.12.31 AM
+Step= --GetallItemmaster BAL Called
+--------------------xxxxxxxx----------------------
+Log Date = 28-11-2026 10.12.31 AM
+Step= --GetAllItem DAL Fetching Data
+--------------------xxxxxxxx----------------------
+Log Date = 28-11-2026 10.12.36 AM
+Step= --GetAllItem Fill Fetched Data
+--------------------xxxxxxxx----------------------
+Log Date = 28-11-2026 10.12.36 AM
+Step= --GetAllItem DAL Fetched  Data returning
+--------------------xxxxxxxx----------------------
+Log Date = 28-11-2026 10.12.45 AM
+Step= --Create Popup opened
+--------------------xxxxxxxx----------------------
+Log Date = 28-11-2026 10.12.45 AM
+Step= --GetAllItem BAl Called
+--------------------xxxxxxxx----------------------
+Log Date = 28-11-2026 10.12.45 AM
+Step= --GetAllItem DAL Fetching Data
+--------------------xxxxxxxx----------------------
+Log Date = 28-11-2026 10.12.45 AM
+Step= --GetAllItem DAL Found Data
+--------------------xxxxxxxx----------------------
+Log Date = 28-11-2026 10.12.45 AM
+Step= --GetAllItem DAL Fetched Data
+--------------------xxxxxxxx----------------------
+Log Date = 28-11-2026 10.14.40 AM
+Step= --ItemMaster List Open
+--------------------xxxxxxxx----------------------
+Log Date = 28-11-2026 10.14.40 AM
+Step= --GetallItemmaster BAL Called
+--------------------xxxxxxxx----------------------
+Log Date = 28-11-2026 10.14.40 AM
+Step= --GetAllItem DAL Fetching Data
+--------------------xxxxxxxx----------------------
+Log Date = 28-11-2026 10.14.43 AM
+Step= --GetAllItem Fill Fetched Data
+--------------------xxxxxxxx----------------------
+Log Date = 28-11-2026 10.14.43 AM
+Step= --GetAllItem DAL Fetched  Data returning
+--------------------xxxxxxxx----------------------
+Log Date = 28-11-2026 10.14.45 AM
+Step= --Create Popup opened
+--------------------xxxxxxxx----------------------
+Log Date = 28-11-2026 10.14.45 AM
+Step= --GetAllItem BAl Called
+--------------------xxxxxxxx----------------------
+Log Date = 28-11-2026 10.14.45 AM
+Step= --GetAllItem DAL Fetching Data
+--------------------xxxxxxxx----------------------
+Log Date = 28-11-2026 10.14.45 AM
+Step= --GetAllItem DAL Found Data
+--------------------xxxxxxxx----------------------
+Log Date = 28-11-2026 10.14.45 AM
+Step= --GetAllItem DAL Fetched Data
+--------------------xxxxxxxx----------------------
+Log Date = 28-11-2026 10.15.32 AM
+Step= --Create item Post Directed
+--------------------xxxxxxxx----------------------
+Log Date = 28-11-2026 10.15.32 AM
+Step= --SaveItemNaster BAL Called
+--------------------xxxxxxxx----------------------
+Log Date = 28-11-2026 10.15.33 AM
+Step= Item Save Error: Procedure or function SaveItemMasterJune26N has too many arguments specified.
+--------------------xxxxxxxx----------------------
+Log Date = 28-11-2026 10.15.33 AM
+Step= --GetAllItem BAl Called
+--------------------xxxxxxxx----------------------
+Log Date = 28-11-2026 10.15.33 AM
+Step= --GetAllItem DAL Fetching Data
+--------------------xxxxxxxx----------------------
+Log Date = 28-11-2026 10.15.34 AM
+Step= --GetAllItem DAL Found Data
+--------------------xxxxxxxx----------------------
+Log Date = 28-11-2026 10.15.34 AM
+Step= --GetAllItem DAL Fetched Data
+--------------------xxxxxxxx----------------------
+Log Date = 28-11-2026 10.18.46 AM
+Step= --ItemMaster List Open
+--------------------xxxxxxxx----------------------
+Log Date = 28-11-2026 10.18.46 AM
+Step= --GetallItemmaster BAL Called
+--------------------xxxxxxxx----------------------
+Log Date = 28-11-2026 10.18.46 AM
+Step= --GetAllItem DAL Fetching Data
+--------------------xxxxxxxx----------------------
+Log Date = 28-11-2026 10.18.51 AM
+Step= --GetAllItem Fill Fetched Data
+--------------------xxxxxxxx----------------------
+Log Date = 28-11-2026 10.18.51 AM
+Step= --GetAllItem DAL Fetched  Data returning
+--------------------xxxxxxxx----------------------
+Log Date = 28-11-2026 10.19.06 AM
+Step= --Create Popup opened
+--------------------xxxxxxxx----------------------
+Log Date = 28-11-2026 10.19.06 AM
+Step= --GetAllItem BAl Called
+--------------------xxxxxxxx----------------------
+Log Date = 28-11-2026 10.19.06 AM
+Step= --GetAllItem DAL Fetching Data
+--------------------xxxxxxxx----------------------
+Log Date = 28-11-2026 10.19.06 AM
+Step= --GetAllItem DAL Found Data
+--------------------xxxxxxxx----------------------
+Log Date = 28-11-2026 10.19.06 AM
+Step= --GetAllItem DAL Fetched Data
+--------------------xxxxxxxx----------------------
+Log Date = 28-11-2026 10.19.49 AM
+Step= --Create item Post Directed
+--------------------xxxxxxxx----------------------
+Log Date = 28-11-2026 10.19.49 AM
+Step= --SaveItemNaster BAL Called
+--------------------xxxxxxxx----------------------
+Log Date = 28-11-2026 10.19.50 AM
+Step= Item Save Error: Procedure or function SaveItemMasterJune26N has too many arguments specified.
+--------------------xxxxxxxx----------------------
+Log Date = 28-11-2026 10.19.50 AM
+Step= --GetAllItem BAl Called
+--------------------xxxxxxxx----------------------
+Log Date = 28-11-2026 10.19.50 AM
+Step= --GetAllItem DAL Fetching Data
+--------------------xxxxxxxx----------------------
+Log Date = 28-11-2026 10.19.51 AM
+Step= --GetAllItem DAL Found Data
+--------------------xxxxxxxx----------------------
+Log Date = 28-11-2026 10.19.51 AM
+Step= --GetAllItem DAL Fetched Data
+--------------------xxxxxxxx----------------------
+Log Date = 28-11-2026 10.23.27 AM
+Step= --ItemMaster List Open
+--------------------xxxxxxxx----------------------
+Log Date = 28-11-2026 10.23.27 AM
+Step= --GetallItemmaster BAL Called
+--------------------xxxxxxxx----------------------
+Log Date = 28-11-2026 10.23.27 AM
+Step= --GetAllItem DAL Fetching Data
+--------------------xxxxxxxx----------------------
+Log Date = 28-11-2026 10.23.31 AM
+Step= --GetAllItem Fill Fetched Data
+--------------------xxxxxxxx----------------------
+Log Date = 28-11-2026 10.23.31 AM
+Step= --GetAllItem DAL Fetched  Data returning
+--------------------xxxxxxxx----------------------
+Log Date = 28-11-2026 10.23.57 AM
+Step= --Create Popup opened
+--------------------xxxxxxxx----------------------
+Log Date = 28-11-2026 10.23.57 AM
+Step= --GetAllItem BAl Called
+--------------------xxxxxxxx----------------------
+Log Date = 28-11-2026 10.23.57 AM
+Step= --GetAllItem DAL Fetching Data
+--------------------xxxxxxxx----------------------
+Log Date = 28-11-2026 10.23.57 AM
+Step= --GetAllItem DAL Found Data
+--------------------xxxxxxxx----------------------
+Log Date = 28-11-2026 10.23.57 AM
+Step= --GetAllItem DAL Fetched Data
+--------------------xxxxxxxx----------------------
+Log Date = 28-11-2026 10.24.37 AM
+Step= --Create item Post Directed
+--------------------xxxxxxxx----------------------
+Log Date = 28-11-2026 10.24.37 AM
+Step= --SaveItemNaster BAL Called
+--------------------xxxxxxxx----------------------
+Log Date = 28-11-2026 10.24.38 AM
+Step= --ItemMaster List Open
+--------------------xxxxxxxx----------------------
+Log Date = 28-11-2026 10.24.38 AM
+Step= --GetallItemmaster BAL Called
+--------------------xxxxxxxx----------------------
+Log Date = 28-11-2026 10.24.38 AM
+Step= --GetAllItem DAL Fetching Data
+--------------------xxxxxxxx----------------------
+Log Date = 28-11-2026 10.24.40 AM
+Step= --GetAllItem Fill Fetched Data
+--------------------xxxxxxxx----------------------
+Log Date = 28-11-2026 10.24.40 AM
+Step= --GetAllItem DAL Fetched  Data returning
+--------------------xxxxxxxx----------------------
+Log Date = 28-11-2026 10.24.43 AM
+Step= --Create Popup opened
+--------------------xxxxxxxx----------------------
+Log Date = 28-11-2026 10.24.43 AM
+Step= --GetAllItem BAl Called
+--------------------xxxxxxxx----------------------
+Log Date = 28-11-2026 10.24.43 AM
+Step= --GetAllItem DAL Fetching Data
+--------------------xxxxxxxx----------------------
+Log Date = 28-11-2026 10.24.43 AM
+Step= --GetAllItem DAL Found Data
+--------------------xxxxxxxx----------------------
+Log Date = 28-11-2026 10.24.43 AM
+Step= --GetAllItem DAL Fetched Data
+--------------------xxxxxxxx----------------------
+Log Date = 28-11-2026 10.25.29 AM
+Step= --Create item Post Directed
+--------------------xxxxxxxx----------------------
+Log Date = 28-11-2026 10.25.29 AM
+Step= --GetAllItem BAl Called
+--------------------xxxxxxxx----------------------
+Log Date = 28-11-2026 10.25.29 AM
+Step= --GetAllItem DAL Fetching Data
+--------------------xxxxxxxx----------------------
+Log Date = 28-11-2026 10.25.29 AM
+Step= --GetAllItem DAL Found Data
+--------------------xxxxxxxx----------------------
+Log Date = 28-11-2026 10.25.29 AM
+Step= --GetAllItem DAL Fetched Data
+--------------------xxxxxxxx----------------------
+Log Date = 28-11-2026 10.30.33 AM
+Step= --ItemMaster List Open
+--------------------xxxxxxxx----------------------
+Log Date = 28-11-2026 10.30.33 AM
+Step= --GetallItemmaster BAL Called
+--------------------xxxxxxxx----------------------
+Log Date = 28-11-2026 10.30.33 AM
+Step= --GetAllItem DAL Fetching Data
+--------------------xxxxxxxx----------------------
+Log Date = 28-11-2026 10.30.38 AM
+Step= --GetAllItem Fill Fetched Data
+--------------------xxxxxxxx----------------------
+Log Date = 28-11-2026 10.30.38 AM
+Step= --GetAllItem DAL Fetched  Data returning
+--------------------xxxxxxxx----------------------
+Log Date = 28-11-2026 10.30.53 AM
+Step= --Create Popup opened
+--------------------xxxxxxxx----------------------
+Log Date = 28-11-2026 10.30.53 AM
+Step= --GetAllItem BAl Called
+--------------------xxxxxxxx----------------------
+Log Date = 28-11-2026 10.30.53 AM
+Step= --GetAllItem DAL Fetching Data
+--------------------xxxxxxxx----------------------
+Log Date = 28-11-2026 10.30.54 AM
+Step= --GetAllItem DAL Found Data
+--------------------xxxxxxxx----------------------
+Log Date = 28-11-2026 10.30.54 AM
+Step= --GetAllItem DAL Fetched Data
+--------------------xxxxxxxx----------------------
+Log Date = 28-11-2026 10.31.55 AM
+Step= --Create item Post Directed
+--------------------xxxxxxxx----------------------
+Log Date = 28-11-2026 10.31.55 AM
+Step= --GetAllItem BAl Called
+--------------------xxxxxxxx----------------------
+Log Date = 28-11-2026 10.31.55 AM
+Step= --GetAllItem DAL Fetching Data
+--------------------xxxxxxxx----------------------
+Log Date = 28-11-2026 10.31.55 AM
+Step= --GetAllItem DAL Found Data
+--------------------xxxxxxxx----------------------
+Log Date = 28-11-2026 10.31.55 AM
+Step= --GetAllItem DAL Fetched Data
+--------------------xxxxxxxx----------------------
+Log Date = 28-11-2026 10.34.17 AM
+Step= --ItemMaster List Open
+--------------------xxxxxxxx----------------------
+Log Date = 28-11-2026 10.34.17 AM
+Step= --GetallItemmaster BAL Called
+--------------------xxxxxxxx----------------------
+Log Date = 28-11-2026 10.34.17 AM
+Step= --GetAllItem DAL Fetching Data
+--------------------xxxxxxxx----------------------
+Log Date = 28-11-2026 10.34.22 AM
+Step= --GetAllItem Fill Fetched Data
+--------------------xxxxxxxx----------------------
+Log Date = 28-11-2026 10.34.22 AM
+Step= --GetAllItem DAL Fetched  Data returning
+--------------------xxxxxxxx----------------------
+Log Date = 28-11-2026 10.34.36 AM
+Step= --Create Popup opened
+--------------------xxxxxxxx----------------------
+Log Date = 28-11-2026 10.34.36 AM
+Step= --GetAllItem BAl Called
+--------------------xxxxxxxx----------------------
+Log Date = 28-11-2026 10.34.36 AM
+Step= --GetAllItem DAL Fetching Data
+--------------------xxxxxxxx----------------------
+Log Date = 28-11-2026 10.34.36 AM
+Step= --GetAllItem DAL Found Data
+--------------------xxxxxxxx----------------------
+Log Date = 28-11-2026 10.34.36 AM
+Step= --GetAllItem DAL Fetched Data
+--------------------xxxxxxxx----------------------
+Log Date = 28-11-2026 10.35.16 AM
+Step= --Create item Post Directed
+--------------------xxxxxxxx----------------------
+Log Date = 28-11-2026 10.35.16 AM
+Step= --GetAllItem BAl Called
+--------------------xxxxxxxx----------------------
+Log Date = 28-11-2026 10.35.16 AM
+Step= --GetAllItem DAL Fetching Data
+--------------------xxxxxxxx----------------------
+Log Date = 28-11-2026 10.35.17 AM
+Step= --GetAllItem DAL Found Data
+--------------------xxxxxxxx----------------------
+Log Date = 28-11-2026 10.35.17 AM
+Step= --GetAllItem DAL Fetched Data
+--------------------xxxxxxxx----------------------
+Log Date = 28-11-2026 10.35.18 AM
+Step= --SaveItemNaster BAL Called
+--------------------xxxxxxxx----------------------
+Log Date = 28-11-2026 10.35.19 AM
+Step= --ItemMaster List Open
+--------------------xxxxxxxx----------------------
+Log Date = 28-11-2026 10.35.19 AM
+Step= --GetallItemmaster BAL Called
+--------------------xxxxxxxx----------------------
+Log Date = 28-11-2026 10.35.19 AM
+Step= --GetAllItem DAL Fetching Data
+--------------------xxxxxxxx----------------------
+Log Date = 28-11-2026 10.35.22 AM
+Step= --GetAllItem Fill Fetched Data
+--------------------xxxxxxxx----------------------
+Log Date = 28-11-2026 10.35.22 AM
+Step= --GetAllItem DAL Fetched  Data returning
+--------------------xxxxxxxx----------------------
+Log Date = 28-11-2026 10.47.01 AM
+Step= --ItemMaster List Open
+--------------------xxxxxxxx----------------------
+Log Date = 28-11-2026 10.47.01 AM
+Step= --GetallItemmaster BAL Called
+--------------------xxxxxxxx----------------------
+Log Date = 28-11-2026 10.47.01 AM
+Step= --GetAllItem DAL Fetching Data
+--------------------xxxxxxxx----------------------
+Log Date = 28-11-2026 10.47.06 AM
+Step= --GetAllItem Fill Fetched Data
+--------------------xxxxxxxx----------------------
+Log Date = 28-11-2026 10.47.06 AM
+Step= --GetAllItem DAL Fetched  Data returning
+--------------------xxxxxxxx----------------------
+Log Date = 28-11-2026 10.47.20 AM
+Step= --Create Popup opened
+--------------------xxxxxxxx----------------------
+Log Date = 28-11-2026 10.47.20 AM
+Step= --GetAllItem BAl Called
+--------------------xxxxxxxx----------------------
+Log Date = 28-11-2026 10.47.20 AM
+Step= --GetAllItem DAL Fetching Data
+--------------------xxxxxxxx----------------------
+Log Date = 28-11-2026 10.47.20 AM
+Step= --GetAllItem DAL Found Data
+--------------------xxxxxxxx----------------------
+Log Date = 28-11-2026 10.47.20 AM
+Step= --GetAllItem DAL Fetched Data
+--------------------xxxxxxxx----------------------
+Log Date = 28-11-2026 10.48.06 AM
+Step= --Create item Post Directed
+--------------------xxxxxxxx----------------------
+Log Date = 28-11-2026 10.48.06 AM
+Step= --GetAllItem BAl Called
+--------------------xxxxxxxx----------------------
+Log Date = 28-11-2026 10.48.06 AM
+Step= --GetAllItem DAL Fetching Data
+--------------------xxxxxxxx----------------------
+Log Date = 28-11-2026 10.48.06 AM
+Step= --GetAllItem DAL Found Data
+--------------------xxxxxxxx----------------------
+Log Date = 28-11-2026 10.48.06 AM
+Step= --GetAllItem DAL Fetched Data
+--------------------xxxxxxxx----------------------
+Log Date = 28-11-2026 10.48.07 AM
+Step= --SaveItemNaster BAL Called
+--------------------xxxxxxxx----------------------
+Log Date = 28-11-2026 10.48.08 AM
+Step= --ItemMaster List Open
+--------------------xxxxxxxx----------------------
+Log Date = 28-11-2026 10.48.08 AM
+Step= --GetallItemmaster BAL Called
+--------------------xxxxxxxx----------------------
+Log Date = 28-11-2026 10.48.08 AM
+Step= --GetAllItem DAL Fetching Data
+--------------------xxxxxxxx----------------------
+Log Date = 28-11-2026 10.48.12 AM
+Step= --GetAllItem Fill Fetched Data
+--------------------xxxxxxxx----------------------
+Log Date = 28-11-2026 10.48.12 AM
+Step= --GetAllItem DAL Fetched  Data returning
+--------------------xxxxxxxx----------------------
+Log Date = 28-11-2026 10.49.31 AM
+Step= --ItemMaster List Open
+--------------------xxxxxxxx----------------------
+Log Date = 28-11-2026 10.49.31 AM
+Step= --GetallItemmaster BAL Called
+--------------------xxxxxxxx----------------------
+Log Date = 28-11-2026 10.49.31 AM
+Step= --GetAllItem DAL Fetching Data
+--------------------xxxxxxxx----------------------
+Log Date = 28-11-2026 10.49.36 AM
+Step= --GetAllItem Fill Fetched Data
+--------------------xxxxxxxx----------------------
+Log Date = 28-11-2026 10.49.36 AM
+Step= --GetAllItem DAL Fetched  Data returning
+--------------------xxxxxxxx----------------------
+Log Date = 28-11-2026 10.49.47 AM
+Step= --Create Popup opened
+--------------------xxxxxxxx----------------------
+Log Date = 28-11-2026 10.49.47 AM
+Step= --GetAllItem BAl Called
+--------------------xxxxxxxx----------------------
+Log Date = 28-11-2026 10.49.47 AM
+Step= --GetAllItem DAL Fetching Data
+--------------------xxxxxxxx----------------------
+Log Date = 28-11-2026 10.49.48 AM
+Step= --GetAllItem DAL Found Data
+--------------------xxxxxxxx----------------------
+Log Date = 28-11-2026 10.49.48 AM
+Step= --GetAllItem DAL Fetched Data
+--------------------xxxxxxxx----------------------
+Log Date = 28-11-2026 10.50.20 AM
+Step= --Create item Post Directed
+--------------------xxxxxxxx----------------------
+Log Date = 28-11-2026 10.50.20 AM
+Step= --GetAllItem BAl Called
+--------------------xxxxxxxx----------------------
+Log Date = 28-11-2026 10.50.20 AM
+Step= --GetAllItem DAL Fetching Data
+--------------------xxxxxxxx----------------------
+Log Date = 28-11-2026 10.50.20 AM
+Step= --GetAllItem DAL Found Data
+--------------------xxxxxxxx----------------------
+Log Date = 28-11-2026 10.50.20 AM
+Step= --GetAllItem DAL Fetched Data
+--------------------xxxxxxxx----------------------
+Log Date = 28-11-2026 10.53.10 AM
+Step= --ItemMaster List Open
+--------------------xxxxxxxx----------------------
+Log Date = 28-11-2026 10.53.10 AM
+Step= --GetallItemmaster BAL Called
+--------------------xxxxxxxx----------------------
+Log Date = 28-11-2026 10.53.10 AM
+Step= --GetAllItem DAL Fetching Data
+--------------------xxxxxxxx----------------------
+Log Date = 28-11-2026 10.53.13 AM
+Step= --GetAllItem Fill Fetched Data
+--------------------xxxxxxxx----------------------
+Log Date = 28-11-2026 10.53.13 AM
+Step= --GetAllItem DAL Fetched  Data returning
+--------------------xxxxxxxx----------------------
+Log Date = 28-11-2026 10.53.20 AM
+Step= --Create Popup opened
+--------------------xxxxxxxx----------------------
+Log Date = 28-11-2026 10.53.20 AM
+Step= --GetAllItem BAl Called
+--------------------xxxxxxxx----------------------
+Log Date = 28-11-2026 10.53.20 AM
+Step= --GetAllItem DAL Fetching Data
+--------------------xxxxxxxx----------------------
+Log Date = 28-11-2026 10.53.21 AM
+Step= --GetAllItem DAL Found Data
+--------------------xxxxxxxx----------------------
+Log Date = 28-11-2026 10.53.21 AM
+Step= --GetAllItem DAL Fetched Data
+--------------------xxxxxxxx----------------------
+Log Date = 28-11-2026 10.53.44 AM
+Step= --Create item Post Directed
+--------------------xxxxxxxx----------------------
+Log Date = 28-11-2026 10.53.44 AM
+Step= --GetAllItem BAl Called
+--------------------xxxxxxxx----------------------
+Log Date = 28-11-2026 10.53.44 AM
+Step= --GetAllItem DAL Fetching Data
+--------------------xxxxxxxx----------------------
+Log Date = 28-11-2026 10.53.44 AM
+Step= --GetAllItem DAL Found Data
+--------------------xxxxxxxx----------------------
+Log Date = 28-11-2026 10.53.44 AM
+Step= --GetAllItem DAL Fetched Data
+--------------------xxxxxxxx----------------------
+Log Date = 28-11-2026 10.53.45 AM
+Step= --SaveItemNaster BAL Called
+--------------------xxxxxxxx----------------------
+Log Date = 28-11-2026 10.53.46 AM
+Step= --ItemMaster List Open
+--------------------xxxxxxxx----------------------
+Log Date = 28-11-2026 10.53.46 AM
+Step= --GetallItemmaster BAL Called
+--------------------xxxxxxxx----------------------
+Log Date = 28-11-2026 10.53.46 AM
+Step= --GetAllItem DAL Fetching Data
+--------------------xxxxxxxx----------------------
+Log Date = 28-11-2026 10.53.46 AM
+Step= --GetAllItem Fill Fetched Data
+--------------------xxxxxxxx----------------------
+Log Date = 28-11-2026 10.53.46 AM
+Step= --GetAllItem DAL Fetched  Data returning
+--------------------xxxxxxxx----------------------
+Log Date = 28-11-2026 10.53.53 AM
+Step= --Create Popup opened
+--------------------xxxxxxxx----------------------
+Log Date = 28-11-2026 10.53.53 AM
+Step= --GetAllItem BAl Called
+--------------------xxxxxxxx----------------------
+Log Date = 28-11-2026 10.53.53 AM
+Step= --GetAllItem DAL Fetching Data
+--------------------xxxxxxxx----------------------
+Log Date = 28-11-2026 10.53.54 AM
+Step= --GetAllItem DAL Found Data
+--------------------xxxxxxxx----------------------
+Log Date = 28-11-2026 10.53.54 AM
+Step= --GetAllItem DAL Fetched Data
+--------------------xxxxxxxx----------------------
+Log Date = 28-11-2026 10.54.30 AM
+Step= --Create item Post Directed
+--------------------xxxxxxxx----------------------
+Log Date = 28-11-2026 10.54.31 AM
+Step= --GetAllItem BAl Called
+--------------------xxxxxxxx----------------------
+Log Date = 28-11-2026 10.54.31 AM
+Step= --GetAllItem DAL Fetching Data
+--------------------xxxxxxxx----------------------
+Log Date = 28-11-2026 10.54.31 AM
+Step= --GetAllItem DAL Found Data
+--------------------xxxxxxxx----------------------
+Log Date = 28-11-2026 10.54.31 AM
+Step= --GetAllItem DAL Fetched Data
+--------------------xxxxxxxx----------------------
+Log Date = 28-11-2026 10.54.32 AM
+Step= --SaveItemNaster BAL Called
+--------------------xxxxxxxx----------------------
+Log Date = 28-11-2026 10.54.33 AM
+Step= Item Save Error: Procedure or function 'SaveItemMasterJune26ANB' expects parameter '@ItemName', which was not supplied.
+--------------------xxxxxxxx----------------------
+Log Date = 28-11-2026 10.54.33 AM
+Step= --GetAllItem BAl Called
+--------------------xxxxxxxx----------------------
+Log Date = 28-11-2026 10.54.33 AM
+Step= --GetAllItem DAL Fetching Data
+--------------------xxxxxxxx----------------------
+Log Date = 28-11-2026 10.54.33 AM
+Step= --GetAllItem DAL Found Data
+--------------------xxxxxxxx----------------------
+Log Date = 28-11-2026 10.54.33 AM
+Step= --GetAllItem DAL Fetched Data
+--------------------xxxxxxxx----------------------
+Log Date = 28-11-2026 10.58.24 AM
+Step= --ItemMaster List Open
+--------------------xxxxxxxx----------------------
+Log Date = 28-11-2026 10.58.24 AM
+Step= --GetallItemmaster BAL Called
+--------------------xxxxxxxx----------------------
+Log Date = 28-11-2026 10.58.24 AM
+Step= --GetAllItem DAL Fetching Data
+--------------------xxxxxxxx----------------------
+Log Date = 28-11-2026 10.58.28 AM
+Step= --GetAllItem Fill Fetched Data
+--------------------xxxxxxxx----------------------
+Log Date = 28-11-2026 10.58.28 AM
+Step= --GetAllItem DAL Fetched  Data returning
+--------------------xxxxxxxx----------------------
+Log Date = 28-11-2026 10.58.33 AM
+Step= --Create Popup opened
+--------------------xxxxxxxx----------------------
+Log Date = 28-11-2026 10.58.33 AM
+Step= --GetAllItem BAl Called
+--------------------xxxxxxxx----------------------
+Log Date = 28-11-2026 10.58.33 AM
+Step= --GetAllItem DAL Fetching Data
+--------------------xxxxxxxx----------------------
+Log Date = 28-11-2026 10.58.34 AM
+Step= --GetAllItem DAL Found Data
+--------------------xxxxxxxx----------------------
+Log Date = 28-11-2026 10.58.34 AM
+Step= --GetAllItem DAL Fetched Data
+--------------------xxxxxxxx----------------------
+Log Date = 28-11-2026 10.59.09 AM
+Step= --Create item Post Directed
+--------------------xxxxxxxx----------------------
+Log Date = 28-11-2026 10.59.10 AM
+Step= --GetAllItem BAl Called
+--------------------xxxxxxxx----------------------
+Log Date = 28-11-2026 10.59.10 AM
+Step= --GetAllItem DAL Fetching Data
+--------------------xxxxxxxx----------------------
+Log Date = 28-11-2026 10.59.10 AM
+Step= --GetAllItem DAL Found Data
+--------------------xxxxxxxx----------------------
+Log Date = 28-11-2026 10.59.10 AM
+Step= --GetAllItem DAL Fetched Data
+--------------------xxxxxxxx----------------------
+Log Date = 28-11-2026 11.01.18 AM
+Step= --ItemMaster List Open
+--------------------xxxxxxxx----------------------
+Log Date = 28-11-2026 11.01.18 AM
+Step= --GetallItemmaster BAL Called
+--------------------xxxxxxxx----------------------
+Log Date = 28-11-2026 11.01.18 AM
+Step= --GetAllItem DAL Fetching Data
+--------------------xxxxxxxx----------------------
+Log Date = 28-11-2026 11.01.22 AM
+Step= --GetAllItem Fill Fetched Data
+--------------------xxxxxxxx----------------------
+Log Date = 28-11-2026 11.01.22 AM
+Step= --GetAllItem DAL Fetched  Data returning
+--------------------xxxxxxxx----------------------
+Log Date = 28-11-2026 11.01.26 AM
+Step= --Create Popup opened
+--------------------xxxxxxxx----------------------
+Log Date = 28-11-2026 11.01.26 AM
+Step= --GetAllItem BAl Called
+--------------------xxxxxxxx----------------------
+Log Date = 28-11-2026 11.01.26 AM
+Step= --GetAllItem DAL Fetching Data
+--------------------xxxxxxxx----------------------
+Log Date = 28-11-2026 11.01.27 AM
+Step= --GetAllItem DAL Found Data
+--------------------xxxxxxxx----------------------
+Log Date = 28-11-2026 11.01.27 AM
+Step= --GetAllItem DAL Fetched Data
+--------------------xxxxxxxx----------------------
+Log Date = 28-11-2026 11.01.56 AM
+Step= --Create item Post Directed
+--------------------xxxxxxxx----------------------
+Log Date = 28-11-2026 11.01.56 AM
+Step= --GetAllItem BAl Called
+--------------------xxxxxxxx----------------------
+Log Date = 28-11-2026 11.01.56 AM
+Step= --GetAllItem DAL Fetching Data
+--------------------xxxxxxxx----------------------
+Log Date = 28-11-2026 11.01.57 AM
+Step= --GetAllItem DAL Found Data
+--------------------xxxxxxxx----------------------
+Log Date = 28-11-2026 11.01.57 AM
+Step= --GetAllItem DAL Fetched Data
+--------------------xxxxxxxx----------------------
+Log Date = 28-11-2026 11.02.34 AM
+Step= --Create item Post Directed
+--------------------xxxxxxxx----------------------
+Log Date = 28-11-2026 11.02.34 AM
+Step= --SaveItemNaster BAL Called
+--------------------xxxxxxxx----------------------
+Log Date = 28-11-2026 11.02.35 AM
+Step= --ItemMaster List Open
+--------------------xxxxxxxx----------------------
+Log Date = 28-11-2026 11.02.35 AM
+Step= --GetallItemmaster BAL Called
+--------------------xxxxxxxx----------------------
+Log Date = 28-11-2026 11.02.35 AM
+Step= --GetAllItem DAL Fetching Data
+--------------------xxxxxxxx----------------------
+Log Date = 28-11-2026 11.02.36 AM
+Step= --GetAllItem Fill Fetched Data
+--------------------xxxxxxxx----------------------
+Log Date = 28-11-2026 11.02.36 AM
+Step= --GetAllItem DAL Fetched  Data returning
+--------------------xxxxxxxx----------------------
+Log Date = 28-11-2026 11.04.27 AM
+Step= --ItemMaster List Open
+--------------------xxxxxxxx----------------------
+Log Date = 28-11-2026 11.04.27 AM
+Step= --GetallItemmaster BAL Called
+--------------------xxxxxxxx----------------------
+Log Date = 28-11-2026 11.04.27 AM
+Step= --GetAllItem DAL Fetching Data
+--------------------xxxxxxxx----------------------
+Log Date = 28-11-2026 11.04.30 AM
+Step= --GetAllItem Fill Fetched Data
+--------------------xxxxxxxx----------------------
+Log Date = 28-11-2026 11.04.30 AM
+Step= --GetAllItem DAL Fetched  Data returning
+--------------------xxxxxxxx----------------------
+Log Date = 28-11-2026 11.06.21 AM
+Step= --Create Popup opened
+--------------------xxxxxxxx----------------------
+Log Date = 28-11-2026 11.06.21 AM
+Step= --GetAllItem BAl Called
+--------------------xxxxxxxx----------------------
+Log Date = 28-11-2026 11.06.21 AM
+Step= --GetAllItem DAL Fetching Data
+--------------------xxxxxxxx----------------------
+Log Date = 28-11-2026 11.06.21 AM
+Step= --GetAllItem DAL Found Data
+--------------------xxxxxxxx----------------------
+Log Date = 28-11-2026 11.06.21 AM
+Step= --GetAllItem DAL Fetched Data
+--------------------xxxxxxxx----------------------
+Log Date = 28-11-2026 11.06.51 AM
+Step= --Create item Post Directed
+--------------------xxxxxxxx----------------------
+Log Date = 28-11-2026 11.06.52 AM
+Step= --GetAllItem BAl Called
+--------------------xxxxxxxx----------------------
+Log Date = 28-11-2026 11.06.52 AM
+Step= --GetAllItem DAL Fetching Data
+--------------------xxxxxxxx----------------------
+Log Date = 28-11-2026 11.06.52 AM
+Step= --GetAllItem DAL Found Data
+--------------------xxxxxxxx----------------------
+Log Date = 28-11-2026 11.06.52 AM
+Step= --GetAllItem DAL Fetched Data
+--------------------xxxxxxxx----------------------
+Log Date = 28-11-2026 11.07.01 AM
+Step= --Create item Post Directed
+--------------------xxxxxxxx----------------------
+Log Date = 28-11-2026 11.07.01 AM
+Step= --GetAllItem BAl Called
+--------------------xxxxxxxx----------------------
+Log Date = 28-11-2026 11.07.01 AM
+Step= --GetAllItem DAL Fetching Data
+--------------------xxxxxxxx----------------------
+Log Date = 28-11-2026 11.07.01 AM
+Step= --GetAllItem DAL Found Data
+--------------------xxxxxxxx----------------------
+Log Date = 28-11-2026 11.07.01 AM
+Step= --GetAllItem DAL Fetched Data
+--------------------xxxxxxxx----------------------
+Log Date = 28-11-2026 11.07.10 AM
+Step= --Create item Post Directed
+--------------------xxxxxxxx----------------------
+Log Date = 28-11-2026 11.07.11 AM
+Step= --SaveItemNaster BAL Called
+--------------------xxxxxxxx----------------------
+Log Date = 28-11-2026 11.07.12 AM
+Step= --ItemMaster List Open
+--------------------xxxxxxxx----------------------
+Log Date = 28-11-2026 11.07.12 AM
+Step= --GetallItemmaster BAL Called
+--------------------xxxxxxxx----------------------
+Log Date = 28-11-2026 11.07.12 AM
+Step= --GetAllItem DAL Fetching Data
+--------------------xxxxxxxx----------------------
+Log Date = 28-11-2026 11.07.14 AM
+Step= --GetAllItem Fill Fetched Data
+--------------------xxxxxxxx----------------------
+Log Date = 28-11-2026 11.07.14 AM
+Step= --GetAllItem DAL Fetched  Data returning
+--------------------xxxxxxxx----------------------
+Log Date = 28-11-2026 11.09.39 AM
+Step= --ItemMaster List Open
+--------------------xxxxxxxx----------------------
+Log Date = 28-11-2026 11.09.39 AM
+Step= --GetallItemmaster BAL Called
+--------------------xxxxxxxx----------------------
+Log Date = 28-11-2026 11.09.39 AM
+Step= --GetAllItem DAL Fetching Data
+--------------------xxxxxxxx----------------------
+Log Date = 28-11-2026 11.09.42 AM
+Step= --GetAllItem Fill Fetched Data
+--------------------xxxxxxxx----------------------
+Log Date = 28-11-2026 11.09.42 AM
+Step= --GetAllItem DAL Fetched  Data returning
+--------------------xxxxxxxx----------------------
+Log Date = 28-11-2026 11.09.50 AM
+Step= --Create Popup opened
+--------------------xxxxxxxx----------------------
+Log Date = 28-11-2026 11.09.50 AM
+Step= --GetAllItem BAl Called
+--------------------xxxxxxxx----------------------
+Log Date = 28-11-2026 11.09.50 AM
+Step= --GetAllItem DAL Fetching Data
+--------------------xxxxxxxx----------------------
+Log Date = 28-11-2026 11.09.50 AM
+Step= --GetAllItem DAL Found Data
+--------------------xxxxxxxx----------------------
+Log Date = 28-11-2026 11.09.50 AM
+Step= --GetAllItem DAL Fetched Data
+--------------------xxxxxxxx----------------------
+Log Date = 28-11-2026 11.10.19 AM
+Step= --Create item Post Directed
+--------------------xxxxxxxx----------------------
+Log Date = 28-11-2026 11.10.19 AM
+Step= --GetAllItem BAl Called
+--------------------xxxxxxxx----------------------
+Log Date = 28-11-2026 11.10.19 AM
+Step= --GetAllItem DAL Fetching Data
+--------------------xxxxxxxx----------------------
+Log Date = 28-11-2026 11.10.19 AM
+Step= --GetAllItem DAL Found Data
+--------------------xxxxxxxx----------------------
+Log Date = 28-11-2026 11.10.19 AM
+Step= --GetAllItem DAL Fetched Data
+--------------------xxxxxxxx----------------------
+Log Date = 28-11-2026 11.10.26 AM
+Step= --Create item Post Directed
+--------------------xxxxxxxx----------------------
+Log Date = 28-11-2026 11.10.26 AM
+Step= --GetAllItem BAl Called
+--------------------xxxxxxxx----------------------
+Log Date = 28-11-2026 11.10.26 AM
+Step= --GetAllItem DAL Fetching Data
+--------------------xxxxxxxx----------------------
+Log Date = 28-11-2026 11.10.26 AM
+Step= --GetAllItem DAL Found Data
+--------------------xxxxxxxx----------------------
+Log Date = 28-11-2026 11.10.26 AM
+Step= --GetAllItem DAL Fetched Data
+--------------------xxxxxxxx----------------------
+Log Date = 28-11-2026 11.10.38 AM
+Step= --Create item Post Directed
+--------------------xxxxxxxx----------------------
+Log Date = 28-11-2026 11.10.38 AM
+Step= --SaveItemNaster BAL Called
+--------------------xxxxxxxx----------------------
+Log Date = 28-11-2026 11.10.39 AM
+Step= --ItemMaster List Open
+--------------------xxxxxxxx----------------------
+Log Date = 28-11-2026 11.10.39 AM
+Step= --GetallItemmaster BAL Called
+--------------------xxxxxxxx----------------------
+Log Date = 28-11-2026 11.10.39 AM
+Step= --GetAllItem DAL Fetching Data
+--------------------xxxxxxxx----------------------
+Log Date = 28-11-2026 11.10.39 AM
+Step= --GetAllItem Fill Fetched Data
+--------------------xxxxxxxx----------------------
+Log Date = 28-11-2026 11.10.39 AM
+Step= --GetAllItem DAL Fetched  Data returning
+--------------------xxxxxxxx----------------------
+Log Date = 28-11-2026 11.10.50 AM
+Step= --Create Popup opened
+--------------------xxxxxxxx----------------------
+Log Date = 28-11-2026 11.10.50 AM
+Step= --GetAllItem BAl Called
+--------------------xxxxxxxx----------------------
+Log Date = 28-11-2026 11.10.50 AM
+Step= --GetAllItem DAL Fetching Data
+--------------------xxxxxxxx----------------------
+Log Date = 28-11-2026 11.10.50 AM
+Step= --GetAllItem DAL Found Data
+--------------------xxxxxxxx----------------------
+Log Date = 28-11-2026 11.10.50 AM
+Step= --GetAllItem DAL Fetched Data
+--------------------xxxxxxxx----------------------
+Log Date = 28-11-2026 11.11.22 AM
+Step= --Create item Post Directed
+--------------------xxxxxxxx----------------------
+Log Date = 28-11-2026 11.11.22 AM
+Step= --GetAllItem BAl Called
+--------------------xxxxxxxx----------------------
+Log Date = 28-11-2026 11.11.22 AM
+Step= --GetAllItem DAL Fetching Data
+--------------------xxxxxxxx----------------------
+Log Date = 28-11-2026 11.11.23 AM
+Step= --GetAllItem DAL Found Data
+--------------------xxxxxxxx----------------------
+Log Date = 28-11-2026 11.11.23 AM
+Step= --GetAllItem DAL Fetched Data
+--------------------xxxxxxxx----------------------
+Log Date = 28-11-2026 11.12.16 AM
+Step= --ItemMaster List Open
+--------------------xxxxxxxx----------------------
+Log Date = 28-11-2026 11.12.16 AM
+Step= --GetallItemmaster BAL Called
+--------------------xxxxxxxx----------------------
+Log Date = 28-11-2026 11.12.16 AM
+Step= --GetAllItem DAL Fetching Data
+--------------------xxxxxxxx----------------------
+Log Date = 28-11-2026 11.12.20 AM
+Step= --GetAllItem Fill Fetched Data
+--------------------xxxxxxxx----------------------
+Log Date = 28-11-2026 11.12.20 AM
+Step= --GetAllItem DAL Fetched  Data returning
+--------------------xxxxxxxx----------------------
+Log Date = 28-11-2026 11.12.22 AM
+Step= --Create Popup opened
+--------------------xxxxxxxx----------------------
+Log Date = 28-11-2026 11.12.22 AM
+Step= --GetAllItem BAl Called
+--------------------xxxxxxxx----------------------
+Log Date = 28-11-2026 11.12.22 AM
+Step= --GetAllItem DAL Fetching Data
+--------------------xxxxxxxx----------------------
+Log Date = 28-11-2026 11.12.23 AM
+Step= --GetAllItem DAL Found Data
+--------------------xxxxxxxx----------------------
+Log Date = 28-11-2026 11.12.23 AM
+Step= --GetAllItem DAL Fetched Data
+--------------------xxxxxxxx----------------------
+Log Date = 28-11-2026 11.12.33 AM
+Step= --Create item Post Directed
+--------------------xxxxxxxx----------------------
+Log Date = 28-11-2026 11.12.33 AM
+Step= --GetAllItem BAl Called
+--------------------xxxxxxxx----------------------
+Log Date = 28-11-2026 11.12.33 AM
+Step= --GetAllItem DAL Fetching Data
+--------------------xxxxxxxx----------------------
+Log Date = 28-11-2026 11.12.33 AM
+Step= --GetAllItem DAL Found Data
+--------------------xxxxxxxx----------------------
+Log Date = 28-11-2026 11.12.33 AM
+Step= --GetAllItem DAL Fetched Data
+--------------------xxxxxxxx----------------------
+Log Date = 28-11-2026 11.13.37 AM
+Step= --ItemMaster List Open
+--------------------xxxxxxxx----------------------
+Log Date = 28-11-2026 11.13.37 AM
+Step= --GetallItemmaster BAL Called
+--------------------xxxxxxxx----------------------
+Log Date = 28-11-2026 11.13.37 AM
+Step= --GetAllItem DAL Fetching Data
+--------------------xxxxxxxx----------------------
+Log Date = 28-11-2026 11.13.38 AM
+Step= --GetAllItem Fill Fetched Data
+--------------------xxxxxxxx----------------------
+Log Date = 28-11-2026 11.13.38 AM
+Step= --GetAllItem DAL Fetched  Data returning
+--------------------xxxxxxxx----------------------
+Log Date = 28-11-2026 11.13.41 AM
+Step= --Create Popup opened
+--------------------xxxxxxxx----------------------
+Log Date = 28-11-2026 11.13.41 AM
+Step= --GetAllItem BAl Called
+--------------------xxxxxxxx----------------------
+Log Date = 28-11-2026 11.13.41 AM
+Step= --GetAllItem DAL Fetching Data
+--------------------xxxxxxxx----------------------
+Log Date = 28-11-2026 11.13.41 AM
+Step= --GetAllItem DAL Found Data
+--------------------xxxxxxxx----------------------
+Log Date = 28-11-2026 11.13.41 AM
+Step= --GetAllItem DAL Fetched Data
+--------------------xxxxxxxx----------------------
+Log Date = 28-11-2026 11.13.52 AM
+Step= --Create item Post Directed
+--------------------xxxxxxxx----------------------
+Log Date = 28-11-2026 11.13.52 AM
+Step= --GetAllItem BAl Called
+--------------------xxxxxxxx----------------------
+Log Date = 28-11-2026 11.13.52 AM
+Step= --GetAllItem DAL Fetching Data
+--------------------xxxxxxxx----------------------
+Log Date = 28-11-2026 11.13.52 AM
+Step= --GetAllItem DAL Found Data
+--------------------xxxxxxxx----------------------
+Log Date = 28-11-2026 11.13.52 AM
+Step= --GetAllItem DAL Fetched Data
+--------------------xxxxxxxx----------------------
+Log Date = 28-11-2026 1.19.04 PM
+Step= --ItemMaster List Open
+--------------------xxxxxxxx----------------------
+Log Date = 28-11-2026 1.19.04 PM
+Step= --GetallItemmaster BAL Called
+--------------------xxxxxxxx----------------------
+Log Date = 28-11-2026 1.19.04 PM
+Step= --GetAllItem DAL Fetching Data
+--------------------xxxxxxxx----------------------
+Log Date = 28-11-2026 1.19.10 PM
+Step= --GetAllItem Fill Fetched Data
+--------------------xxxxxxxx----------------------
+Log Date = 28-11-2026 1.19.10 PM
+Step= --GetAllItem DAL Fetched  Data returning
+--------------------xxxxxxxx----------------------
+Log Date = 28-11-2026 1.19.19 PM
+Step= --Create Popup opened
+--------------------xxxxxxxx----------------------
+Log Date = 28-11-2026 1.19.19 PM
+Step= --GetAllItem BAl Called
+--------------------xxxxxxxx----------------------
+Log Date = 28-11-2026 1.19.19 PM
+Step= --GetAllItem DAL Fetching Data
+--------------------xxxxxxxx----------------------
+Log Date = 28-11-2026 1.19.20 PM
+Step= --GetAllItem DAL Found Data
+--------------------xxxxxxxx----------------------
+Log Date = 28-11-2026 1.19.20 PM
+Step= --GetAllItem DAL Fetched Data
+--------------------xxxxxxxx----------------------
+Log Date = 28-11-2026 1.20.10 PM
+Step= --Create item Post Directed
+--------------------xxxxxxxx----------------------
+Log Date = 28-11-2026 1.20.10 PM
+Step= --GetAllItem BAl Called
+--------------------xxxxxxxx----------------------
+Log Date = 28-11-2026 1.20.10 PM
+Step= --GetAllItem DAL Fetching Data
+--------------------xxxxxxxx----------------------
+Log Date = 28-11-2026 1.20.11 PM
+Step= --GetAllItem DAL Found Data
+--------------------xxxxxxxx----------------------
+Log Date = 28-11-2026 1.20.11 PM
+Step= --GetAllItem DAL Fetched Data
+--------------------xxxxxxxx----------------------
+Log Date = 28-11-2026 1.27.35 PM
+Step= --ItemMaster List Open
+--------------------xxxxxxxx----------------------
+Log Date = 28-11-2026 1.27.35 PM
+Step= --GetallItemmaster BAL Called
+--------------------xxxxxxxx----------------------
+Log Date = 28-11-2026 1.27.35 PM
+Step= --GetAllItem DAL Fetching Data
+--------------------xxxxxxxx----------------------
+Log Date = 28-11-2026 1.27.41 PM
+Step= --GetAllItem Fill Fetched Data
+--------------------xxxxxxxx----------------------
+Log Date = 28-11-2026 1.27.41 PM
+Step= --GetAllItem DAL Fetched  Data returning
+--------------------xxxxxxxx----------------------
+Log Date = 28-11-2026 1.28.16 PM
+Step= --Create Popup opened
+--------------------xxxxxxxx----------------------
+Log Date = 28-11-2026 1.28.16 PM
+Step= --GetAllItem BAl Called
+--------------------xxxxxxxx----------------------
+Log Date = 28-11-2026 1.28.16 PM
+Step= --GetAllItem DAL Fetching Data
+--------------------xxxxxxxx----------------------
+Log Date = 28-11-2026 1.28.16 PM
+Step= --GetAllItem DAL Found Data
+--------------------xxxxxxxx----------------------
+Log Date = 28-11-2026 1.28.16 PM
+Step= --GetAllItem DAL Fetched Data
+--------------------xxxxxxxx----------------------

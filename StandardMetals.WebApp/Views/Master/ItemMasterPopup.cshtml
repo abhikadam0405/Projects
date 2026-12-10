@@ -1,0 +1,176 @@
+﻿
+@model StandardMetals.MODEL.ItemMaster_MODEL_27March
+
+<script src="~/Scripts/jquery-3.7.0.min.js"></script>
+<script src="~/Scripts/bootstrap.min.js"></script>
+
+@using (Html.BeginForm("itemMasterFrm", "Master", FormMethod.Post))
+{
+    @Html.AntiForgeryToken()
+
+    @Html.ValidationSummary(false, "", new { @class = "text-danger" })
+
+    <div class="box box-info">
+        <div class="box-header with-border">
+            <h3 class="box-title">Item Information</h3>
+        </div>
+
+        <div class="box-body">
+            <div class="row">
+                <div class="col-md-6">
+                    <label>Item Name</label>
+                    @Html.EditorFor(m => m.ItemName,
+                        new { htmlAttributes = new { @class = "form-control" } })
+                </div>
+
+                <div class="col-md-6">
+                    <label>Item Code</label>
+                    @Html.EditorFor(m => m.ItemCode,
+                        new { htmlAttributes = new { @class = "form-control" } })
+                </div>
+
+                <div class="col-md-6">
+                    <label>Material</label>
+                    @Html.EditorFor(m => m.Material,
+                        new { htmlAttributes = new { @class = "form-control" } })
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <div class="box box-info">
+        <div class="box-header with-border">
+            <h3 class="box-title">Item Details</h3>
+        </div>
+
+        <div class="box-body">
+            <div class="row">
+                <div class="col-md-6">
+                    <label>Manufacturer</label>
+                    @Html.DropDownListFor(m => m.ManufacturerId,
+                        new SelectList(ViewBag.ManufacturerList,
+                            "ManufacturerId", "ManufacturerName"),
+                        "Select",
+                        new { @class = "form-control" })
+                </div>
+
+                <div class="col-md-6">
+                    <label>Category</label>
+                    @Html.DropDownListFor(m => m.ItemCategeryId,
+                        new SelectList(ViewBag.BindingCategory,
+                            "CategoryId", "CategoryName"),
+                        "Select",
+                        new { @class = "form-control" })
+                </div>
+
+                <div class="col-md-6">
+                    <label>Sub Category</label>
+                    @Html.DropDownListFor(m => m.ItemSubCatogoryId,
+                        Enumerable.Empty<SelectListItem>(),
+                        "Select",
+                        new { @class = "form-control" })
+                </div>
+
+                <div class="col-md-6">
+                    <label>Colour</label>
+                    @Html.DropDownListFor(m => m.ColourId,
+                        new SelectList(ViewBag.BindingColour,
+                            "ColourId", "ColourName"),
+                        "Select",
+                        new { @class = "form-control" })
+                </div>
+
+                <div class="col-md-6">
+                    <label>UOM</label>
+                    @Html.DropDownListFor(m => m.UOMId,
+                        new SelectList(ViewBag.BindUOM,
+                            "UOMId", "UOMName"),
+                        "Select",
+                        new { @class = "form-control" })
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <div class="box box-info">
+        <div class="box-header with-border">
+            <h3 class="box-title">GST and Pricing</h3>
+        </div>
+
+        <div class="box-body">
+            <div class="row">
+                <div class="col-md-6">
+                    <label>HSN Code</label>
+                    @Html.EditorFor(m => m.HSNCODE,
+                        new { htmlAttributes = new { @class = "form-control" } })
+                </div>
+
+                <div class="col-md-6">
+                    <label>GST Rate</label>
+                    @Html.EditorFor(m => m.GSTRate,
+                        new { htmlAttributes = new { @class = "form-control" } })
+                </div>
+
+                <div class="col-md-6">
+                    <label>Purchase Cost</label>
+                    @Html.EditorFor(m => m.PurchaseCost,
+                        new { htmlAttributes = new { @class = "form-control" } })
+                </div>
+
+                <div class="col-md-6">
+                    <label>Selling Price</label>
+                    @Html.EditorFor(m => m.SellingPrice,
+                        new { htmlAttributes = new { @class = "form-control" } })
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <div class="text-center">
+        <button type="submit" class="btn btn-success">
+            Submit
+        </button>
+
+        <button type="button" class="btn btn-default" data-dismiss="modal">
+            Cancel
+        </button>
+    </div>
+}
+
+@*<script>
+    // Load subcategories when the Category dropdown changes.
+    $(document).on("change", "#ItemCategeryId", function () {
+
+        var categoryId = $(this).val();
+
+        $("#ItemSubCatogoryId")
+            .empty()
+            .append('<option value="">Select</option>');
+
+        if (!categoryId || categoryId == "0") {
+            return;
+        }
+
+        $.ajax({
+            type: "POST",
+            url: '@Url.Action("GetItemSubCategoryAjax", "Master")',
+            data: { CategoryId: categoryId },
+            dataType: "json",
+
+            success: function (response) {
+                $.each(response, function (i, item) {
+                    $("#ItemSubCatogoryId").append(
+                        $("<option></option>")
+                            .val(item.ItemSubCatogoryId)
+                            .text(item.SubCategoryName)
+                    );
+                });
+            },
+
+            error: function () {
+                alert("Error loading SubCategory");
+            }
+        });
+    });
+</script>*@
+

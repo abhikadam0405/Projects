@@ -1,0 +1,483 @@
+﻿
+@model StandardMetals.MODEL.IndentMasterModel
+@using System
+@using System.Collections.Generic
+@using System.Web.Mvc
+@using (Html.BeginForm("SaveIndentMaster", "Master", FormMethod.Post, new { id = "frmIndent" }))
+{
+    @Html.AntiForgeryToken()
+    @Html.HiddenFor(m => m.IndentRowsJson, new { id = "IndentRowsJson" })
+
+    <style>
+
+        #frmIndent {
+            font-size: 12px;
+        }
+
+            #frmIndent .box {
+                margin-bottom: 8px;
+                border-top-width: 2px;
+            }
+
+            #frmIndent .box-header {
+                padding: 5px 10px;
+            }
+
+            #frmIndent .box-title {
+                font-size: 14px;
+                font-weight: 600;
+            }
+
+            #frmIndent .box-body {
+                padding: 8px 10px;
+            }
+
+            #frmIndent .form-group {
+                margin-bottom: 7px;
+            }
+
+            #frmIndent label {
+                margin-bottom: 3px;
+                font-size: 12px;
+            }
+
+            #frmIndent .form-control {
+                height: 30px;
+                padding: 4px 7px;
+                font-size: 12px;
+            }
+
+            #frmIndent textarea.form-control {
+                height: 55px;
+                resize: vertical;
+            }
+
+            #frmIndent .btn {
+                padding: 5px 10px;
+                font-size: 12px;
+            }
+
+            #frmIndent .table {
+                margin-bottom: 0;
+                font-size: 11px;
+            }
+
+                #frmIndent .table th, #frmIndent .table td {
+                    padding: 4px 6px;
+                    white-space: nowrap;
+                    vertical-align: middle;
+                }
+
+            #frmIndent .indent-grid-scroll {
+                max-height: 180px;
+                overflow: auto;
+            }
+    </style>
+    <!-- INDENT MASTER INFORMATION -->
+    <div class="box box-info">
+        <div class="box-header with-border">
+            <h3 class="box-title">Indent Information</h3>
+        </div>
+        <div class="box-body">
+            <div class="row">
+                <div class="col-md-3 form-group">
+                    <label>Indent No</label>
+                    @Html.TextBoxFor(m => m.IndentNoAutoGen,
+                        new { @class = "form-control", @readonly = "readonly" })
+                </div>
+                <div class="col-md-3 form-group">
+                    <label>Indent Date</label>
+                    @Html.TextBoxFor(m => m.IndentDate,
+                        "{0:yyyy-MM-dd}",
+                        new { @class = "form-control", type = "date", @readonly = "readonly" })
+                </div>
+                <div class="col-md-3 form-group">
+                    <label>Indent Time</label>
+                    @Html.TextBoxFor(m => m.IndentTime,new { @class = "form-control", @readonly = "readonly" })
+                </div>
+                <div class="col-md-3 form-group">
+                    <label>Indent Type</label>
+                    @Html.DropDownListFor(m => m.IndentTypeId,(IEnumerable<SelectListItem>)ViewBag.IndentTypeList,
+                        "Select Indent Type",
+                        new { @class = "form-control", required = "required" })
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- ITEM DETAILS -->
+    <div class="box box-info">
+        <div class="box-header with-border">
+            <h3 class="box-title">Item Details</h3>
+        </div>
+        <div class="box-body">
+            <div class="row">
+                <div class="col-md-4 form-group">
+                    <label>Item Name</label>
+                    @Html.DropDownList("ItemName",
+                        (IEnumerable<SelectListItem>)ViewBag.ItemNameList,
+                        "Select Item Name",
+                        new { @class = "form-control", id = "ItemName" })
+                </div>
+                <div class="col-md-4 form-group">
+                    <label>Item Code</label>
+                    @Html.DropDownList("ItemCodeDropdown",
+                        (IEnumerable<SelectListItem>)ViewBag.ItemCodeList,
+                        "Select Item Code",
+                        new { @class = "form-control", id = "ItemCodeDropdown" })
+                </div>
+                <div class="col-md-4 form-group">
+                    <label>Description</label>
+                    <input type="text" id="Description" class="form-control" readonly />
+                </div>
+                <div class="col-md-4 form-group">
+                    <label>Specification</label>
+                    <input type="text" id="Specification" class="form-control" readonly />
+                </div>
+                <div class="col-md-4 form-group">
+                    <label>Drawing No</label>
+                    <input type="text" id="DrawingNo" class="form-control" readonly />
+                </div>
+                <div class="col-md-4 form-group">
+                    <label>Department</label>
+                    @Html.DropDownList("DepartmentId",
+                        (IEnumerable<SelectListItem>)ViewBag.DepartmentList,
+                        "Select Department",
+                        new { @class = "form-control", id = "DepartmentId" })
+                </div>
+                <div class="col-md-4 form-group">
+                    <label>Purpose</label>
+                    <input type="text" id="Purpose" class="form-control" maxlength="50" />
+                </div>
+                <div class="col-md-4 form-group">
+                    <label>Current Stock</label>
+                    <input type="number" id="CurrentStock" class="form-control" value="0" step="0.01"readonly />@*,@Readonly="Readonly"*@
+                </div>
+                <div class="col-md-4 form-group">
+                    <label>Required Date</label>
+                    <input type="date" id="RequiredDate" class="form-control"
+                           value="@DateTime.Today.ToString("yyyy-MM-dd")" />
+                </div>
+                <div class="col-md-4 form-group">
+                    <label>Required Quantity</label>
+                    <input type="number" id="ToOrderQuantity" class="form-control" step="0.01" />
+                </div>
+                <div class="col-md-4 form-group">
+                    <label>Required Quantity Unit</label>
+                    @Html.DropDownList("ToOrderUnit",(IEnumerable<SelectListItem>)ViewBag.UnitList,"--Select--",new { @class = "form-control", id = "ToOrderUnit", @Readonly = "Readonly" })
+                </div>
+                <div class="col-md-2 form-group">
+                    <label>&nbsp;</label>
+                    <button type="button" id="btnAddIndentItem" class="btn btn-success form-control">
+                        <i class="fa fa-plus"></i> Add Item
+                    </button>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- INDENT ITEM GRID -->
+    <div class="box box-info">
+        <div class="box-header with-border">
+            <h3 class="box-title">Indent Item Details</h3>
+        </div>
+        <div class="box-body">
+            <div class="table-responsive indent-grid-scroll">
+                <table id="indentItemTable" class="table table-bordered table-striped table-hover">
+                    <thead>
+                        <tr style="background-color:aliceblue;">
+                            <th>Item Name</th>
+                            <th>Item Code</th>
+                            <th>Description</th>
+                            <th>Specification</th>
+                            <th>Drawing No</th>
+                            <th>Department</th>
+                            <th>Purpose</th>
+                            <th>Current Stock</th>
+                            <th>Required Date</th>
+                            <th>Required Quantity</th>
+                            <th>Unit</th>
+                            <th>Action</th>
+                        </tr>
+                    </thead>
+                    <tbody id="indentItemTableBody">
+                        <tr>
+                            <td colspan="12" class="text-center text-muted">No items added.</td>
+                        </tr>
+                    </tbody>
+                </table>
+            </div>
+        </div>
+    </div>
+
+    <!-- ADDITIONAL INFORMATION -->
+    <div class="box box-info">
+        <div class="box-header with-border">
+            <h3 class="box-title">Additional Information</h3>
+        </div>
+        <div class="box-body">
+            <div class="row">
+                <div class="col-md-8 form-group">
+                    <label>Remark</label>
+                    @Html.TextAreaFor(m => m.Remark,
+                        new {
+                            @class = "form-control",
+                            rows = "3",
+                            maxlength = "150",
+                            placeholder = "Enter Remark"
+                        })
+                </div>
+                <div class="col-md-4 form-group">
+                    <label>Prepared By</label>
+                    @Html.TextBoxFor(m => m.CreatedBy,new {@class = "form-control",placeholder = "Prepared By",@Value = Session["UserName"], @readonly = "readonly"})
+
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- ACTION BUTTONS -->
+    <div class="text-center" style="margin-bottom:20px;">
+        <button type="submit" id="btnSaveIndent" class="btn btn-success">
+            <i class="fa fa-save"></i> Save
+        </button>
+        <button type="reset" id="btnResetIndent" class="btn btn-warning">Reset</button>
+        <button type="button" class="btn btn-danger" data-dismiss="modal">Cancel</button>
+    </div>
+}
+<script>
+(function () {
+
+    var indentRows = [];
+
+    // CLEAR ITEM DETAILS
+    function clearItemDetails() {
+        $("#ItemName").val("");
+        $("#ItemCodeDropdown").val("");
+        $("#Description").val("");
+        $("#Specification").val("");
+        $("#DrawingNo").val("");
+        $("#ToOrderUnit").val("");
+    }
+
+    // GET ITEM DETAILS
+    function loadIndentItemDetails(itemCode) {
+
+        if (!itemCode) {
+            clearItemDetails();
+            return;
+        }
+
+        $.ajax({
+            url: '@Url.Action("GetIndentItemDetails", "Master")',
+            type: 'GET',
+            data: { itemCode: itemCode },
+
+            success: function (data) {
+
+                if (data && data.ItemCode) {
+
+                    $("#ItemCodeDropdown").val(data.ItemCode);
+                    $("#ItemName").val(data.ItemCode);
+                    $("#CurrentStock").val(data.CurrentStock || 0);
+                    $("#Description").val(data.Description || "");
+                    $("#Specification").val(data.Specification || "");
+                    $("#DrawingNo").val(data.DrawingNo || "");
+                    $("#ToOrderUnit").val(data.UnitId || "");
+
+                } else {
+                    clearItemDetails();
+                    alert("Item details not found.");
+                }
+            },
+
+            error: function (xhr) {
+                console.log(xhr.responseText);
+                alert("Error while fetching item details.");
+            }
+        });
+    }
+
+    // ITEM NAME CHANGE
+    $(document).off("change.indent", "#ItemName");
+    $(document).on("change.indent", "#ItemName", function () {
+        loadIndentItemDetails($(this).val());
+    });
+
+    // ITEM CODE CHANGE
+    $(document).off("change.indent", "#ItemCodeDropdown");
+    $(document).on("change.indent", "#ItemCodeDropdown", function () {
+        loadIndentItemDetails($(this).val());
+    });
+
+    // ADD ITEM
+    $(document).off("click.indent", "#btnAddIndentItem");
+    $(document).on("click.indent", "#btnAddIndentItem", function () {
+
+        var itemCode = $("#ItemCodeDropdown").val();
+        var itemName = $("#ItemName option:selected").text();
+        var description = $("#Description").val();
+        var specification = $("#Specification").val();
+        var drawingNo = $("#DrawingNo").val();
+        var departmentId = $("#DepartmentId").val();
+        var departmentName = $("#DepartmentId option:selected").text();
+        var purpose = $("#Purpose").val();
+        var currentStock = $("#CurrentStock").val();
+        var requiredDate = $("#RequiredDate").val();
+        var quantity = $("#ToOrderQuantity").val();
+        var unitId = $("#ToOrderUnit").val();
+        var unitName = $("#ToOrderUnit option:selected").text();
+
+        if (!itemCode || !departmentId || !quantity || parseFloat(quantity) <= 0 || !requiredDate || !unitId) {
+            alert("Please select Item, Department, Required Date, Unit and enter Required Quantity.");
+            return;
+        }
+
+        // PREVENT DUPLICATE ITEM
+        var exists = indentRows.some(function (x) {
+            return x.ItemCode.toLowerCase() === itemCode.toLowerCase();
+        });
+
+        if (exists) {
+            alert("This Item is already added.");
+            return;
+        }
+
+        indentRows.push({
+            ItemName: itemName,
+            ItemCode: itemCode,
+            Description: description,
+            Specification: specification,
+            DrawingNo: drawingNo,
+            DepartmentId: parseInt(departmentId),
+            DepartmentName: departmentName,
+            Purpose: purpose,
+            CurrentStock: parseFloat(currentStock || 0),
+            RequiredDate: requiredDate,
+            ToOrderQuantity: parseFloat(quantity),
+            ToOrderUnit: unitId,
+            UnitName: unitName
+        });
+
+        renderIndentGrid();
+        clearItemDetails();
+
+        $("#DepartmentId").val("");
+        $("#Purpose").val("");
+        $("#CurrentStock").val("0");
+        $("#RequiredDate").val("@DateTime.Today.ToString("yyyy-MM-dd")");
+        $("#ToOrderQuantity").val("");
+    });
+
+    // RENDER GRID
+    function renderIndentGrid() {
+
+        var tbody = $("#indentItemTableBody");
+        tbody.empty();
+
+        if (indentRows.length === 0) {
+            tbody.append('<tr><td colspan="12" class="text-center text-muted">No items added.</td></tr>');
+        }
+
+        $.each(indentRows, function (index, item) {
+
+            var row = $("<tr>");
+
+            $("<td>").text(item.ItemName).appendTo(row);
+            $("<td>").text(item.ItemCode).appendTo(row);
+            $("<td>").text(item.Description).appendTo(row);
+            $("<td>").text(item.Specification).appendTo(row);
+            $("<td>").text(item.DrawingNo).appendTo(row);
+            $("<td>").text(item.DepartmentName).appendTo(row);
+            $("<td>").text(item.Purpose).appendTo(row);
+            $("<td>").text(item.CurrentStock).appendTo(row);
+            $("<td>").text(item.RequiredDate).appendTo(row);
+            $("<td>").text(item.ToOrderQuantity).appendTo(row);
+            $("<td>").text(item.UnitName).appendTo(row);
+
+            var removeButton = $("<button>")
+                .attr("type", "button")
+                .addClass("btn btn-danger btn-sm")
+                .text("Remove")
+                .on("click", function () {
+                    indentRows.splice(index, 1);
+                    renderIndentGrid();
+                });
+
+            $("<td>").append(removeButton).appendTo(row);
+            tbody.append(row);
+        });
+
+        $("#IndentRowsJson").val(JSON.stringify(indentRows));
+    }
+
+    // SAVE INDENT
+    $(document).off("submit.indent", "#frmIndent");
+    $(document).on("submit.indent", "#frmIndent", function (e) {
+
+        e.preventDefault();
+
+        if (indentRows.length === 0) {
+            alert("Please add at least one item.");
+            return false;
+        }
+
+        $("#IndentRowsJson").val(JSON.stringify(indentRows));
+
+        var form = $(this);
+        var button = $("#btnSaveIndent");
+
+        button.prop("disabled", true).html("Saving...");
+
+        $.ajax({
+            url: form.attr("action"),
+            type: "POST",
+            data: form.serialize(),
+
+            success: function (response) {
+
+                if (response.success) {
+
+                    alert(response.message);
+                    $("#indentModal").modal("hide");
+
+                    if (response.redirectUrl) {
+                        window.location.href = response.redirectUrl;
+                    }
+
+                } else {
+
+                    alert(response.message || "Unable to save Indent.");
+                    button.prop("disabled", false).html('<i class="fa fa-save"></i> Save');
+                }
+            },
+
+            error: function (xhr) {
+
+                console.log(xhr.responseText);
+                alert("Error while saving Indent.");
+                button.prop("disabled", false).html('<i class="fa fa-save"></i> Save');
+            }
+        });
+
+        return false;
+    });
+
+    // RESET
+    $(document).off("click.indent", "#btnResetIndent");
+    $(document).on("click.indent", "#btnResetIndent", function () {
+
+        indentRows = [];
+        $("#IndentRowsJson").val("");
+        renderIndentGrid();
+        clearItemDetails();
+
+        $("#DepartmentId").val("");
+        $("#Purpose").val("");
+        $("#CurrentStock").val("0");
+        $("#RequiredDate").val("@DateTime.Today.ToString("yyyy-MM-dd")");
+        $("#ToOrderQuantity").val("");
+    });
+
+})();
+</script>

@@ -1,0 +1,190 @@
+﻿
+@model StandardMetals.MODEL.CustomerMasterModel
+
+@Scripts.Render("~/bundles/jqueryval")
+
+@if (ViewBag.ErrorMessage != null)
+{
+    <div class="alert alert-danger">
+        @ViewBag.ErrorMessage
+    </div>
+}
+
+<div class="box box-info" style="margin-bottom:0;">
+
+    @using (Html.BeginForm("UpdateCustomer", "Master",FormMethod.Post, new { id = "editCustomerForm" }))
+    {
+        @Html.AntiForgeryToken()
+
+        @Html.ValidationSummary(false, "", new { @class = "text-danger" })
+
+        @Html.HiddenFor(m => m.Id)
+
+        <div class="box-body">
+
+            <table class="table-condensed table-hover table-responsive"
+                   width="100%">
+
+                <!-- ROW 1 -->
+                <tr>
+                    <th width="15%">Customer Code</th>
+                    <td width="35%">
+                        @Html.TextBoxFor(m => m.CustCode,new { @class = "form-control", placeholder = "Customer Code", @readonly = "readonly" })
+
+                        @Html.ValidationMessageFor(m => m.CustCode, "",new { @class = "text-danger" })
+                    </td>
+
+                    <th width="15%">Customer Name</th>
+                    <td width="35%">
+                        @Html.TextBoxFor(m => m.CustName,
+                            new { @class = "form-control", placeholder = "Customer Name" , @readonly = "readonly" })
+
+                        @Html.ValidationMessageFor(m => m.CustName, "",
+                            new { @class = "text-danger" })
+                    </td>
+                </tr>
+
+                <!-- ROW 2 -->
+                <tr>
+                    <th>Contact Person</th>
+                    <td>
+                        @Html.TextBoxFor(m => m.ContactPerson,
+                            new { @class = "form-control", placeholder = "Contact Person" })
+                    </td>
+
+                    <th>Branch</th>
+                    <td>
+                        @Html.TextBoxFor(m => m.Branch,
+                            new { @class = "form-control", placeholder = "Branch" })
+                    </td>
+                </tr>
+
+                <!-- ROW 3 -->
+                <tr>
+                    <th>Address 1</th>
+                    <td>
+                        @Html.TextBoxFor(m => m.Address1,
+                            new { @class = "form-control", placeholder = "Address 1" })
+                    </td>
+
+                    <th>Address 2</th>
+                    <td>
+                        @Html.TextBoxFor(m => m.Address2,
+                            new { @class = "form-control", placeholder = "Address 2" })
+                    </td>
+                </tr>
+
+                <!-- ROW 4 -->
+                <tr>
+                    <th>Country</th>
+                    <td>
+                        @Html.DropDownListFor(m => m.CountryId,
+                            new SelectList(ViewBag.BindCountry,
+                                "CountryId", "Country", Model.CountryId),
+                            "Select Country",
+                            new { @class = "form-control", id = "EditCountryId" })
+                    </td>
+
+                    <th>State</th>
+                    <td>
+                        @Html.DropDownListFor(m => m.StateId,
+                            new SelectList(ViewBag.BindState,
+                                "StateId", "State", Model.StateId),
+                            "Select State",
+                            new { @class = "form-control", id = "EditStateId*@" })
+                    </td>
+                </tr>
+
+                <!-- ROW 5 -->
+                <tr>
+                    <th>City</th>
+                    <td>
+                        @Html.TextBoxFor(m => m.City,
+                            new { @class = "form-control", placeholder = "City" })
+                    </td>
+
+                    <th>Pin Code</th>
+                    <td>
+                        @Html.TextBoxFor(m => m.PinCode,
+                            new { @class = "form-control", placeholder = "Pin Code" })
+                    </td>
+                </tr>
+
+                <!-- ROW 6 -->
+                <tr>
+                    <th>Email ID</th>
+                    <td>
+                        @Html.TextBoxFor(m => m.EmailID,
+                            new { @class = "form-control", placeholder = "Email ID" })
+                    </td>
+
+                    <th>Mobile</th>
+                    <td>
+                        @Html.TextBoxFor(m => m.Mobile,
+                            new { @class = "form-control", placeholder = "Mobile" })
+                    </td>
+                </tr>
+
+                <!-- ROW 7 -->
+                <tr>
+                    <th>Telephone</th>
+                    <td>
+                        @Html.TextBoxFor(m => m.Telephone,
+                            new { @class = "form-control", placeholder = "Telephone" })
+                    </td>
+
+                    <th>Fax</th>
+                    <td>
+                        @Html.TextBoxFor(m => m.Fax,
+                            new { @class = "form-control", placeholder = "Fax" })
+                    </td>
+                </tr>
+
+                <!-- ROW 8 -->
+                <tr>
+                    <th>Website</th>
+                    <td>
+                        @Html.TextBoxFor(m => m.Website,
+                            new { @class = "form-control", placeholder = "Website" })
+                    </td>
+
+                    <th>GSTIN</th>
+                    <td>
+                        @Html.TextBoxFor(m => m.GSTIN,
+                            new { @class = "form-control", placeholder = "GSTIN" })
+                    </td>
+                </tr>
+
+                <!-- ROW 9 -->
+                <tr>
+                    <th>Remarks</th>
+                    <td colspan="3">
+                        @Html.TextAreaFor(m => m.Remarks,
+                            new { @class = "form-control", rows = "2", placeholder = "Remarks" })
+                    </td>
+                </tr>
+
+                <!-- BUTTONS -->
+                <tr>
+                    <td colspan="4" class="text-center"
+                        style="padding-top:20px;">
+
+                        <button type="submit" id="btnUpdateCustomer"
+                                class="btn btn-primary">
+                            <i class="fa fa-save"></i> Update Customer
+                        </button>
+
+                        <button type="button" class="btn btn-default"
+                                data-dismiss="modal">
+                            Close
+                        </button>
+
+                    </td>
+                </tr>
+
+            </table>
+
+        </div>
+    }
+
+</div>

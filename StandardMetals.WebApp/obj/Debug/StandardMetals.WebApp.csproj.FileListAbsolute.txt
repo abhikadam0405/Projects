@@ -1,0 +1,492 @@
+C:\Other Drive\F\Apps\StandardMetals_MVC Project\StandartMetalsERP\StandardMetals.WebApp\bin\StandardMetals.WebApp.dll.config
+C:\Other Drive\F\Apps\StandardMetals_MVC Project\StandartMetalsERP\StandardMetals.WebApp\bin\StandardMetals.WebApp.dll
+C:\Other Drive\F\Apps\StandardMetals_MVC Project\StandartMetalsERP\StandardMetals.WebApp\bin\StandardMetals.WebApp.pdb
+C:\Other Drive\F\Apps\StandardMetals_MVC Project\StandartMetalsERP\StandardMetals.WebApp\bin\roslyn\csc.exe
+C:\Other Drive\F\Apps\StandardMetals_MVC Project\StandartMetalsERP\StandardMetals.WebApp\bin\roslyn\csc.exe.config
+C:\Other Drive\F\Apps\StandardMetals_MVC Project\StandartMetalsERP\StandardMetals.WebApp\bin\roslyn\csc.rsp
+C:\Other Drive\F\Apps\StandardMetals_MVC Project\StandartMetalsERP\StandardMetals.WebApp\bin\roslyn\csi.exe
+C:\Other Drive\F\Apps\StandardMetals_MVC Project\StandartMetalsERP\StandardMetals.WebApp\bin\roslyn\csi.exe.config
+C:\Other Drive\F\Apps\StandardMetals_MVC Project\StandartMetalsERP\StandardMetals.WebApp\bin\roslyn\csi.rsp
+C:\Other Drive\F\Apps\StandardMetals_MVC Project\StandartMetalsERP\StandardMetals.WebApp\bin\roslyn\Microsoft.Build.Tasks.CodeAnalysis.dll
+C:\Other Drive\F\Apps\StandardMetals_MVC Project\StandartMetalsERP\StandardMetals.WebApp\bin\roslyn\Microsoft.CodeAnalysis.CSharp.dll
+C:\Other Drive\F\Apps\StandardMetals_MVC Project\StandartMetalsERP\StandardMetals.WebApp\bin\roslyn\Microsoft.CodeAnalysis.CSharp.Scripting.dll
+C:\Other Drive\F\Apps\StandardMetals_MVC Project\StandartMetalsERP\StandardMetals.WebApp\bin\roslyn\Microsoft.CodeAnalysis.dll
+C:\Other Drive\F\Apps\StandardMetals_MVC Project\StandartMetalsERP\StandardMetals.WebApp\bin\roslyn\Microsoft.CodeAnalysis.Scripting.dll
+C:\Other Drive\F\Apps\StandardMetals_MVC Project\StandartMetalsERP\StandardMetals.WebApp\bin\roslyn\Microsoft.CodeAnalysis.VisualBasic.dll
+C:\Other Drive\F\Apps\StandardMetals_MVC Project\StandartMetalsERP\StandardMetals.WebApp\bin\roslyn\Microsoft.CSharp.Core.targets
+C:\Other Drive\F\Apps\StandardMetals_MVC Project\StandartMetalsERP\StandardMetals.WebApp\bin\roslyn\Microsoft.DiaSymReader.Native.amd64.dll
+C:\Other Drive\F\Apps\StandardMetals_MVC Project\StandartMetalsERP\StandardMetals.WebApp\bin\roslyn\Microsoft.DiaSymReader.Native.x86.dll
+C:\Other Drive\F\Apps\StandardMetals_MVC Project\StandartMetalsERP\StandardMetals.WebApp\bin\roslyn\Microsoft.Managed.Core.targets
+C:\Other Drive\F\Apps\StandardMetals_MVC Project\StandartMetalsERP\StandardMetals.WebApp\bin\roslyn\Microsoft.VisualBasic.Core.targets
+C:\Other Drive\F\Apps\StandardMetals_MVC Project\StandartMetalsERP\StandardMetals.WebApp\bin\roslyn\System.AppContext.dll
+C:\Other Drive\F\Apps\StandardMetals_MVC Project\StandartMetalsERP\StandardMetals.WebApp\bin\roslyn\System.Collections.Immutable.dll
+C:\Other Drive\F\Apps\StandardMetals_MVC Project\StandartMetalsERP\StandardMetals.WebApp\bin\roslyn\System.Console.dll
+C:\Other Drive\F\Apps\StandardMetals_MVC Project\StandartMetalsERP\StandardMetals.WebApp\bin\roslyn\System.Diagnostics.FileVersionInfo.dll
+C:\Other Drive\F\Apps\StandardMetals_MVC Project\StandartMetalsERP\StandardMetals.WebApp\bin\roslyn\System.Diagnostics.StackTrace.dll
+C:\Other Drive\F\Apps\StandardMetals_MVC Project\StandartMetalsERP\StandardMetals.WebApp\bin\roslyn\System.IO.Compression.dll
+C:\Other Drive\F\Apps\StandardMetals_MVC Project\StandartMetalsERP\StandardMetals.WebApp\bin\roslyn\System.IO.FileSystem.dll
+C:\Other Drive\F\Apps\StandardMetals_MVC Project\StandartMetalsERP\StandardMetals.WebApp\bin\roslyn\System.IO.FileSystem.Primitives.dll
+C:\Other Drive\F\Apps\StandardMetals_MVC Project\StandartMetalsERP\StandardMetals.WebApp\bin\roslyn\System.IO.Pipes.AccessControl.dll
+C:\Other Drive\F\Apps\StandardMetals_MVC Project\StandartMetalsERP\StandardMetals.WebApp\bin\roslyn\System.IO.Pipes.dll
+C:\Other Drive\F\Apps\StandardMetals_MVC Project\StandartMetalsERP\StandardMetals.WebApp\bin\roslyn\System.Reflection.Metadata.dll
+C:\Other Drive\F\Apps\StandardMetals_MVC Project\StandartMetalsERP\StandardMetals.WebApp\bin\roslyn\System.Security.AccessControl.dll
+C:\Other Drive\F\Apps\StandardMetals_MVC Project\StandartMetalsERP\StandardMetals.WebApp\bin\roslyn\System.Security.Claims.dll
+C:\Other Drive\F\Apps\StandardMetals_MVC Project\StandartMetalsERP\StandardMetals.WebApp\bin\roslyn\System.Security.Cryptography.Algorithms.dll
+C:\Other Drive\F\Apps\StandardMetals_MVC Project\StandartMetalsERP\StandardMetals.WebApp\bin\roslyn\System.Security.Cryptography.Encoding.dll
+C:\Other Drive\F\Apps\StandardMetals_MVC Project\StandartMetalsERP\StandardMetals.WebApp\bin\roslyn\System.Security.Cryptography.Primitives.dll
+C:\Other Drive\F\Apps\StandardMetals_MVC Project\StandartMetalsERP\StandardMetals.WebApp\bin\roslyn\System.Security.Cryptography.X509Certificates.dll
+C:\Other Drive\F\Apps\StandardMetals_MVC Project\StandartMetalsERP\StandardMetals.WebApp\bin\roslyn\System.Security.Principal.Windows.dll
+C:\Other Drive\F\Apps\StandardMetals_MVC Project\StandartMetalsERP\StandardMetals.WebApp\bin\roslyn\System.Text.Encoding.CodePages.dll
+C:\Other Drive\F\Apps\StandardMetals_MVC Project\StandartMetalsERP\StandardMetals.WebApp\bin\roslyn\System.ValueTuple.dll
+C:\Other Drive\F\Apps\StandardMetals_MVC Project\StandartMetalsERP\StandardMetals.WebApp\bin\roslyn\System.Xml.ReaderWriter.dll
+C:\Other Drive\F\Apps\StandardMetals_MVC Project\StandartMetalsERP\StandardMetals.WebApp\bin\roslyn\System.Xml.XmlDocument.dll
+C:\Other Drive\F\Apps\StandardMetals_MVC Project\StandartMetalsERP\StandardMetals.WebApp\bin\roslyn\System.Xml.XPath.dll
+C:\Other Drive\F\Apps\StandardMetals_MVC Project\StandartMetalsERP\StandardMetals.WebApp\bin\roslyn\System.Xml.XPath.XDocument.dll
+C:\Other Drive\F\Apps\StandardMetals_MVC Project\StandartMetalsERP\StandardMetals.WebApp\bin\roslyn\vbc.exe
+C:\Other Drive\F\Apps\StandardMetals_MVC Project\StandartMetalsERP\StandardMetals.WebApp\bin\roslyn\vbc.exe.config
+C:\Other Drive\F\Apps\StandardMetals_MVC Project\StandartMetalsERP\StandardMetals.WebApp\bin\roslyn\vbc.rsp
+C:\Other Drive\F\Apps\StandardMetals_MVC Project\StandartMetalsERP\StandardMetals.WebApp\bin\roslyn\VBCSCompiler.exe
+C:\Other Drive\F\Apps\StandardMetals_MVC Project\StandartMetalsERP\StandardMetals.WebApp\bin\roslyn\VBCSCompiler.exe.config
+C:\Other Drive\F\Apps\StandardMetals_MVC Project\StandartMetalsERP\StandardMetals.WebApp\bin\Antlr3.Runtime.dll
+C:\Other Drive\F\Apps\StandardMetals_MVC Project\StandartMetalsERP\StandardMetals.WebApp\bin\Microsoft.CodeDom.Providers.DotNetCompilerPlatform.dll
+C:\Other Drive\F\Apps\StandardMetals_MVC Project\StandartMetalsERP\StandardMetals.WebApp\bin\Microsoft.Web.Infrastructure.dll
+C:\Other Drive\F\Apps\StandardMetals_MVC Project\StandartMetalsERP\StandardMetals.WebApp\bin\Newtonsoft.Json.dll
+C:\Other Drive\F\Apps\StandardMetals_MVC Project\StandartMetalsERP\StandardMetals.WebApp\bin\System.Web.Helpers.dll
+C:\Other Drive\F\Apps\StandardMetals_MVC Project\StandartMetalsERP\StandardMetals.WebApp\bin\System.Web.Mvc.dll
+C:\Other Drive\F\Apps\StandardMetals_MVC Project\StandartMetalsERP\StandardMetals.WebApp\bin\System.Web.Optimization.dll
+C:\Other Drive\F\Apps\StandardMetals_MVC Project\StandartMetalsERP\StandardMetals.WebApp\bin\System.Web.Razor.dll
+C:\Other Drive\F\Apps\StandardMetals_MVC Project\StandartMetalsERP\StandardMetals.WebApp\bin\System.Web.WebPages.Deployment.dll
+C:\Other Drive\F\Apps\StandardMetals_MVC Project\StandartMetalsERP\StandardMetals.WebApp\bin\System.Web.WebPages.dll
+C:\Other Drive\F\Apps\StandardMetals_MVC Project\StandartMetalsERP\StandardMetals.WebApp\bin\System.Web.WebPages.Razor.dll
+C:\Other Drive\F\Apps\StandardMetals_MVC Project\StandartMetalsERP\StandardMetals.WebApp\bin\WebGrease.dll
+C:\Other Drive\F\Apps\StandardMetals_MVC Project\StandartMetalsERP\StandardMetals.WebApp\bin\System.Web.Helpers.xml
+C:\Other Drive\F\Apps\StandardMetals_MVC Project\StandartMetalsERP\StandardMetals.WebApp\bin\System.Web.Mvc.xml
+C:\Other Drive\F\Apps\StandardMetals_MVC Project\StandartMetalsERP\StandardMetals.WebApp\bin\System.Web.Optimization.xml
+C:\Other Drive\F\Apps\StandardMetals_MVC Project\StandartMetalsERP\StandardMetals.WebApp\bin\System.Web.Razor.xml
+C:\Other Drive\F\Apps\StandardMetals_MVC Project\StandartMetalsERP\StandardMetals.WebApp\bin\System.Web.WebPages.xml
+C:\Other Drive\F\Apps\StandardMetals_MVC Project\StandartMetalsERP\StandardMetals.WebApp\bin\System.Web.WebPages.Deployment.xml
+C:\Other Drive\F\Apps\StandardMetals_MVC Project\StandartMetalsERP\StandardMetals.WebApp\bin\System.Web.WebPages.Razor.xml
+C:\Other Drive\F\Apps\StandardMetals_MVC Project\StandartMetalsERP\StandardMetals.WebApp\bin\Newtonsoft.Json.xml
+C:\Other Drive\F\Apps\StandardMetals_MVC Project\StandartMetalsERP\StandardMetals.WebApp\bin\Antlr3.Runtime.pdb
+C:\Other Drive\F\Apps\StandardMetals_MVC Project\StandartMetalsERP\StandardMetals.WebApp\bin\Microsoft.CodeDom.Providers.DotNetCompilerPlatform.xml
+C:\Other Drive\F\Apps\StandardMetals_MVC Project\StandartMetalsERP\StandardMetals.WebApp\obj\Debug\StandardMetals.WebApp.csproj.CoreCompileInputs.cache
+C:\Other Drive\F\Apps\StandardMetals_MVC Project\StandartMetalsERP\StandardMetals.WebApp\obj\Debug\StandardMetals.WebApp.csproj.CopyComplete
+C:\Other Drive\F\Apps\StandardMetals_MVC Project\StandartMetalsERP\StandardMetals.WebApp\obj\Debug\StandardMetals.WebApp.dll
+C:\Other Drive\F\Apps\StandardMetals_MVC Project\StandartMetalsERP\StandardMetals.WebApp\obj\Debug\StandardMetals.WebApp.pdb
+C:\Other Drive\F\Apps\StandardMetals_MVC Project\StandartMetalsERP\StandardMetals.WebApp\bin\StandardMetals.MODEL.dll
+C:\Other Drive\F\Apps\StandardMetals_MVC Project\StandartMetalsERP\StandardMetals.WebApp\bin\StandardMetals.MODEL.pdb
+C:\Other Drive\F\Apps\StandardMetals_MVC Project\StandartMetalsERP\StandardMetals.WebApp\obj\Debug\StandardMetals.WebApp.csprojAssemblyReference.cache
+F:\Standard Metal Project\MVC Standard Metals Project\StandartMetalsERP_MVCLatest_Dec21\StandartMetalsERP\StandardMetals.WebApp\bin\StandardMetals.WebApp.dll.config
+F:\Standard Metal Project\MVC Standard Metals Project\StandartMetalsERP_MVCLatest_Dec21\StandartMetalsERP\StandardMetals.WebApp\bin\StandardMetals.WebApp.dll
+F:\Standard Metal Project\MVC Standard Metals Project\StandartMetalsERP_MVCLatest_Dec21\StandartMetalsERP\StandardMetals.WebApp\bin\StandardMetals.WebApp.pdb
+F:\Standard Metal Project\MVC Standard Metals Project\StandartMetalsERP_MVCLatest_Dec21\StandartMetalsERP\StandardMetals.WebApp\bin\roslyn\csc.exe
+F:\Standard Metal Project\MVC Standard Metals Project\StandartMetalsERP_MVCLatest_Dec21\StandartMetalsERP\StandardMetals.WebApp\bin\roslyn\csc.exe.config
+F:\Standard Metal Project\MVC Standard Metals Project\StandartMetalsERP_MVCLatest_Dec21\StandartMetalsERP\StandardMetals.WebApp\bin\roslyn\csc.rsp
+F:\Standard Metal Project\MVC Standard Metals Project\StandartMetalsERP_MVCLatest_Dec21\StandartMetalsERP\StandardMetals.WebApp\bin\roslyn\csi.exe
+F:\Standard Metal Project\MVC Standard Metals Project\StandartMetalsERP_MVCLatest_Dec21\StandartMetalsERP\StandardMetals.WebApp\bin\roslyn\csi.exe.config
+F:\Standard Metal Project\MVC Standard Metals Project\StandartMetalsERP_MVCLatest_Dec21\StandartMetalsERP\StandardMetals.WebApp\bin\roslyn\csi.rsp
+F:\Standard Metal Project\MVC Standard Metals Project\StandartMetalsERP_MVCLatest_Dec21\StandartMetalsERP\StandardMetals.WebApp\bin\roslyn\Microsoft.Build.Tasks.CodeAnalysis.dll
+F:\Standard Metal Project\MVC Standard Metals Project\StandartMetalsERP_MVCLatest_Dec21\StandartMetalsERP\StandardMetals.WebApp\bin\roslyn\Microsoft.CodeAnalysis.CSharp.dll
+F:\Standard Metal Project\MVC Standard Metals Project\StandartMetalsERP_MVCLatest_Dec21\StandartMetalsERP\StandardMetals.WebApp\bin\roslyn\Microsoft.CodeAnalysis.CSharp.Scripting.dll
+F:\Standard Metal Project\MVC Standard Metals Project\StandartMetalsERP_MVCLatest_Dec21\StandartMetalsERP\StandardMetals.WebApp\bin\roslyn\Microsoft.CodeAnalysis.dll
+F:\Standard Metal Project\MVC Standard Metals Project\StandartMetalsERP_MVCLatest_Dec21\StandartMetalsERP\StandardMetals.WebApp\bin\roslyn\Microsoft.CodeAnalysis.Scripting.dll
+F:\Standard Metal Project\MVC Standard Metals Project\StandartMetalsERP_MVCLatest_Dec21\StandartMetalsERP\StandardMetals.WebApp\bin\roslyn\Microsoft.CodeAnalysis.VisualBasic.dll
+F:\Standard Metal Project\MVC Standard Metals Project\StandartMetalsERP_MVCLatest_Dec21\StandartMetalsERP\StandardMetals.WebApp\bin\roslyn\Microsoft.CSharp.Core.targets
+F:\Standard Metal Project\MVC Standard Metals Project\StandartMetalsERP_MVCLatest_Dec21\StandartMetalsERP\StandardMetals.WebApp\bin\roslyn\Microsoft.DiaSymReader.Native.amd64.dll
+F:\Standard Metal Project\MVC Standard Metals Project\StandartMetalsERP_MVCLatest_Dec21\StandartMetalsERP\StandardMetals.WebApp\bin\roslyn\Microsoft.DiaSymReader.Native.x86.dll
+F:\Standard Metal Project\MVC Standard Metals Project\StandartMetalsERP_MVCLatest_Dec21\StandartMetalsERP\StandardMetals.WebApp\bin\roslyn\Microsoft.Managed.Core.targets
+F:\Standard Metal Project\MVC Standard Metals Project\StandartMetalsERP_MVCLatest_Dec21\StandartMetalsERP\StandardMetals.WebApp\bin\roslyn\Microsoft.VisualBasic.Core.targets
+F:\Standard Metal Project\MVC Standard Metals Project\StandartMetalsERP_MVCLatest_Dec21\StandartMetalsERP\StandardMetals.WebApp\bin\roslyn\System.AppContext.dll
+F:\Standard Metal Project\MVC Standard Metals Project\StandartMetalsERP_MVCLatest_Dec21\StandartMetalsERP\StandardMetals.WebApp\bin\roslyn\System.Collections.Immutable.dll
+F:\Standard Metal Project\MVC Standard Metals Project\StandartMetalsERP_MVCLatest_Dec21\StandartMetalsERP\StandardMetals.WebApp\bin\roslyn\System.Console.dll
+F:\Standard Metal Project\MVC Standard Metals Project\StandartMetalsERP_MVCLatest_Dec21\StandartMetalsERP\StandardMetals.WebApp\bin\roslyn\System.Diagnostics.FileVersionInfo.dll
+F:\Standard Metal Project\MVC Standard Metals Project\StandartMetalsERP_MVCLatest_Dec21\StandartMetalsERP\StandardMetals.WebApp\bin\roslyn\System.Diagnostics.StackTrace.dll
+F:\Standard Metal Project\MVC Standard Metals Project\StandartMetalsERP_MVCLatest_Dec21\StandartMetalsERP\StandardMetals.WebApp\bin\roslyn\System.IO.Compression.dll
+F:\Standard Metal Project\MVC Standard Metals Project\StandartMetalsERP_MVCLatest_Dec21\StandartMetalsERP\StandardMetals.WebApp\bin\roslyn\System.IO.FileSystem.dll
+F:\Standard Metal Project\MVC Standard Metals Project\StandartMetalsERP_MVCLatest_Dec21\StandartMetalsERP\StandardMetals.WebApp\bin\roslyn\System.IO.FileSystem.Primitives.dll
+F:\Standard Metal Project\MVC Standard Metals Project\StandartMetalsERP_MVCLatest_Dec21\StandartMetalsERP\StandardMetals.WebApp\bin\roslyn\System.IO.Pipes.AccessControl.dll
+F:\Standard Metal Project\MVC Standard Metals Project\StandartMetalsERP_MVCLatest_Dec21\StandartMetalsERP\StandardMetals.WebApp\bin\roslyn\System.IO.Pipes.dll
+F:\Standard Metal Project\MVC Standard Metals Project\StandartMetalsERP_MVCLatest_Dec21\StandartMetalsERP\StandardMetals.WebApp\bin\roslyn\System.Reflection.Metadata.dll
+F:\Standard Metal Project\MVC Standard Metals Project\StandartMetalsERP_MVCLatest_Dec21\StandartMetalsERP\StandardMetals.WebApp\bin\roslyn\System.Security.AccessControl.dll
+F:\Standard Metal Project\MVC Standard Metals Project\StandartMetalsERP_MVCLatest_Dec21\StandartMetalsERP\StandardMetals.WebApp\bin\roslyn\System.Security.Claims.dll
+F:\Standard Metal Project\MVC Standard Metals Project\StandartMetalsERP_MVCLatest_Dec21\StandartMetalsERP\StandardMetals.WebApp\bin\roslyn\System.Security.Cryptography.Algorithms.dll
+F:\Standard Metal Project\MVC Standard Metals Project\StandartMetalsERP_MVCLatest_Dec21\StandartMetalsERP\StandardMetals.WebApp\bin\roslyn\System.Security.Cryptography.Encoding.dll
+F:\Standard Metal Project\MVC Standard Metals Project\StandartMetalsERP_MVCLatest_Dec21\StandartMetalsERP\StandardMetals.WebApp\bin\roslyn\System.Security.Cryptography.Primitives.dll
+F:\Standard Metal Project\MVC Standard Metals Project\StandartMetalsERP_MVCLatest_Dec21\StandartMetalsERP\StandardMetals.WebApp\bin\roslyn\System.Security.Cryptography.X509Certificates.dll
+F:\Standard Metal Project\MVC Standard Metals Project\StandartMetalsERP_MVCLatest_Dec21\StandartMetalsERP\StandardMetals.WebApp\bin\roslyn\System.Security.Principal.Windows.dll
+F:\Standard Metal Project\MVC Standard Metals Project\StandartMetalsERP_MVCLatest_Dec21\StandartMetalsERP\StandardMetals.WebApp\bin\roslyn\System.Text.Encoding.CodePages.dll
+F:\Standard Metal Project\MVC Standard Metals Project\StandartMetalsERP_MVCLatest_Dec21\StandartMetalsERP\StandardMetals.WebApp\bin\roslyn\System.ValueTuple.dll
+F:\Standard Metal Project\MVC Standard Metals Project\StandartMetalsERP_MVCLatest_Dec21\StandartMetalsERP\StandardMetals.WebApp\bin\roslyn\System.Xml.ReaderWriter.dll
+F:\Standard Metal Project\MVC Standard Metals Project\StandartMetalsERP_MVCLatest_Dec21\StandartMetalsERP\StandardMetals.WebApp\bin\roslyn\System.Xml.XmlDocument.dll
+F:\Standard Metal Project\MVC Standard Metals Project\StandartMetalsERP_MVCLatest_Dec21\StandartMetalsERP\StandardMetals.WebApp\bin\roslyn\System.Xml.XPath.dll
+F:\Standard Metal Project\MVC Standard Metals Project\StandartMetalsERP_MVCLatest_Dec21\StandartMetalsERP\StandardMetals.WebApp\bin\roslyn\System.Xml.XPath.XDocument.dll
+F:\Standard Metal Project\MVC Standard Metals Project\StandartMetalsERP_MVCLatest_Dec21\StandartMetalsERP\StandardMetals.WebApp\bin\roslyn\vbc.exe
+F:\Standard Metal Project\MVC Standard Metals Project\StandartMetalsERP_MVCLatest_Dec21\StandartMetalsERP\StandardMetals.WebApp\bin\roslyn\vbc.exe.config
+F:\Standard Metal Project\MVC Standard Metals Project\StandartMetalsERP_MVCLatest_Dec21\StandartMetalsERP\StandardMetals.WebApp\bin\roslyn\vbc.rsp
+F:\Standard Metal Project\MVC Standard Metals Project\StandartMetalsERP_MVCLatest_Dec21\StandartMetalsERP\StandardMetals.WebApp\bin\roslyn\VBCSCompiler.exe
+F:\Standard Metal Project\MVC Standard Metals Project\StandartMetalsERP_MVCLatest_Dec21\StandartMetalsERP\StandardMetals.WebApp\bin\roslyn\VBCSCompiler.exe.config
+F:\Standard Metal Project\MVC Standard Metals Project\StandartMetalsERP_MVCLatest_Dec21\StandartMetalsERP\StandardMetals.WebApp\bin\Antlr3.Runtime.dll
+F:\Standard Metal Project\MVC Standard Metals Project\StandartMetalsERP_MVCLatest_Dec21\StandartMetalsERP\StandardMetals.WebApp\bin\Microsoft.CodeDom.Providers.DotNetCompilerPlatform.dll
+F:\Standard Metal Project\MVC Standard Metals Project\StandartMetalsERP_MVCLatest_Dec21\StandartMetalsERP\StandardMetals.WebApp\bin\Microsoft.Web.Infrastructure.dll
+F:\Standard Metal Project\MVC Standard Metals Project\StandartMetalsERP_MVCLatest_Dec21\StandartMetalsERP\StandardMetals.WebApp\bin\Newtonsoft.Json.dll
+F:\Standard Metal Project\MVC Standard Metals Project\StandartMetalsERP_MVCLatest_Dec21\StandartMetalsERP\StandardMetals.WebApp\bin\StandardMetals.BAL.dll
+F:\Standard Metal Project\MVC Standard Metals Project\StandartMetalsERP_MVCLatest_Dec21\StandartMetalsERP\StandardMetals.WebApp\bin\StandardMetals.DAL.dll
+F:\Standard Metal Project\MVC Standard Metals Project\StandartMetalsERP_MVCLatest_Dec21\StandartMetalsERP\StandardMetals.WebApp\bin\StandardMetals.MODEL.dll
+F:\Standard Metal Project\MVC Standard Metals Project\StandartMetalsERP_MVCLatest_Dec21\StandartMetalsERP\StandardMetals.WebApp\bin\System.Web.Helpers.dll
+F:\Standard Metal Project\MVC Standard Metals Project\StandartMetalsERP_MVCLatest_Dec21\StandartMetalsERP\StandardMetals.WebApp\bin\System.Web.Mvc.dll
+F:\Standard Metal Project\MVC Standard Metals Project\StandartMetalsERP_MVCLatest_Dec21\StandartMetalsERP\StandardMetals.WebApp\bin\System.Web.Optimization.dll
+F:\Standard Metal Project\MVC Standard Metals Project\StandartMetalsERP_MVCLatest_Dec21\StandartMetalsERP\StandardMetals.WebApp\bin\System.Web.Razor.dll
+F:\Standard Metal Project\MVC Standard Metals Project\StandartMetalsERP_MVCLatest_Dec21\StandartMetalsERP\StandardMetals.WebApp\bin\System.Web.WebPages.Deployment.dll
+F:\Standard Metal Project\MVC Standard Metals Project\StandartMetalsERP_MVCLatest_Dec21\StandartMetalsERP\StandardMetals.WebApp\bin\System.Web.WebPages.dll
+F:\Standard Metal Project\MVC Standard Metals Project\StandartMetalsERP_MVCLatest_Dec21\StandartMetalsERP\StandardMetals.WebApp\bin\System.Web.WebPages.Razor.dll
+F:\Standard Metal Project\MVC Standard Metals Project\StandartMetalsERP_MVCLatest_Dec21\StandartMetalsERP\StandardMetals.WebApp\bin\WebGrease.dll
+F:\Standard Metal Project\MVC Standard Metals Project\StandartMetalsERP_MVCLatest_Dec21\StandartMetalsERP\StandardMetals.WebApp\bin\StandardMetals.BAL.pdb
+F:\Standard Metal Project\MVC Standard Metals Project\StandartMetalsERP_MVCLatest_Dec21\StandartMetalsERP\StandardMetals.WebApp\bin\StandardMetals.DAL.pdb
+F:\Standard Metal Project\MVC Standard Metals Project\StandartMetalsERP_MVCLatest_Dec21\StandartMetalsERP\StandardMetals.WebApp\bin\StandardMetals.MODEL.pdb
+F:\Standard Metal Project\MVC Standard Metals Project\StandartMetalsERP_MVCLatest_Dec21\StandartMetalsERP\StandardMetals.WebApp\bin\System.Web.Helpers.xml
+F:\Standard Metal Project\MVC Standard Metals Project\StandartMetalsERP_MVCLatest_Dec21\StandartMetalsERP\StandardMetals.WebApp\bin\System.Web.Mvc.xml
+F:\Standard Metal Project\MVC Standard Metals Project\StandartMetalsERP_MVCLatest_Dec21\StandartMetalsERP\StandardMetals.WebApp\bin\System.Web.Optimization.xml
+F:\Standard Metal Project\MVC Standard Metals Project\StandartMetalsERP_MVCLatest_Dec21\StandartMetalsERP\StandardMetals.WebApp\bin\System.Web.Razor.xml
+F:\Standard Metal Project\MVC Standard Metals Project\StandartMetalsERP_MVCLatest_Dec21\StandartMetalsERP\StandardMetals.WebApp\bin\System.Web.WebPages.xml
+F:\Standard Metal Project\MVC Standard Metals Project\StandartMetalsERP_MVCLatest_Dec21\StandartMetalsERP\StandardMetals.WebApp\bin\System.Web.WebPages.Deployment.xml
+F:\Standard Metal Project\MVC Standard Metals Project\StandartMetalsERP_MVCLatest_Dec21\StandartMetalsERP\StandardMetals.WebApp\bin\System.Web.WebPages.Razor.xml
+F:\Standard Metal Project\MVC Standard Metals Project\StandartMetalsERP_MVCLatest_Dec21\StandartMetalsERP\StandardMetals.WebApp\bin\Newtonsoft.Json.xml
+F:\Standard Metal Project\MVC Standard Metals Project\StandartMetalsERP_MVCLatest_Dec21\StandartMetalsERP\StandardMetals.WebApp\bin\Antlr3.Runtime.pdb
+F:\Standard Metal Project\MVC Standard Metals Project\StandartMetalsERP_MVCLatest_Dec21\StandartMetalsERP\StandardMetals.WebApp\bin\Microsoft.CodeDom.Providers.DotNetCompilerPlatform.xml
+F:\Standard Metal Project\MVC Standard Metals Project\StandartMetalsERP_MVCLatest_Dec21\StandartMetalsERP\StandardMetals.WebApp\obj\Debug\StandardMetals.WebApp.csprojAssemblyReference.cache
+F:\Standard Metal Project\MVC Standard Metals Project\StandartMetalsERP_MVCLatest_Dec21\StandartMetalsERP\StandardMetals.WebApp\obj\Debug\StandardMetals.WebApp.csproj.CoreCompileInputs.cache
+F:\Standard Metal Project\MVC Standard Metals Project\StandartMetalsERP_MVCLatest_Dec21\StandartMetalsERP\StandardMetals.WebApp\obj\Debug\StandardMetals.WebApp.csproj.CopyComplete
+F:\Standard Metal Project\MVC Standard Metals Project\StandartMetalsERP_MVCLatest_Dec21\StandartMetalsERP\StandardMetals.WebApp\obj\Debug\StandardMetals.WebApp.dll
+F:\Standard Metal Project\MVC Standard Metals Project\StandartMetalsERP_MVCLatest_Dec21\StandartMetalsERP\StandardMetals.WebApp\obj\Debug\StandardMetals.WebApp.pdb
+D:\F\Apps\MVC_ERP_Aaksh\Final Copy - 10March-23\StandartMetalsERP_MVCLatest_Dec21\StandartMetalsERP_MVCLatest_Dec21\StandartMetalsERP\StandardMetals.WebApp\obj\Debug\StandardMetals.WebApp.dll
+D:\F\Apps\MVC_ERP_Aaksh\Final Copy - 10March-23\StandartMetalsERP_MVCLatest_Dec21\StandartMetalsERP_MVCLatest_Dec21\StandartMetalsERP\StandardMetals.WebApp\obj\Debug\StandardMetals.WebApp.pdb
+D:\F\Apps\MVC_ERP_Aaksh\Final Copy - 10March-23\StandartMetalsERP\StandardMetals.WebApp\bin\StandardMetals.WebApp.dll.config
+D:\F\Apps\MVC_ERP_Aaksh\Final Copy - 10March-23\StandartMetalsERP\StandardMetals.WebApp\bin\StandardMetals.WebApp.dll
+D:\F\Apps\MVC_ERP_Aaksh\Final Copy - 10March-23\StandartMetalsERP\StandardMetals.WebApp\bin\StandardMetals.WebApp.pdb
+D:\F\Apps\MVC_ERP_Aaksh\Final Copy - 10March-23\StandartMetalsERP\StandardMetals.WebApp\bin\roslyn\csc.exe
+D:\F\Apps\MVC_ERP_Aaksh\Final Copy - 10March-23\StandartMetalsERP\StandardMetals.WebApp\bin\roslyn\csc.exe.config
+D:\F\Apps\MVC_ERP_Aaksh\Final Copy - 10March-23\StandartMetalsERP\StandardMetals.WebApp\bin\roslyn\csc.rsp
+D:\F\Apps\MVC_ERP_Aaksh\Final Copy - 10March-23\StandartMetalsERP\StandardMetals.WebApp\bin\roslyn\csi.exe
+D:\F\Apps\MVC_ERP_Aaksh\Final Copy - 10March-23\StandartMetalsERP\StandardMetals.WebApp\bin\roslyn\csi.exe.config
+D:\F\Apps\MVC_ERP_Aaksh\Final Copy - 10March-23\StandartMetalsERP\StandardMetals.WebApp\bin\roslyn\csi.rsp
+D:\F\Apps\MVC_ERP_Aaksh\Final Copy - 10March-23\StandartMetalsERP\StandardMetals.WebApp\bin\roslyn\Microsoft.Build.Tasks.CodeAnalysis.dll
+D:\F\Apps\MVC_ERP_Aaksh\Final Copy - 10March-23\StandartMetalsERP\StandardMetals.WebApp\bin\roslyn\Microsoft.CodeAnalysis.CSharp.dll
+D:\F\Apps\MVC_ERP_Aaksh\Final Copy - 10March-23\StandartMetalsERP\StandardMetals.WebApp\bin\roslyn\Microsoft.CodeAnalysis.CSharp.Scripting.dll
+D:\F\Apps\MVC_ERP_Aaksh\Final Copy - 10March-23\StandartMetalsERP\StandardMetals.WebApp\bin\roslyn\Microsoft.CodeAnalysis.dll
+D:\F\Apps\MVC_ERP_Aaksh\Final Copy - 10March-23\StandartMetalsERP\StandardMetals.WebApp\bin\roslyn\Microsoft.CodeAnalysis.Scripting.dll
+D:\F\Apps\MVC_ERP_Aaksh\Final Copy - 10March-23\StandartMetalsERP\StandardMetals.WebApp\bin\roslyn\Microsoft.CodeAnalysis.VisualBasic.dll
+D:\F\Apps\MVC_ERP_Aaksh\Final Copy - 10March-23\StandartMetalsERP\StandardMetals.WebApp\bin\roslyn\Microsoft.CSharp.Core.targets
+D:\F\Apps\MVC_ERP_Aaksh\Final Copy - 10March-23\StandartMetalsERP\StandardMetals.WebApp\bin\roslyn\Microsoft.DiaSymReader.Native.amd64.dll
+D:\F\Apps\MVC_ERP_Aaksh\Final Copy - 10March-23\StandartMetalsERP\StandardMetals.WebApp\bin\roslyn\Microsoft.DiaSymReader.Native.x86.dll
+D:\F\Apps\MVC_ERP_Aaksh\Final Copy - 10March-23\StandartMetalsERP\StandardMetals.WebApp\bin\roslyn\Microsoft.Managed.Core.targets
+D:\F\Apps\MVC_ERP_Aaksh\Final Copy - 10March-23\StandartMetalsERP\StandardMetals.WebApp\bin\roslyn\Microsoft.VisualBasic.Core.targets
+D:\F\Apps\MVC_ERP_Aaksh\Final Copy - 10March-23\StandartMetalsERP\StandardMetals.WebApp\bin\roslyn\System.AppContext.dll
+D:\F\Apps\MVC_ERP_Aaksh\Final Copy - 10March-23\StandartMetalsERP\StandardMetals.WebApp\bin\roslyn\System.Collections.Immutable.dll
+D:\F\Apps\MVC_ERP_Aaksh\Final Copy - 10March-23\StandartMetalsERP\StandardMetals.WebApp\bin\roslyn\System.Console.dll
+D:\F\Apps\MVC_ERP_Aaksh\Final Copy - 10March-23\StandartMetalsERP\StandardMetals.WebApp\bin\roslyn\System.Diagnostics.FileVersionInfo.dll
+D:\F\Apps\MVC_ERP_Aaksh\Final Copy - 10March-23\StandartMetalsERP\StandardMetals.WebApp\bin\roslyn\System.Diagnostics.StackTrace.dll
+D:\F\Apps\MVC_ERP_Aaksh\Final Copy - 10March-23\StandartMetalsERP\StandardMetals.WebApp\bin\roslyn\System.IO.Compression.dll
+D:\F\Apps\MVC_ERP_Aaksh\Final Copy - 10March-23\StandartMetalsERP\StandardMetals.WebApp\bin\roslyn\System.IO.FileSystem.dll
+D:\F\Apps\MVC_ERP_Aaksh\Final Copy - 10March-23\StandartMetalsERP\StandardMetals.WebApp\bin\roslyn\System.IO.FileSystem.Primitives.dll
+D:\F\Apps\MVC_ERP_Aaksh\Final Copy - 10March-23\StandartMetalsERP\StandardMetals.WebApp\bin\roslyn\System.IO.Pipes.AccessControl.dll
+D:\F\Apps\MVC_ERP_Aaksh\Final Copy - 10March-23\StandartMetalsERP\StandardMetals.WebApp\bin\roslyn\System.IO.Pipes.dll
+D:\F\Apps\MVC_ERP_Aaksh\Final Copy - 10March-23\StandartMetalsERP\StandardMetals.WebApp\bin\roslyn\System.Reflection.Metadata.dll
+D:\F\Apps\MVC_ERP_Aaksh\Final Copy - 10March-23\StandartMetalsERP\StandardMetals.WebApp\bin\roslyn\System.Security.AccessControl.dll
+D:\F\Apps\MVC_ERP_Aaksh\Final Copy - 10March-23\StandartMetalsERP\StandardMetals.WebApp\bin\roslyn\System.Security.Claims.dll
+D:\F\Apps\MVC_ERP_Aaksh\Final Copy - 10March-23\StandartMetalsERP\StandardMetals.WebApp\bin\roslyn\System.Security.Cryptography.Algorithms.dll
+D:\F\Apps\MVC_ERP_Aaksh\Final Copy - 10March-23\StandartMetalsERP\StandardMetals.WebApp\bin\roslyn\System.Security.Cryptography.Encoding.dll
+D:\F\Apps\MVC_ERP_Aaksh\Final Copy - 10March-23\StandartMetalsERP\StandardMetals.WebApp\bin\roslyn\System.Security.Cryptography.Primitives.dll
+D:\F\Apps\MVC_ERP_Aaksh\Final Copy - 10March-23\StandartMetalsERP\StandardMetals.WebApp\bin\roslyn\System.Security.Cryptography.X509Certificates.dll
+D:\F\Apps\MVC_ERP_Aaksh\Final Copy - 10March-23\StandartMetalsERP\StandardMetals.WebApp\bin\roslyn\System.Security.Principal.Windows.dll
+D:\F\Apps\MVC_ERP_Aaksh\Final Copy - 10March-23\StandartMetalsERP\StandardMetals.WebApp\bin\roslyn\System.Text.Encoding.CodePages.dll
+D:\F\Apps\MVC_ERP_Aaksh\Final Copy - 10March-23\StandartMetalsERP\StandardMetals.WebApp\bin\roslyn\System.ValueTuple.dll
+D:\F\Apps\MVC_ERP_Aaksh\Final Copy - 10March-23\StandartMetalsERP\StandardMetals.WebApp\bin\roslyn\System.Xml.ReaderWriter.dll
+D:\F\Apps\MVC_ERP_Aaksh\Final Copy - 10March-23\StandartMetalsERP\StandardMetals.WebApp\bin\roslyn\System.Xml.XmlDocument.dll
+D:\F\Apps\MVC_ERP_Aaksh\Final Copy - 10March-23\StandartMetalsERP\StandardMetals.WebApp\bin\roslyn\System.Xml.XPath.dll
+D:\F\Apps\MVC_ERP_Aaksh\Final Copy - 10March-23\StandartMetalsERP\StandardMetals.WebApp\bin\roslyn\System.Xml.XPath.XDocument.dll
+D:\F\Apps\MVC_ERP_Aaksh\Final Copy - 10March-23\StandartMetalsERP\StandardMetals.WebApp\bin\roslyn\vbc.exe
+D:\F\Apps\MVC_ERP_Aaksh\Final Copy - 10March-23\StandartMetalsERP\StandardMetals.WebApp\bin\roslyn\vbc.exe.config
+D:\F\Apps\MVC_ERP_Aaksh\Final Copy - 10March-23\StandartMetalsERP\StandardMetals.WebApp\bin\roslyn\vbc.rsp
+D:\F\Apps\MVC_ERP_Aaksh\Final Copy - 10March-23\StandartMetalsERP\StandardMetals.WebApp\bin\roslyn\VBCSCompiler.exe
+D:\F\Apps\MVC_ERP_Aaksh\Final Copy - 10March-23\StandartMetalsERP\StandardMetals.WebApp\bin\roslyn\VBCSCompiler.exe.config
+D:\F\Apps\MVC_ERP_Aaksh\Final Copy - 10March-23\StandartMetalsERP\StandardMetals.WebApp\bin\Antlr3.Runtime.dll
+D:\F\Apps\MVC_ERP_Aaksh\Final Copy - 10March-23\StandartMetalsERP\StandardMetals.WebApp\bin\Microsoft.CodeDom.Providers.DotNetCompilerPlatform.dll
+D:\F\Apps\MVC_ERP_Aaksh\Final Copy - 10March-23\StandartMetalsERP\StandardMetals.WebApp\bin\Microsoft.Web.Infrastructure.dll
+D:\F\Apps\MVC_ERP_Aaksh\Final Copy - 10March-23\StandartMetalsERP\StandardMetals.WebApp\bin\Newtonsoft.Json.dll
+D:\F\Apps\MVC_ERP_Aaksh\Final Copy - 10March-23\StandartMetalsERP\StandardMetals.WebApp\bin\StandardMetals.BAL.dll
+D:\F\Apps\MVC_ERP_Aaksh\Final Copy - 10March-23\StandartMetalsERP\StandardMetals.WebApp\bin\StandardMetals.DAL.dll
+D:\F\Apps\MVC_ERP_Aaksh\Final Copy - 10March-23\StandartMetalsERP\StandardMetals.WebApp\bin\StandardMetals.MODEL.dll
+D:\F\Apps\MVC_ERP_Aaksh\Final Copy - 10March-23\StandartMetalsERP\StandardMetals.WebApp\bin\System.Web.Helpers.dll
+D:\F\Apps\MVC_ERP_Aaksh\Final Copy - 10March-23\StandartMetalsERP\StandardMetals.WebApp\bin\System.Web.Mvc.dll
+D:\F\Apps\MVC_ERP_Aaksh\Final Copy - 10March-23\StandartMetalsERP\StandardMetals.WebApp\bin\System.Web.Optimization.dll
+D:\F\Apps\MVC_ERP_Aaksh\Final Copy - 10March-23\StandartMetalsERP\StandardMetals.WebApp\bin\System.Web.Razor.dll
+D:\F\Apps\MVC_ERP_Aaksh\Final Copy - 10March-23\StandartMetalsERP\StandardMetals.WebApp\bin\System.Web.WebPages.Deployment.dll
+D:\F\Apps\MVC_ERP_Aaksh\Final Copy - 10March-23\StandartMetalsERP\StandardMetals.WebApp\bin\System.Web.WebPages.dll
+D:\F\Apps\MVC_ERP_Aaksh\Final Copy - 10March-23\StandartMetalsERP\StandardMetals.WebApp\bin\System.Web.WebPages.Razor.dll
+D:\F\Apps\MVC_ERP_Aaksh\Final Copy - 10March-23\StandartMetalsERP\StandardMetals.WebApp\bin\WebGrease.dll
+D:\F\Apps\MVC_ERP_Aaksh\Final Copy - 10March-23\StandartMetalsERP\StandardMetals.WebApp\bin\StandardMetals.BAL.pdb
+D:\F\Apps\MVC_ERP_Aaksh\Final Copy - 10March-23\StandartMetalsERP\StandardMetals.WebApp\bin\StandardMetals.DAL.pdb
+D:\F\Apps\MVC_ERP_Aaksh\Final Copy - 10March-23\StandartMetalsERP\StandardMetals.WebApp\bin\StandardMetals.MODEL.pdb
+D:\F\Apps\MVC_ERP_Aaksh\Final Copy - 10March-23\StandartMetalsERP\StandardMetals.WebApp\bin\System.Web.Helpers.xml
+D:\F\Apps\MVC_ERP_Aaksh\Final Copy - 10March-23\StandartMetalsERP\StandardMetals.WebApp\bin\System.Web.Mvc.xml
+D:\F\Apps\MVC_ERP_Aaksh\Final Copy - 10March-23\StandartMetalsERP\StandardMetals.WebApp\bin\System.Web.Optimization.xml
+D:\F\Apps\MVC_ERP_Aaksh\Final Copy - 10March-23\StandartMetalsERP\StandardMetals.WebApp\bin\System.Web.Razor.xml
+D:\F\Apps\MVC_ERP_Aaksh\Final Copy - 10March-23\StandartMetalsERP\StandardMetals.WebApp\bin\System.Web.WebPages.xml
+D:\F\Apps\MVC_ERP_Aaksh\Final Copy - 10March-23\StandartMetalsERP\StandardMetals.WebApp\bin\System.Web.WebPages.Deployment.xml
+D:\F\Apps\MVC_ERP_Aaksh\Final Copy - 10March-23\StandartMetalsERP\StandardMetals.WebApp\bin\System.Web.WebPages.Razor.xml
+D:\F\Apps\MVC_ERP_Aaksh\Final Copy - 10March-23\StandartMetalsERP\StandardMetals.WebApp\bin\Newtonsoft.Json.xml
+D:\F\Apps\MVC_ERP_Aaksh\Final Copy - 10March-23\StandartMetalsERP\StandardMetals.WebApp\bin\Antlr3.Runtime.pdb
+D:\F\Apps\MVC_ERP_Aaksh\Final Copy - 10March-23\StandartMetalsERP\StandardMetals.WebApp\bin\Microsoft.CodeDom.Providers.DotNetCompilerPlatform.xml
+D:\F\Apps\MVC_ERP_Aaksh\Final Copy - 10March-23\StandartMetalsERP\StandardMetals.WebApp\obj\Debug\StandardMetals.WebApp.csprojAssemblyReference.cache
+D:\F\Apps\MVC_ERP_Aaksh\Final Copy - 10March-23\StandartMetalsERP\StandardMetals.WebApp\obj\Debug\StandardMetals.WebApp.csproj.CoreCompileInputs.cache
+D:\F\Apps\MVC_ERP_Aaksh\Final Copy - 10March-23\StandartMetalsERP\StandardMetals.WebApp\obj\Debug\StandardMetals.WebApp.csproj.CopyComplete
+D:\F\Apps\MVC_ERP_Aaksh\Final Copy - 10March-23\StandartMetalsERP\StandardMetals.WebApp\obj\Debug\StandardMetals.WebApp.dll
+D:\F\Apps\MVC_ERP_Aaksh\Final Copy - 10March-23\StandartMetalsERP\StandardMetals.WebApp\obj\Debug\StandardMetals.WebApp.pdb
+D:\MVC Project 15Dec\StandartMetalsERP\StandartMetalsERP\StandardMetals.WebApp\bin\StandardMetals.WebApp.dll.config
+D:\MVC Project 15Dec\StandartMetalsERP\StandartMetalsERP\StandardMetals.WebApp\bin\StandardMetals.WebApp.dll
+D:\MVC Project 15Dec\StandartMetalsERP\StandartMetalsERP\StandardMetals.WebApp\bin\StandardMetals.WebApp.pdb
+D:\MVC Project 15Dec\StandartMetalsERP\StandartMetalsERP\StandardMetals.WebApp\bin\roslyn\csc.exe
+D:\MVC Project 15Dec\StandartMetalsERP\StandartMetalsERP\StandardMetals.WebApp\bin\roslyn\csc.exe.config
+D:\MVC Project 15Dec\StandartMetalsERP\StandartMetalsERP\StandardMetals.WebApp\bin\roslyn\csc.rsp
+D:\MVC Project 15Dec\StandartMetalsERP\StandartMetalsERP\StandardMetals.WebApp\bin\roslyn\csi.exe
+D:\MVC Project 15Dec\StandartMetalsERP\StandartMetalsERP\StandardMetals.WebApp\bin\roslyn\csi.exe.config
+D:\MVC Project 15Dec\StandartMetalsERP\StandartMetalsERP\StandardMetals.WebApp\bin\roslyn\csi.rsp
+D:\MVC Project 15Dec\StandartMetalsERP\StandartMetalsERP\StandardMetals.WebApp\bin\roslyn\Microsoft.Build.Tasks.CodeAnalysis.dll
+D:\MVC Project 15Dec\StandartMetalsERP\StandartMetalsERP\StandardMetals.WebApp\bin\roslyn\Microsoft.CodeAnalysis.CSharp.dll
+D:\MVC Project 15Dec\StandartMetalsERP\StandartMetalsERP\StandardMetals.WebApp\bin\roslyn\Microsoft.CodeAnalysis.CSharp.Scripting.dll
+D:\MVC Project 15Dec\StandartMetalsERP\StandartMetalsERP\StandardMetals.WebApp\bin\roslyn\Microsoft.CodeAnalysis.dll
+D:\MVC Project 15Dec\StandartMetalsERP\StandartMetalsERP\StandardMetals.WebApp\bin\roslyn\Microsoft.CodeAnalysis.Scripting.dll
+D:\MVC Project 15Dec\StandartMetalsERP\StandartMetalsERP\StandardMetals.WebApp\bin\roslyn\Microsoft.CodeAnalysis.VisualBasic.dll
+D:\MVC Project 15Dec\StandartMetalsERP\StandartMetalsERP\StandardMetals.WebApp\bin\roslyn\Microsoft.CSharp.Core.targets
+D:\MVC Project 15Dec\StandartMetalsERP\StandartMetalsERP\StandardMetals.WebApp\bin\roslyn\Microsoft.DiaSymReader.Native.amd64.dll
+D:\MVC Project 15Dec\StandartMetalsERP\StandartMetalsERP\StandardMetals.WebApp\bin\roslyn\Microsoft.DiaSymReader.Native.x86.dll
+D:\MVC Project 15Dec\StandartMetalsERP\StandartMetalsERP\StandardMetals.WebApp\bin\roslyn\Microsoft.Managed.Core.targets
+D:\MVC Project 15Dec\StandartMetalsERP\StandartMetalsERP\StandardMetals.WebApp\bin\roslyn\Microsoft.VisualBasic.Core.targets
+D:\MVC Project 15Dec\StandartMetalsERP\StandartMetalsERP\StandardMetals.WebApp\bin\roslyn\System.AppContext.dll
+D:\MVC Project 15Dec\StandartMetalsERP\StandartMetalsERP\StandardMetals.WebApp\bin\roslyn\System.Collections.Immutable.dll
+D:\MVC Project 15Dec\StandartMetalsERP\StandartMetalsERP\StandardMetals.WebApp\bin\roslyn\System.Console.dll
+D:\MVC Project 15Dec\StandartMetalsERP\StandartMetalsERP\StandardMetals.WebApp\bin\roslyn\System.Diagnostics.FileVersionInfo.dll
+D:\MVC Project 15Dec\StandartMetalsERP\StandartMetalsERP\StandardMetals.WebApp\bin\roslyn\System.Diagnostics.StackTrace.dll
+D:\MVC Project 15Dec\StandartMetalsERP\StandartMetalsERP\StandardMetals.WebApp\bin\roslyn\System.IO.Compression.dll
+D:\MVC Project 15Dec\StandartMetalsERP\StandartMetalsERP\StandardMetals.WebApp\bin\roslyn\System.IO.FileSystem.dll
+D:\MVC Project 15Dec\StandartMetalsERP\StandartMetalsERP\StandardMetals.WebApp\bin\roslyn\System.IO.FileSystem.Primitives.dll
+D:\MVC Project 15Dec\StandartMetalsERP\StandartMetalsERP\StandardMetals.WebApp\bin\roslyn\System.IO.Pipes.AccessControl.dll
+D:\MVC Project 15Dec\StandartMetalsERP\StandartMetalsERP\StandardMetals.WebApp\bin\roslyn\System.IO.Pipes.dll
+D:\MVC Project 15Dec\StandartMetalsERP\StandartMetalsERP\StandardMetals.WebApp\bin\roslyn\System.Reflection.Metadata.dll
+D:\MVC Project 15Dec\StandartMetalsERP\StandartMetalsERP\StandardMetals.WebApp\bin\roslyn\System.Security.AccessControl.dll
+D:\MVC Project 15Dec\StandartMetalsERP\StandartMetalsERP\StandardMetals.WebApp\bin\roslyn\System.Security.Claims.dll
+D:\MVC Project 15Dec\StandartMetalsERP\StandartMetalsERP\StandardMetals.WebApp\bin\roslyn\System.Security.Cryptography.Algorithms.dll
+D:\MVC Project 15Dec\StandartMetalsERP\StandartMetalsERP\StandardMetals.WebApp\bin\roslyn\System.Security.Cryptography.Encoding.dll
+D:\MVC Project 15Dec\StandartMetalsERP\StandartMetalsERP\StandardMetals.WebApp\bin\roslyn\System.Security.Cryptography.Primitives.dll
+D:\MVC Project 15Dec\StandartMetalsERP\StandartMetalsERP\StandardMetals.WebApp\bin\roslyn\System.Security.Cryptography.X509Certificates.dll
+D:\MVC Project 15Dec\StandartMetalsERP\StandartMetalsERP\StandardMetals.WebApp\bin\roslyn\System.Security.Principal.Windows.dll
+D:\MVC Project 15Dec\StandartMetalsERP\StandartMetalsERP\StandardMetals.WebApp\bin\roslyn\System.Text.Encoding.CodePages.dll
+D:\MVC Project 15Dec\StandartMetalsERP\StandartMetalsERP\StandardMetals.WebApp\bin\roslyn\System.ValueTuple.dll
+D:\MVC Project 15Dec\StandartMetalsERP\StandartMetalsERP\StandardMetals.WebApp\bin\roslyn\System.Xml.ReaderWriter.dll
+D:\MVC Project 15Dec\StandartMetalsERP\StandartMetalsERP\StandardMetals.WebApp\bin\roslyn\System.Xml.XmlDocument.dll
+D:\MVC Project 15Dec\StandartMetalsERP\StandartMetalsERP\StandardMetals.WebApp\bin\roslyn\System.Xml.XPath.dll
+D:\MVC Project 15Dec\StandartMetalsERP\StandartMetalsERP\StandardMetals.WebApp\bin\roslyn\System.Xml.XPath.XDocument.dll
+D:\MVC Project 15Dec\StandartMetalsERP\StandartMetalsERP\StandardMetals.WebApp\bin\roslyn\vbc.exe
+D:\MVC Project 15Dec\StandartMetalsERP\StandartMetalsERP\StandardMetals.WebApp\bin\roslyn\vbc.exe.config
+D:\MVC Project 15Dec\StandartMetalsERP\StandartMetalsERP\StandardMetals.WebApp\bin\roslyn\vbc.rsp
+D:\MVC Project 15Dec\StandartMetalsERP\StandartMetalsERP\StandardMetals.WebApp\bin\roslyn\VBCSCompiler.exe
+D:\MVC Project 15Dec\StandartMetalsERP\StandartMetalsERP\StandardMetals.WebApp\bin\roslyn\VBCSCompiler.exe.config
+D:\MVC Project 15Dec\StandartMetalsERP\StandartMetalsERP\StandardMetals.WebApp\bin\Antlr3.Runtime.dll
+D:\MVC Project 15Dec\StandartMetalsERP\StandartMetalsERP\StandardMetals.WebApp\bin\Microsoft.CodeDom.Providers.DotNetCompilerPlatform.dll
+D:\MVC Project 15Dec\StandartMetalsERP\StandartMetalsERP\StandardMetals.WebApp\bin\Microsoft.Web.Infrastructure.dll
+D:\MVC Project 15Dec\StandartMetalsERP\StandartMetalsERP\StandardMetals.WebApp\bin\Newtonsoft.Json.dll
+D:\MVC Project 15Dec\StandartMetalsERP\StandartMetalsERP\StandardMetals.WebApp\bin\StandardMetals.BAL.dll
+D:\MVC Project 15Dec\StandartMetalsERP\StandartMetalsERP\StandardMetals.WebApp\bin\StandardMetals.DAL.dll
+D:\MVC Project 15Dec\StandartMetalsERP\StandartMetalsERP\StandardMetals.WebApp\bin\StandardMetals.MODEL.dll
+D:\MVC Project 15Dec\StandartMetalsERP\StandartMetalsERP\StandardMetals.WebApp\bin\System.Web.Helpers.dll
+D:\MVC Project 15Dec\StandartMetalsERP\StandartMetalsERP\StandardMetals.WebApp\bin\System.Web.Mvc.dll
+D:\MVC Project 15Dec\StandartMetalsERP\StandartMetalsERP\StandardMetals.WebApp\bin\System.Web.Optimization.dll
+D:\MVC Project 15Dec\StandartMetalsERP\StandartMetalsERP\StandardMetals.WebApp\bin\System.Web.Razor.dll
+D:\MVC Project 15Dec\StandartMetalsERP\StandartMetalsERP\StandardMetals.WebApp\bin\System.Web.WebPages.Deployment.dll
+D:\MVC Project 15Dec\StandartMetalsERP\StandartMetalsERP\StandardMetals.WebApp\bin\System.Web.WebPages.dll
+D:\MVC Project 15Dec\StandartMetalsERP\StandartMetalsERP\StandardMetals.WebApp\bin\System.Web.WebPages.Razor.dll
+D:\MVC Project 15Dec\StandartMetalsERP\StandartMetalsERP\StandardMetals.WebApp\bin\WebGrease.dll
+D:\MVC Project 15Dec\StandartMetalsERP\StandartMetalsERP\StandardMetals.WebApp\bin\StandardMetals.BAL.pdb
+D:\MVC Project 15Dec\StandartMetalsERP\StandartMetalsERP\StandardMetals.WebApp\bin\StandardMetals.DAL.pdb
+D:\MVC Project 15Dec\StandartMetalsERP\StandartMetalsERP\StandardMetals.WebApp\bin\StandardMetals.MODEL.pdb
+D:\MVC Project 15Dec\StandartMetalsERP\StandartMetalsERP\StandardMetals.WebApp\bin\System.Web.Helpers.xml
+D:\MVC Project 15Dec\StandartMetalsERP\StandartMetalsERP\StandardMetals.WebApp\bin\System.Web.Mvc.xml
+D:\MVC Project 15Dec\StandartMetalsERP\StandartMetalsERP\StandardMetals.WebApp\bin\System.Web.Optimization.xml
+D:\MVC Project 15Dec\StandartMetalsERP\StandartMetalsERP\StandardMetals.WebApp\bin\System.Web.Razor.xml
+D:\MVC Project 15Dec\StandartMetalsERP\StandartMetalsERP\StandardMetals.WebApp\bin\System.Web.WebPages.xml
+D:\MVC Project 15Dec\StandartMetalsERP\StandartMetalsERP\StandardMetals.WebApp\bin\System.Web.WebPages.Deployment.xml
+D:\MVC Project 15Dec\StandartMetalsERP\StandartMetalsERP\StandardMetals.WebApp\bin\System.Web.WebPages.Razor.xml
+D:\MVC Project 15Dec\StandartMetalsERP\StandartMetalsERP\StandardMetals.WebApp\bin\Newtonsoft.Json.xml
+D:\MVC Project 15Dec\StandartMetalsERP\StandartMetalsERP\StandardMetals.WebApp\bin\Antlr3.Runtime.pdb
+D:\MVC Project 15Dec\StandartMetalsERP\StandartMetalsERP\StandardMetals.WebApp\bin\Microsoft.CodeDom.Providers.DotNetCompilerPlatform.xml
+D:\MVC Project 15Dec\StandartMetalsERP\StandartMetalsERP\StandardMetals.WebApp\obj\Debug\StandardMetals.WebApp.csprojAssemblyReference.cache
+D:\MVC Project 15Dec\StandartMetalsERP\StandartMetalsERP\StandardMetals.WebApp\obj\Debug\StandardMetals.WebApp.csproj.CoreCompileInputs.cache
+D:\MVC Project 15Dec\StandartMetalsERP\StandartMetalsERP\StandardMetals.WebApp\obj\Debug\StandardMetals.WebApp.csproj.CopyComplete
+D:\MVC Project 15Dec\StandartMetalsERP\StandartMetalsERP\StandardMetals.WebApp\obj\Debug\StandardMetals.WebApp.dll
+D:\MVC Project 15Dec\StandartMetalsERP\StandartMetalsERP\StandardMetals.WebApp\obj\Debug\StandardMetals.WebApp.pdb
+C:\Users\RSC\Downloads\StandartMetalsERP1\StandartMetalsERP\StandartMetalsERP\StandardMetals.WebApp\bin\StandardMetals.WebApp.dll.config
+C:\Users\RSC\Downloads\StandartMetalsERP1\StandartMetalsERP\StandartMetalsERP\StandardMetals.WebApp\bin\StandardMetals.WebApp.dll
+C:\Users\RSC\Downloads\StandartMetalsERP1\StandartMetalsERP\StandartMetalsERP\StandardMetals.WebApp\bin\StandardMetals.WebApp.pdb
+C:\Users\RSC\Downloads\StandartMetalsERP1\StandartMetalsERP\StandartMetalsERP\StandardMetals.WebApp\bin\roslyn\csc.exe
+C:\Users\RSC\Downloads\StandartMetalsERP1\StandartMetalsERP\StandartMetalsERP\StandardMetals.WebApp\bin\roslyn\csc.exe.config
+C:\Users\RSC\Downloads\StandartMetalsERP1\StandartMetalsERP\StandartMetalsERP\StandardMetals.WebApp\bin\roslyn\csc.rsp
+C:\Users\RSC\Downloads\StandartMetalsERP1\StandartMetalsERP\StandartMetalsERP\StandardMetals.WebApp\bin\roslyn\csi.exe
+C:\Users\RSC\Downloads\StandartMetalsERP1\StandartMetalsERP\StandartMetalsERP\StandardMetals.WebApp\bin\roslyn\csi.exe.config
+C:\Users\RSC\Downloads\StandartMetalsERP1\StandartMetalsERP\StandartMetalsERP\StandardMetals.WebApp\bin\roslyn\csi.rsp
+C:\Users\RSC\Downloads\StandartMetalsERP1\StandartMetalsERP\StandartMetalsERP\StandardMetals.WebApp\bin\roslyn\Microsoft.Build.Tasks.CodeAnalysis.dll
+C:\Users\RSC\Downloads\StandartMetalsERP1\StandartMetalsERP\StandartMetalsERP\StandardMetals.WebApp\bin\roslyn\Microsoft.CodeAnalysis.CSharp.dll
+C:\Users\RSC\Downloads\StandartMetalsERP1\StandartMetalsERP\StandartMetalsERP\StandardMetals.WebApp\bin\roslyn\Microsoft.CodeAnalysis.CSharp.Scripting.dll
+C:\Users\RSC\Downloads\StandartMetalsERP1\StandartMetalsERP\StandartMetalsERP\StandardMetals.WebApp\bin\roslyn\Microsoft.CodeAnalysis.dll
+C:\Users\RSC\Downloads\StandartMetalsERP1\StandartMetalsERP\StandartMetalsERP\StandardMetals.WebApp\bin\roslyn\Microsoft.CodeAnalysis.Scripting.dll
+C:\Users\RSC\Downloads\StandartMetalsERP1\StandartMetalsERP\StandartMetalsERP\StandardMetals.WebApp\bin\roslyn\Microsoft.CodeAnalysis.VisualBasic.dll
+C:\Users\RSC\Downloads\StandartMetalsERP1\StandartMetalsERP\StandartMetalsERP\StandardMetals.WebApp\bin\roslyn\Microsoft.CSharp.Core.targets
+C:\Users\RSC\Downloads\StandartMetalsERP1\StandartMetalsERP\StandartMetalsERP\StandardMetals.WebApp\bin\roslyn\Microsoft.DiaSymReader.Native.amd64.dll
+C:\Users\RSC\Downloads\StandartMetalsERP1\StandartMetalsERP\StandartMetalsERP\StandardMetals.WebApp\bin\roslyn\Microsoft.DiaSymReader.Native.x86.dll
+C:\Users\RSC\Downloads\StandartMetalsERP1\StandartMetalsERP\StandartMetalsERP\StandardMetals.WebApp\bin\roslyn\Microsoft.Managed.Core.targets
+C:\Users\RSC\Downloads\StandartMetalsERP1\StandartMetalsERP\StandartMetalsERP\StandardMetals.WebApp\bin\roslyn\Microsoft.VisualBasic.Core.targets
+C:\Users\RSC\Downloads\StandartMetalsERP1\StandartMetalsERP\StandartMetalsERP\StandardMetals.WebApp\bin\roslyn\System.AppContext.dll
+C:\Users\RSC\Downloads\StandartMetalsERP1\StandartMetalsERP\StandartMetalsERP\StandardMetals.WebApp\bin\roslyn\System.Collections.Immutable.dll
+C:\Users\RSC\Downloads\StandartMetalsERP1\StandartMetalsERP\StandartMetalsERP\StandardMetals.WebApp\bin\roslyn\System.Console.dll
+C:\Users\RSC\Downloads\StandartMetalsERP1\StandartMetalsERP\StandartMetalsERP\StandardMetals.WebApp\bin\roslyn\System.Diagnostics.FileVersionInfo.dll
+C:\Users\RSC\Downloads\StandartMetalsERP1\StandartMetalsERP\StandartMetalsERP\StandardMetals.WebApp\bin\roslyn\System.Diagnostics.StackTrace.dll
+C:\Users\RSC\Downloads\StandartMetalsERP1\StandartMetalsERP\StandartMetalsERP\StandardMetals.WebApp\bin\roslyn\System.IO.Compression.dll
+C:\Users\RSC\Downloads\StandartMetalsERP1\StandartMetalsERP\StandartMetalsERP\StandardMetals.WebApp\bin\roslyn\System.IO.FileSystem.dll
+C:\Users\RSC\Downloads\StandartMetalsERP1\StandartMetalsERP\StandartMetalsERP\StandardMetals.WebApp\bin\roslyn\System.IO.FileSystem.Primitives.dll
+C:\Users\RSC\Downloads\StandartMetalsERP1\StandartMetalsERP\StandartMetalsERP\StandardMetals.WebApp\bin\roslyn\System.IO.Pipes.AccessControl.dll
+C:\Users\RSC\Downloads\StandartMetalsERP1\StandartMetalsERP\StandartMetalsERP\StandardMetals.WebApp\bin\roslyn\System.IO.Pipes.dll
+C:\Users\RSC\Downloads\StandartMetalsERP1\StandartMetalsERP\StandartMetalsERP\StandardMetals.WebApp\bin\roslyn\System.Reflection.Metadata.dll
+C:\Users\RSC\Downloads\StandartMetalsERP1\StandartMetalsERP\StandartMetalsERP\StandardMetals.WebApp\bin\roslyn\System.Security.AccessControl.dll
+C:\Users\RSC\Downloads\StandartMetalsERP1\StandartMetalsERP\StandartMetalsERP\StandardMetals.WebApp\bin\roslyn\System.Security.Claims.dll
+C:\Users\RSC\Downloads\StandartMetalsERP1\StandartMetalsERP\StandartMetalsERP\StandardMetals.WebApp\bin\roslyn\System.Security.Cryptography.Algorithms.dll
+C:\Users\RSC\Downloads\StandartMetalsERP1\StandartMetalsERP\StandartMetalsERP\StandardMetals.WebApp\bin\roslyn\System.Security.Cryptography.Encoding.dll
+C:\Users\RSC\Downloads\StandartMetalsERP1\StandartMetalsERP\StandartMetalsERP\StandardMetals.WebApp\bin\roslyn\System.Security.Cryptography.Primitives.dll
+C:\Users\RSC\Downloads\StandartMetalsERP1\StandartMetalsERP\StandartMetalsERP\StandardMetals.WebApp\bin\roslyn\System.Security.Cryptography.X509Certificates.dll
+C:\Users\RSC\Downloads\StandartMetalsERP1\StandartMetalsERP\StandartMetalsERP\StandardMetals.WebApp\bin\roslyn\System.Security.Principal.Windows.dll
+C:\Users\RSC\Downloads\StandartMetalsERP1\StandartMetalsERP\StandartMetalsERP\StandardMetals.WebApp\bin\roslyn\System.Text.Encoding.CodePages.dll
+C:\Users\RSC\Downloads\StandartMetalsERP1\StandartMetalsERP\StandartMetalsERP\StandardMetals.WebApp\bin\roslyn\System.ValueTuple.dll
+C:\Users\RSC\Downloads\StandartMetalsERP1\StandartMetalsERP\StandartMetalsERP\StandardMetals.WebApp\bin\roslyn\System.Xml.ReaderWriter.dll
+C:\Users\RSC\Downloads\StandartMetalsERP1\StandartMetalsERP\StandartMetalsERP\StandardMetals.WebApp\bin\roslyn\System.Xml.XmlDocument.dll
+C:\Users\RSC\Downloads\StandartMetalsERP1\StandartMetalsERP\StandartMetalsERP\StandardMetals.WebApp\bin\roslyn\System.Xml.XPath.dll
+C:\Users\RSC\Downloads\StandartMetalsERP1\StandartMetalsERP\StandartMetalsERP\StandardMetals.WebApp\bin\roslyn\System.Xml.XPath.XDocument.dll
+C:\Users\RSC\Downloads\StandartMetalsERP1\StandartMetalsERP\StandartMetalsERP\StandardMetals.WebApp\bin\roslyn\vbc.exe
+C:\Users\RSC\Downloads\StandartMetalsERP1\StandartMetalsERP\StandartMetalsERP\StandardMetals.WebApp\bin\roslyn\vbc.exe.config
+C:\Users\RSC\Downloads\StandartMetalsERP1\StandartMetalsERP\StandartMetalsERP\StandardMetals.WebApp\bin\roslyn\vbc.rsp
+C:\Users\RSC\Downloads\StandartMetalsERP1\StandartMetalsERP\StandartMetalsERP\StandardMetals.WebApp\bin\roslyn\VBCSCompiler.exe
+C:\Users\RSC\Downloads\StandartMetalsERP1\StandartMetalsERP\StandartMetalsERP\StandardMetals.WebApp\bin\roslyn\VBCSCompiler.exe.config
+C:\Users\RSC\Downloads\StandartMetalsERP1\StandartMetalsERP\StandartMetalsERP\StandardMetals.WebApp\bin\Antlr3.Runtime.dll
+C:\Users\RSC\Downloads\StandartMetalsERP1\StandartMetalsERP\StandartMetalsERP\StandardMetals.WebApp\bin\Microsoft.CodeDom.Providers.DotNetCompilerPlatform.dll
+C:\Users\RSC\Downloads\StandartMetalsERP1\StandartMetalsERP\StandartMetalsERP\StandardMetals.WebApp\bin\Microsoft.Web.Infrastructure.dll
+C:\Users\RSC\Downloads\StandartMetalsERP1\StandartMetalsERP\StandartMetalsERP\StandardMetals.WebApp\bin\Newtonsoft.Json.dll
+C:\Users\RSC\Downloads\StandartMetalsERP1\StandartMetalsERP\StandartMetalsERP\StandardMetals.WebApp\bin\StandardMetals.BAL.dll
+C:\Users\RSC\Downloads\StandartMetalsERP1\StandartMetalsERP\StandartMetalsERP\StandardMetals.WebApp\bin\StandardMetals.DAL.dll
+C:\Users\RSC\Downloads\StandartMetalsERP1\StandartMetalsERP\StandartMetalsERP\StandardMetals.WebApp\bin\StandardMetals.MODEL.dll
+C:\Users\RSC\Downloads\StandartMetalsERP1\StandartMetalsERP\StandartMetalsERP\StandardMetals.WebApp\bin\System.Web.Helpers.dll
+C:\Users\RSC\Downloads\StandartMetalsERP1\StandartMetalsERP\StandartMetalsERP\StandardMetals.WebApp\bin\System.Web.Mvc.dll
+C:\Users\RSC\Downloads\StandartMetalsERP1\StandartMetalsERP\StandartMetalsERP\StandardMetals.WebApp\bin\System.Web.Optimization.dll
+C:\Users\RSC\Downloads\StandartMetalsERP1\StandartMetalsERP\StandartMetalsERP\StandardMetals.WebApp\bin\System.Web.Razor.dll
+C:\Users\RSC\Downloads\StandartMetalsERP1\StandartMetalsERP\StandartMetalsERP\StandardMetals.WebApp\bin\System.Web.WebPages.Deployment.dll
+C:\Users\RSC\Downloads\StandartMetalsERP1\StandartMetalsERP\StandartMetalsERP\StandardMetals.WebApp\bin\System.Web.WebPages.dll
+C:\Users\RSC\Downloads\StandartMetalsERP1\StandartMetalsERP\StandartMetalsERP\StandardMetals.WebApp\bin\System.Web.WebPages.Razor.dll
+C:\Users\RSC\Downloads\StandartMetalsERP1\StandartMetalsERP\StandartMetalsERP\StandardMetals.WebApp\bin\WebGrease.dll
+C:\Users\RSC\Downloads\StandartMetalsERP1\StandartMetalsERP\StandartMetalsERP\StandardMetals.WebApp\bin\StandardMetals.BAL.pdb
+C:\Users\RSC\Downloads\StandartMetalsERP1\StandartMetalsERP\StandartMetalsERP\StandardMetals.WebApp\bin\StandardMetals.DAL.pdb
+C:\Users\RSC\Downloads\StandartMetalsERP1\StandartMetalsERP\StandartMetalsERP\StandardMetals.WebApp\bin\StandardMetals.MODEL.pdb
+C:\Users\RSC\Downloads\StandartMetalsERP1\StandartMetalsERP\StandartMetalsERP\StandardMetals.WebApp\bin\System.Web.Helpers.xml
+C:\Users\RSC\Downloads\StandartMetalsERP1\StandartMetalsERP\StandartMetalsERP\StandardMetals.WebApp\bin\System.Web.Mvc.xml
+C:\Users\RSC\Downloads\StandartMetalsERP1\StandartMetalsERP\StandartMetalsERP\StandardMetals.WebApp\bin\System.Web.Optimization.xml
+C:\Users\RSC\Downloads\StandartMetalsERP1\StandartMetalsERP\StandartMetalsERP\StandardMetals.WebApp\bin\System.Web.Razor.xml
+C:\Users\RSC\Downloads\StandartMetalsERP1\StandartMetalsERP\StandartMetalsERP\StandardMetals.WebApp\bin\System.Web.WebPages.xml
+C:\Users\RSC\Downloads\StandartMetalsERP1\StandartMetalsERP\StandartMetalsERP\StandardMetals.WebApp\bin\System.Web.WebPages.Deployment.xml
+C:\Users\RSC\Downloads\StandartMetalsERP1\StandartMetalsERP\StandartMetalsERP\StandardMetals.WebApp\bin\System.Web.WebPages.Razor.xml
+C:\Users\RSC\Downloads\StandartMetalsERP1\StandartMetalsERP\StandartMetalsERP\StandardMetals.WebApp\bin\Newtonsoft.Json.xml
+C:\Users\RSC\Downloads\StandartMetalsERP1\StandartMetalsERP\StandartMetalsERP\StandardMetals.WebApp\bin\Antlr3.Runtime.pdb
+C:\Users\RSC\Downloads\StandartMetalsERP1\StandartMetalsERP\StandartMetalsERP\StandardMetals.WebApp\bin\Microsoft.CodeDom.Providers.DotNetCompilerPlatform.xml
+C:\Users\RSC\Downloads\StandartMetalsERP1\StandartMetalsERP\StandartMetalsERP\StandardMetals.WebApp\obj\Debug\StandardMetals.WebApp.csprojAssemblyReference.cache
+C:\Users\RSC\Downloads\StandartMetalsERP1\StandartMetalsERP\StandartMetalsERP\StandardMetals.WebApp\obj\Debug\StandardMetals.WebApp.csproj.CoreCompileInputs.cache
+C:\Users\RSC\Downloads\StandartMetalsERP1\StandartMetalsERP\StandartMetalsERP\StandardMetals.WebApp\obj\Debug\StandardMetals.WebApp.csproj.CopyComplete
+C:\Users\RSC\Downloads\StandartMetalsERP1\StandartMetalsERP\StandartMetalsERP\StandardMetals.WebApp\obj\Debug\StandardMetals.WebApp.dll
+C:\Users\RSC\Downloads\StandartMetalsERP1\StandartMetalsERP\StandartMetalsERP\StandardMetals.WebApp\obj\Debug\StandardMetals.WebApp.pdb
+D:\SMERP\StandartMetalsERP\StandardMetals.WebApp\bin\StandardMetals.WebApp.dll.config
+D:\SMERP\StandartMetalsERP\StandardMetals.WebApp\bin\StandardMetals.WebApp.dll
+D:\SMERP\StandartMetalsERP\StandardMetals.WebApp\bin\StandardMetals.WebApp.pdb
+D:\SMERP\StandartMetalsERP\StandardMetals.WebApp\bin\roslyn\csc.exe
+D:\SMERP\StandartMetalsERP\StandardMetals.WebApp\bin\roslyn\csc.exe.config
+D:\SMERP\StandartMetalsERP\StandardMetals.WebApp\bin\roslyn\csc.rsp
+D:\SMERP\StandartMetalsERP\StandardMetals.WebApp\bin\roslyn\csi.exe
+D:\SMERP\StandartMetalsERP\StandardMetals.WebApp\bin\roslyn\csi.exe.config
+D:\SMERP\StandartMetalsERP\StandardMetals.WebApp\bin\roslyn\csi.rsp
+D:\SMERP\StandartMetalsERP\StandardMetals.WebApp\bin\roslyn\Microsoft.Build.Tasks.CodeAnalysis.dll
+D:\SMERP\StandartMetalsERP\StandardMetals.WebApp\bin\roslyn\Microsoft.CodeAnalysis.CSharp.dll
+D:\SMERP\StandartMetalsERP\StandardMetals.WebApp\bin\roslyn\Microsoft.CodeAnalysis.CSharp.Scripting.dll
+D:\SMERP\StandartMetalsERP\StandardMetals.WebApp\bin\roslyn\Microsoft.CodeAnalysis.dll
+D:\SMERP\StandartMetalsERP\StandardMetals.WebApp\bin\roslyn\Microsoft.CodeAnalysis.Scripting.dll
+D:\SMERP\StandartMetalsERP\StandardMetals.WebApp\bin\roslyn\Microsoft.CodeAnalysis.VisualBasic.dll
+D:\SMERP\StandartMetalsERP\StandardMetals.WebApp\bin\roslyn\Microsoft.CSharp.Core.targets
+D:\SMERP\StandartMetalsERP\StandardMetals.WebApp\bin\roslyn\Microsoft.DiaSymReader.Native.amd64.dll
+D:\SMERP\StandartMetalsERP\StandardMetals.WebApp\bin\roslyn\Microsoft.DiaSymReader.Native.x86.dll
+D:\SMERP\StandartMetalsERP\StandardMetals.WebApp\bin\roslyn\Microsoft.Managed.Core.targets
+D:\SMERP\StandartMetalsERP\StandardMetals.WebApp\bin\roslyn\Microsoft.VisualBasic.Core.targets
+D:\SMERP\StandartMetalsERP\StandardMetals.WebApp\bin\roslyn\System.AppContext.dll
+D:\SMERP\StandartMetalsERP\StandardMetals.WebApp\bin\roslyn\System.Collections.Immutable.dll
+D:\SMERP\StandartMetalsERP\StandardMetals.WebApp\bin\roslyn\System.Console.dll
+D:\SMERP\StandartMetalsERP\StandardMetals.WebApp\bin\roslyn\System.Diagnostics.FileVersionInfo.dll
+D:\SMERP\StandartMetalsERP\StandardMetals.WebApp\bin\roslyn\System.Diagnostics.StackTrace.dll
+D:\SMERP\StandartMetalsERP\StandardMetals.WebApp\bin\roslyn\System.IO.Compression.dll
+D:\SMERP\StandartMetalsERP\StandardMetals.WebApp\bin\roslyn\System.IO.FileSystem.dll
+D:\SMERP\StandartMetalsERP\StandardMetals.WebApp\bin\roslyn\System.IO.FileSystem.Primitives.dll
+D:\SMERP\StandartMetalsERP\StandardMetals.WebApp\bin\roslyn\System.IO.Pipes.AccessControl.dll
+D:\SMERP\StandartMetalsERP\StandardMetals.WebApp\bin\roslyn\System.IO.Pipes.dll
+D:\SMERP\StandartMetalsERP\StandardMetals.WebApp\bin\roslyn\System.Reflection.Metadata.dll
+D:\SMERP\StandartMetalsERP\StandardMetals.WebApp\bin\roslyn\System.Security.AccessControl.dll
+D:\SMERP\StandartMetalsERP\StandardMetals.WebApp\bin\roslyn\System.Security.Claims.dll
+D:\SMERP\StandartMetalsERP\StandardMetals.WebApp\bin\roslyn\System.Security.Cryptography.Algorithms.dll
+D:\SMERP\StandartMetalsERP\StandardMetals.WebApp\bin\roslyn\System.Security.Cryptography.Encoding.dll
+D:\SMERP\StandartMetalsERP\StandardMetals.WebApp\bin\roslyn\System.Security.Cryptography.Primitives.dll
+D:\SMERP\StandartMetalsERP\StandardMetals.WebApp\bin\roslyn\System.Security.Cryptography.X509Certificates.dll
+D:\SMERP\StandartMetalsERP\StandardMetals.WebApp\bin\roslyn\System.Security.Principal.Windows.dll
+D:\SMERP\StandartMetalsERP\StandardMetals.WebApp\bin\roslyn\System.Text.Encoding.CodePages.dll
+D:\SMERP\StandartMetalsERP\StandardMetals.WebApp\bin\roslyn\System.ValueTuple.dll
+D:\SMERP\StandartMetalsERP\StandardMetals.WebApp\bin\roslyn\System.Xml.ReaderWriter.dll
+D:\SMERP\StandartMetalsERP\StandardMetals.WebApp\bin\roslyn\System.Xml.XmlDocument.dll
+D:\SMERP\StandartMetalsERP\StandardMetals.WebApp\bin\roslyn\System.Xml.XPath.dll
+D:\SMERP\StandartMetalsERP\StandardMetals.WebApp\bin\roslyn\System.Xml.XPath.XDocument.dll
+D:\SMERP\StandartMetalsERP\StandardMetals.WebApp\bin\roslyn\vbc.exe
+D:\SMERP\StandartMetalsERP\StandardMetals.WebApp\bin\roslyn\vbc.exe.config
+D:\SMERP\StandartMetalsERP\StandardMetals.WebApp\bin\roslyn\vbc.rsp
+D:\SMERP\StandartMetalsERP\StandardMetals.WebApp\bin\roslyn\VBCSCompiler.exe
+D:\SMERP\StandartMetalsERP\StandardMetals.WebApp\bin\roslyn\VBCSCompiler.exe.config
+D:\SMERP\StandartMetalsERP\StandardMetals.WebApp\bin\Antlr3.Runtime.dll
+D:\SMERP\StandartMetalsERP\StandardMetals.WebApp\bin\Microsoft.CodeDom.Providers.DotNetCompilerPlatform.dll
+D:\SMERP\StandartMetalsERP\StandardMetals.WebApp\bin\Microsoft.Web.Infrastructure.dll
+D:\SMERP\StandartMetalsERP\StandardMetals.WebApp\bin\Newtonsoft.Json.dll
+D:\SMERP\StandartMetalsERP\StandardMetals.WebApp\bin\StandardMetals.BAL.dll
+D:\SMERP\StandartMetalsERP\StandardMetals.WebApp\bin\StandardMetals.DAL.dll
+D:\SMERP\StandartMetalsERP\StandardMetals.WebApp\bin\StandardMetals.MODEL.dll
+D:\SMERP\StandartMetalsERP\StandardMetals.WebApp\bin\System.Web.Helpers.dll
+D:\SMERP\StandartMetalsERP\StandardMetals.WebApp\bin\System.Web.Mvc.dll
+D:\SMERP\StandartMetalsERP\StandardMetals.WebApp\bin\System.Web.Optimization.dll
+D:\SMERP\StandartMetalsERP\StandardMetals.WebApp\bin\System.Web.Razor.dll
+D:\SMERP\StandartMetalsERP\StandardMetals.WebApp\bin\System.Web.WebPages.Deployment.dll
+D:\SMERP\StandartMetalsERP\StandardMetals.WebApp\bin\System.Web.WebPages.dll
+D:\SMERP\StandartMetalsERP\StandardMetals.WebApp\bin\System.Web.WebPages.Razor.dll
+D:\SMERP\StandartMetalsERP\StandardMetals.WebApp\bin\WebGrease.dll
+D:\SMERP\StandartMetalsERP\StandardMetals.WebApp\bin\StandardMetals.BAL.pdb
+D:\SMERP\StandartMetalsERP\StandardMetals.WebApp\bin\StandardMetals.DAL.pdb
+D:\SMERP\StandartMetalsERP\StandardMetals.WebApp\bin\StandardMetals.MODEL.pdb
+D:\SMERP\StandartMetalsERP\StandardMetals.WebApp\bin\System.Web.Helpers.xml
+D:\SMERP\StandartMetalsERP\StandardMetals.WebApp\bin\System.Web.Mvc.xml
+D:\SMERP\StandartMetalsERP\StandardMetals.WebApp\bin\System.Web.Optimization.xml
+D:\SMERP\StandartMetalsERP\StandardMetals.WebApp\bin\System.Web.Razor.xml
+D:\SMERP\StandartMetalsERP\StandardMetals.WebApp\bin\System.Web.WebPages.xml
+D:\SMERP\StandartMetalsERP\StandardMetals.WebApp\bin\System.Web.WebPages.Deployment.xml
+D:\SMERP\StandartMetalsERP\StandardMetals.WebApp\bin\System.Web.WebPages.Razor.xml
+D:\SMERP\StandartMetalsERP\StandardMetals.WebApp\bin\Newtonsoft.Json.xml
+D:\SMERP\StandartMetalsERP\StandardMetals.WebApp\bin\Antlr3.Runtime.pdb
+D:\SMERP\StandartMetalsERP\StandardMetals.WebApp\bin\Microsoft.CodeDom.Providers.DotNetCompilerPlatform.xml
+D:\SMERP\StandartMetalsERP\StandardMetals.WebApp\obj\Debug\StandardMetals.WebApp.csprojAssemblyReference.cache
+D:\SMERP\StandartMetalsERP\StandardMetals.WebApp\obj\Debug\StandardMetals.WebApp.csproj.CoreCompileInputs.cache
+D:\SMERP\StandartMetalsERP\StandardMetals.WebApp\obj\Debug\StandardMetals.WebApp.csproj.CopyComplete
+D:\SMERP\StandartMetalsERP\StandardMetals.WebApp\obj\Debug\StandardMetals.WebApp.dll
+D:\SMERP\StandartMetalsERP\StandardMetals.WebApp\obj\Debug\StandardMetals.WebApp.pdb
+D:\SMERP\StandartMetalsERP\StandardMetals.WebApp\bin\StandardMetals.CommonLibrary.dll
+D:\SMERP\StandartMetalsERP\StandardMetals.WebApp\bin\StandardMetals.CommonLibrary.pdb

@@ -1,0 +1,96 @@
+Log Date = 30-11-2026 9.41.37 AM
+Step= --GetallItemmaster BAL Called
+---------------------------------------xxxxxxxx------------------------------------
+Log Date = 30-11-2026 9.41.37 AM
+Step= --GetAllItem DAL Fetching Data
+--------------------xxxxxxxx----------------------
+Log Date = 30-11-2026 9.41.41 AM
+Step= --GetAllItem Fill Fetched Data
+--------------------xxxxxxxx----------------------
+Log Date = 30-11-2026 9.41.41 AM
+Step= --GetAllItem DAL Fetched  Data returning
+--------------------xxxxxxxx----------------------
+Log Date = 30-11-2026 9.41.41 AM
+Step= --GetallItemmaster BAL Called
+--------------------xxxxxxxx----------------------
+Log Date = 30-11-2026 9.41.41 AM
+Step= --GetAllItem DAL Fetching Data
+--------------------xxxxxxxx----------------------
+Log Date = 30-11-2026 9.41.44 AM
+Step= --GetAllItem Fill Fetched Data
+--------------------xxxxxxxx----------------------
+Log Date = 30-11-2026 9.41.44 AM
+Step= --GetAllItem DAL Fetched  Data returning
+--------------------xxxxxxxx----------------------
+Log Date = 30-11-2026 9.42.21 AM
+Step= --GetallItemmaster BAL Called
+--------------------xxxxxxxx----------------------
+Log Date = 30-11-2026 9.42.21 AM
+Step= --GetAllItem DAL Fetching Data
+--------------------xxxxxxxx----------------------
+Log Date = 30-11-2026 9.42.25 AM
+Step= --GetAllItem Fill Fetched Data
+--------------------xxxxxxxx----------------------
+Log Date = 30-11-2026 9.42.25 AM
+Step= --GetAllItem DAL Fetched  Data returning
+--------------------xxxxxxxx----------------------
+Log Date = 30-11-2026 4.02.37 PM
+Step= --GetallItemmaster BAL Called
+--------------------xxxxxxxx----------------------
+Log Date = 30-11-2026 4.02.37 PM
+Step= --GetAllItem DAL Fetching Data
+--------------------xxxxxxxx----------------------
+Log Date = 30-11-2026 4.02.41 PM
+Step= --GetAllItem Fill Fetched Data
+--------------------xxxxxxxx----------------------
+Log Date = 30-11-2026 4.02.41 PM
+Step= --GetAllItem DAL Fetched  Data returning
+--------------------xxxxxxxx----------------------
+Log Date = 30-11-2026 4.04.10 PM
+Step= --GetallItemmaster BAL Called
+--------------------xxxxxxxx----------------------
+Log Date = 30-11-2026 4.04.10 PM
+Step= --GetAllItem DAL Fetching Data
+--------------------xxxxxxxx----------------------
+Log Date = 30-11-2026 4.04.15 PM
+Step= --GetAllItem Fill Fetched Data
+--------------------xxxxxxxx----------------------
+Log Date = 30-11-2026 4.04.15 PM
+Step= --GetAllItem DAL Fetched  Data returning
+--------------------xxxxxxxx----------------------
+Log Date = 30-11-2026 4.04.23 PM
+Step= --GetallItemmaster BAL Called
+--------------------xxxxxxxx----------------------
+Log Date = 30-11-2026 4.04.23 PM
+Step= --GetAllItem DAL Fetching Data
+--------------------xxxxxxxx----------------------
+Log Date = 30-11-2026 4.04.26 PM
+Step= --GetAllItem Fill Fetched Data
+--------------------xxxxxxxx----------------------
+Log Date = 30-11-2026 4.04.26 PM
+Step= --GetAllItem DAL Fetched  Data returning
+--------------------xxxxxxxx----------------------
+Log Date = 30-11-2026 4.06.07 PM
+Step= --GetallItemmaster BAL Called
+--------------------xxxxxxxx----------------------
+Log Date = 30-11-2026 4.06.07 PM
+Step= --GetAllItem DAL Fetching Data
+--------------------xxxxxxxx----------------------
+Log Date = 30-11-2026 4.06.10 PM
+Step= --GetAllItem Fill Fetched Data
+--------------------xxxxxxxx----------------------
+Log Date = 30-11-2026 4.06.10 PM
+Step= --GetAllItem DAL Fetched  Data returning
+--------------------xxxxxxxx----------------------
+Log Date = 30-11-2026 4.06.31 PM
+Step= --GetallItemmaster BAL Called
+--------------------xxxxxxxx----------------------
+Log Date = 30-11-2026 4.06.31 PM
+Step= --GetAllItem DAL Fetching Data
+--------------------xxxxxxxx----------------------
+Log Date = 30-11-2026 4.06.35 PM
+Step= --GetAllItem Fill Fetched Data
+--------------------xxxxxxxx----------------------
+Log Date = 30-11-2026 4.06.35 PM
+Step= --GetAllItem DAL Fetched  Data returning
+--------------------xxxxxxxx----------------------

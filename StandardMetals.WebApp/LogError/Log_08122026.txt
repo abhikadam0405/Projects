@@ -1,0 +1,133 @@
+Log Date = 08-12-2026 1.30.13 PM
+Step= Geting an Auto Gen code
+--------------------xxxxxxxx----------------------
+Log Date = 08-12-2026 5.07.42 PM
+Step= Geting an Auto Gen code
+--------------------xxxxxxxx----------------------
+Log Date = 08-12-2026 5.08.29 PM
+Step= Geting an Auto Gen code
+--------------------xxxxxxxx----------------------
+Log Date = 08-12-2026 5.08.30 PM
+Step= Indent Save Error: System.Data.SqlClient.SqlException (0x80131904): The procedure "Sp_SaveIndentMaster_WithDetails" has no parameter named "@Items".
+   at System.Data.SqlClient.SqlConnection.OnError(SqlException exception, Boolean breakConnection, Action`1 wrapCloseInAction)
+   at System.Data.SqlClient.SqlInternalConnection.OnError(SqlException exception, Boolean breakConnection, Action`1 wrapCloseInAction)
+   at System.Data.SqlClient.TdsParser.ThrowExceptionAndWarning(TdsParserStateObject stateObj, Boolean callerHasConnectionLock, Boolean asyncClose)
+   at System.Data.SqlClient.TdsParser.TryRun(RunBehavior runBehavior, SqlCommand cmdHandler, SqlDataReader dataStream, BulkCopySimpleResultSet bulkCopyHandler, TdsParserStateObject stateObj, Boolean& dataReady)
+   at System.Data.SqlClient.SqlCommand.FinishExecuteReader(SqlDataReader ds, RunBehavior runBehavior, String resetOptionsString, Boolean isInternal, Boolean forDescribeParameterEncryption, Boolean shouldCacheForAlwaysEncrypted)
+   at System.Data.SqlClient.SqlCommand.RunExecuteReaderTds(CommandBehavior cmdBehavior, RunBehavior runBehavior, Boolean returnStream, Boolean async, Int32 timeout, Task& task, Boolean asyncWrite, Boolean inRetry, SqlDataReader ds, Boolean describeParameterEncryptionRequest)
+   at System.Data.SqlClient.SqlCommand.RunExecuteReader(CommandBehavior cmdBehavior, RunBehavior runBehavior, Boolean returnStream, String method, TaskCompletionSource`1 completion, Int32 timeout, Task& task, Boolean& usedCache, Boolean asyncWrite, Boolean inRetry)
+   at System.Data.SqlClient.SqlCommand.InternalExecuteNonQuery(TaskCompletionSource`1 completion, String methodName, Boolean sendToPipe, Int32 timeout, Boolean& usedCache, Boolean asyncWrite, Boolean inRetry)
+   at System.Data.SqlClient.SqlCommand.ExecuteNonQuery()
+   at StandardMetals.DAL.indentDAL.SaveIndentMaster(IndentMasterModel model, List`1 items) in D:\SMERP\StandartMetalsERP\StandardMetals.DAL\indentDAL.cs:line 293
+   at StandardMetals.BAL.indentBAL.SaveIndentMaster(IndentMasterModel model, List`1 items) in D:\SMERP\StandartMetalsERP\StandardMetals.BAL\indentBAL.cs:line 60
+   at StandardMetals.WebApp.Controllers.MasterController.SaveIndentMaster(IndentMasterModel model) in D:\SMERP\StandartMetalsERP\StandardMetals.WebApp\Controllers\MasterController.cs:line 1550
+ClientConnectionId:a9139d71-161a-4464-a901-dbe4568bc4ee
+Error Number:349,State:1,Class:16
+--------------------xxxxxxxx----------------------
+Log Date = 08-12-2026 5.14.44 PM
+Step= Geting an Auto Gen code
+--------------------xxxxxxxx----------------------
+Log Date = 08-12-2026 5.15.17 PM
+Step= Geting an Auto Gen code
+--------------------xxxxxxxx----------------------
+Log Date = 08-12-2026 5.15.18 PM
+Step= Indent Save Error: System.Data.SqlClient.SqlException (0x80131904): The procedure "Sp_SaveIndentMaster_WithDetails" has no parameter named "@Items".
+   at System.Data.SqlClient.SqlConnection.OnError(SqlException exception, Boolean breakConnection, Action`1 wrapCloseInAction)
+   at System.Data.SqlClient.SqlInternalConnection.OnError(SqlException exception, Boolean breakConnection, Action`1 wrapCloseInAction)
+   at System.Data.SqlClient.TdsParser.ThrowExceptionAndWarning(TdsParserStateObject stateObj, Boolean callerHasConnectionLock, Boolean asyncClose)
+   at System.Data.SqlClient.TdsParser.TryRun(RunBehavior runBehavior, SqlCommand cmdHandler, SqlDataReader dataStream, BulkCopySimpleResultSet bulkCopyHandler, TdsParserStateObject stateObj, Boolean& dataReady)
+   at System.Data.SqlClient.SqlCommand.FinishExecuteReader(SqlDataReader ds, RunBehavior runBehavior, String resetOptionsString, Boolean isInternal, Boolean forDescribeParameterEncryption, Boolean shouldCacheForAlwaysEncrypted)
+   at System.Data.SqlClient.SqlCommand.RunExecuteReaderTds(CommandBehavior cmdBehavior, RunBehavior runBehavior, Boolean returnStream, Boolean async, Int32 timeout, Task& task, Boolean asyncWrite, Boolean inRetry, SqlDataReader ds, Boolean describeParameterEncryptionRequest)
+   at System.Data.SqlClient.SqlCommand.RunExecuteReader(CommandBehavior cmdBehavior, RunBehavior runBehavior, Boolean returnStream, String method, TaskCompletionSource`1 completion, Int32 timeout, Task& task, Boolean& usedCache, Boolean asyncWrite, Boolean inRetry)
+   at System.Data.SqlClient.SqlCommand.InternalExecuteNonQuery(TaskCompletionSource`1 completion, String methodName, Boolean sendToPipe, Int32 timeout, Boolean& usedCache, Boolean asyncWrite, Boolean inRetry)
+   at System.Data.SqlClient.SqlCommand.ExecuteNonQuery()
+   at StandardMetals.DAL.indentDAL.SaveIndentMaster(IndentMasterModel model, List`1 items) in D:\SMERP\StandartMetalsERP\StandardMetals.DAL\indentDAL.cs:line 279
+   at StandardMetals.BAL.indentBAL.SaveIndentMaster(IndentMasterModel model, List`1 items) in D:\SMERP\StandartMetalsERP\StandardMetals.BAL\indentBAL.cs:line 60
+   at StandardMetals.WebApp.Controllers.MasterController.SaveIndentMaster(IndentMasterModel model) in D:\SMERP\StandartMetalsERP\StandardMetals.WebApp\Controllers\MasterController.cs:line 1550
+ClientConnectionId:c63c89ca-988f-4721-a375-8197f976d81f
+Error Number:349,State:1,Class:16
+--------------------xxxxxxxx----------------------
+Log Date = 08-12-2026 5.15.35 PM
+Step= Geting an Auto Gen code
+--------------------xxxxxxxx----------------------
+Log Date = 08-12-2026 5.15.36 PM
+Step= Indent Save Error: System.Data.SqlClient.SqlException (0x80131904): The procedure "Sp_SaveIndentMaster_WithDetails" has no parameter named "@Items".
+   at System.Data.SqlClient.SqlConnection.OnError(SqlException exception, Boolean breakConnection, Action`1 wrapCloseInAction)
+   at System.Data.SqlClient.SqlInternalConnection.OnError(SqlException exception, Boolean breakConnection, Action`1 wrapCloseInAction)
+   at System.Data.SqlClient.TdsParser.ThrowExceptionAndWarning(TdsParserStateObject stateObj, Boolean callerHasConnectionLock, Boolean asyncClose)
+   at System.Data.SqlClient.TdsParser.TryRun(RunBehavior runBehavior, SqlCommand cmdHandler, SqlDataReader dataStream, BulkCopySimpleResultSet bulkCopyHandler, TdsParserStateObject stateObj, Boolean& dataReady)
+   at System.Data.SqlClient.SqlCommand.FinishExecuteReader(SqlDataReader ds, RunBehavior runBehavior, String resetOptionsString, Boolean isInternal, Boolean forDescribeParameterEncryption, Boolean shouldCacheForAlwaysEncrypted)
+   at System.Data.SqlClient.SqlCommand.RunExecuteReaderTds(CommandBehavior cmdBehavior, RunBehavior runBehavior, Boolean returnStream, Boolean async, Int32 timeout, Task& task, Boolean asyncWrite, Boolean inRetry, SqlDataReader ds, Boolean describeParameterEncryptionRequest)
+   at System.Data.SqlClient.SqlCommand.RunExecuteReader(CommandBehavior cmdBehavior, RunBehavior runBehavior, Boolean returnStream, String method, TaskCompletionSource`1 completion, Int32 timeout, Task& task, Boolean& usedCache, Boolean asyncWrite, Boolean inRetry)
+   at System.Data.SqlClient.SqlCommand.InternalExecuteNonQuery(TaskCompletionSource`1 completion, String methodName, Boolean sendToPipe, Int32 timeout, Boolean& usedCache, Boolean asyncWrite, Boolean inRetry)
+   at System.Data.SqlClient.SqlCommand.ExecuteNonQuery()
+   at StandardMetals.DAL.indentDAL.SaveIndentMaster(IndentMasterModel model, List`1 items) in D:\SMERP\StandartMetalsERP\StandardMetals.DAL\indentDAL.cs:line 279
+   at StandardMetals.BAL.indentBAL.SaveIndentMaster(IndentMasterModel model, List`1 items) in D:\SMERP\StandartMetalsERP\StandardMetals.BAL\indentBAL.cs:line 60
+   at StandardMetals.WebApp.Controllers.MasterController.SaveIndentMaster(IndentMasterModel model) in D:\SMERP\StandartMetalsERP\StandardMetals.WebApp\Controllers\MasterController.cs:line 1550
+ClientConnectionId:c63c89ca-988f-4721-a375-8197f976d81f
+Error Number:349,State:1,Class:16
+--------------------xxxxxxxx----------------------
+Log Date = 08-12-2026 5.18.00 PM
+Step= Geting an Auto Gen code
+--------------------xxxxxxxx----------------------
+Log Date = 08-12-2026 5.18.25 PM
+Step= Geting an Auto Gen code
+--------------------xxxxxxxx----------------------
+Log Date = 08-12-2026 5.18.26 PM
+Step= Indent Save Error: System.Data.SqlClient.SqlException (0x80131904): The procedure "Sp_SaveIndentMaster_WithDetails" has no parameter named "@Items".
+   at System.Data.SqlClient.SqlConnection.OnError(SqlException exception, Boolean breakConnection, Action`1 wrapCloseInAction)
+   at System.Data.SqlClient.SqlInternalConnection.OnError(SqlException exception, Boolean breakConnection, Action`1 wrapCloseInAction)
+   at System.Data.SqlClient.TdsParser.ThrowExceptionAndWarning(TdsParserStateObject stateObj, Boolean callerHasConnectionLock, Boolean asyncClose)
+   at System.Data.SqlClient.TdsParser.TryRun(RunBehavior runBehavior, SqlCommand cmdHandler, SqlDataReader dataStream, BulkCopySimpleResultSet bulkCopyHandler, TdsParserStateObject stateObj, Boolean& dataReady)
+   at System.Data.SqlClient.SqlCommand.FinishExecuteReader(SqlDataReader ds, RunBehavior runBehavior, String resetOptionsString, Boolean isInternal, Boolean forDescribeParameterEncryption, Boolean shouldCacheForAlwaysEncrypted)
+   at System.Data.SqlClient.SqlCommand.RunExecuteReaderTds(CommandBehavior cmdBehavior, RunBehavior runBehavior, Boolean returnStream, Boolean async, Int32 timeout, Task& task, Boolean asyncWrite, Boolean inRetry, SqlDataReader ds, Boolean describeParameterEncryptionRequest)
+   at System.Data.SqlClient.SqlCommand.RunExecuteReader(CommandBehavior cmdBehavior, RunBehavior runBehavior, Boolean returnStream, String method, TaskCompletionSource`1 completion, Int32 timeout, Task& task, Boolean& usedCache, Boolean asyncWrite, Boolean inRetry)
+   at System.Data.SqlClient.SqlCommand.InternalExecuteNonQuery(TaskCompletionSource`1 completion, String methodName, Boolean sendToPipe, Int32 timeout, Boolean& usedCache, Boolean asyncWrite, Boolean inRetry)
+   at System.Data.SqlClient.SqlCommand.ExecuteNonQuery()
+   at StandardMetals.DAL.indentDAL.SaveIndentMaster(IndentMasterModel model, List`1 items) in D:\SMERP\StandartMetalsERP\StandardMetals.DAL\indentDAL.cs:line 279
+   at StandardMetals.BAL.indentBAL.SaveIndentMaster(IndentMasterModel model, List`1 items) in D:\SMERP\StandartMetalsERP\StandardMetals.BAL\indentBAL.cs:line 60
+   at StandardMetals.WebApp.Controllers.MasterController.SaveIndentMaster(IndentMasterModel model) in D:\SMERP\StandartMetalsERP\StandardMetals.WebApp\Controllers\MasterController.cs:line 1550
+ClientConnectionId:8cc66557-00f0-42fd-9d2e-29f93d184fbe
+Error Number:349,State:1,Class:16
+--------------------xxxxxxxx----------------------
+Log Date = 08-12-2026 5.21.56 PM
+Step= Geting an Auto Gen code
+--------------------xxxxxxxx----------------------
+Log Date = 08-12-2026 5.22.31 PM
+Step= Geting an Auto Gen code
+--------------------xxxxxxxx----------------------
+Log Date = 08-12-2026 5.22.32 PM
+Step= Indent Save Error: System.Data.SqlClient.SqlException (0x80131904): The procedure "Sp_SaveIndentMaster_WithDetails" has no parameter named "@Items".
+   at System.Data.SqlClient.SqlConnection.OnError(SqlException exception, Boolean breakConnection, Action`1 wrapCloseInAction)
+   at System.Data.SqlClient.SqlInternalConnection.OnError(SqlException exception, Boolean breakConnection, Action`1 wrapCloseInAction)
+   at System.Data.SqlClient.TdsParser.ThrowExceptionAndWarning(TdsParserStateObject stateObj, Boolean callerHasConnectionLock, Boolean asyncClose)
+   at System.Data.SqlClient.TdsParser.TryRun(RunBehavior runBehavior, SqlCommand cmdHandler, SqlDataReader dataStream, BulkCopySimpleResultSet bulkCopyHandler, TdsParserStateObject stateObj, Boolean& dataReady)
+   at System.Data.SqlClient.SqlCommand.FinishExecuteReader(SqlDataReader ds, RunBehavior runBehavior, String resetOptionsString, Boolean isInternal, Boolean forDescribeParameterEncryption, Boolean shouldCacheForAlwaysEncrypted)
+   at System.Data.SqlClient.SqlCommand.RunExecuteReaderTds(CommandBehavior cmdBehavior, RunBehavior runBehavior, Boolean returnStream, Boolean async, Int32 timeout, Task& task, Boolean asyncWrite, Boolean inRetry, SqlDataReader ds, Boolean describeParameterEncryptionRequest)
+   at System.Data.SqlClient.SqlCommand.RunExecuteReader(CommandBehavior cmdBehavior, RunBehavior runBehavior, Boolean returnStream, String method, TaskCompletionSource`1 completion, Int32 timeout, Task& task, Boolean& usedCache, Boolean asyncWrite, Boolean inRetry)
+   at System.Data.SqlClient.SqlCommand.InternalExecuteNonQuery(TaskCompletionSource`1 completion, String methodName, Boolean sendToPipe, Int32 timeout, Boolean& usedCache, Boolean asyncWrite, Boolean inRetry)
+   at System.Data.SqlClient.SqlCommand.ExecuteNonQuery()
+   at StandardMetals.DAL.indentDAL.SaveIndentMaster(IndentMasterModel model, List`1 items) in D:\SMERP\StandartMetalsERP\StandardMetals.DAL\indentDAL.cs:line 279
+   at StandardMetals.BAL.indentBAL.SaveIndentMaster(IndentMasterModel model, List`1 items) in D:\SMERP\StandartMetalsERP\StandardMetals.BAL\indentBAL.cs:line 60
+   at StandardMetals.WebApp.Controllers.MasterController.SaveIndentMaster(IndentMasterModel model) in D:\SMERP\StandartMetalsERP\StandardMetals.WebApp\Controllers\MasterController.cs:line 1550
+ClientConnectionId:6c6ba773-e0e6-4d2c-b509-2c0da3660233
+Error Number:349,State:1,Class:16
+--------------------xxxxxxxx----------------------
+Log Date = 08-12-2026 5.27.28 PM
+Step= Geting an Auto Gen code
+--------------------xxxxxxxx----------------------
+Log Date = 08-12-2026 5.28.04 PM
+Step= Geting an Auto Gen code
+--------------------xxxxxxxx----------------------
+Log Date = 08-12-2026 5.39.50 PM
+Step= Geting an Auto Gen code
+--------------------xxxxxxxx----------------------
+Log Date = 08-12-2026 5.40.16 PM
+Step= Geting an Auto Gen code
+--------------------xxxxxxxx----------------------
+Log Date = 08-12-2026 5.48.57 PM
+Step= Geting an Auto Gen code
+--------------------xxxxxxxx----------------------
+Log Date = 08-12-2026 5.54.25 PM
+Step= Geting an Auto Gen code
+--------------------xxxxxxxx----------------------

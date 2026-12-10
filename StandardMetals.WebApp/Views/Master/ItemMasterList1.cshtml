@@ -1,0 +1,560 @@
+﻿
+
+@model IEnumerable<StandardMetals.MODEL.ItemMaster_MODEL_27March>
+
+@{
+    ViewBag.Title = "ItemMasterList1";
+    Layout = "~/Views/Shared/_Layout.cshtml";
+
+    var grid = new WebGrid(source: Model, canPage: true, rowsPerPage: 5, canSort: false);
+}
+
+@if (TempData["SuccessMessage"] != null)
+{
+    <div class="alert alert-success">
+        @TempData["SuccessMessage"]
+    </div>
+}
+<br />
+
+<p>
+        <div class="row" style="margin-bottom: 15px;">
+            <div class="col-md-8">
+                <button type="button" class="btn btn-primary" id="btnAddItem">
+                    <i class="fa fa-plus"></i> Add New Item
+                </button>
+                <button type="button" class="btn btn-success" id="btnExportExcel">
+                    <i class="fa fa-file-excel-o"></i> Export To Excel
+                </button>
+                <button type="button" class="btn btn-primary" id="btnPrintTable">
+                    <i class="fa fa-print"></i> Print Table
+                </button>
+            </div>
+
+            <div class="col-md-4">
+                <div class="input-group" style="max-width: 300px; margin-left: auto;">
+                    <input type="text" id="txtSearch"class="form-control" placeholder="Search items..." value="@(ViewBag.SearchText ?? "")" />                    <span class="input-group-btn">
+                        <button type="button" class="btn btn-primary" id="btnSearch">
+                            <i class="fa fa-search"></i>
+                        </button>
+                    </span>
+                </div>
+            </div>
+        </div>
+
+    @*@Html.ActionLink("+ Add New Item","Create",null,new { @class = "btn btn-primary" })*@
+</p>
+
+<section id="Bdy">
+    <div class="row">
+        <div class="col-lg-12 col-md-12 col-sm-12 col-xs-12">
+
+            <div class="box box-info">
+
+                <div class="box-header with-border">
+                    <h3 class="box-title">Item List</h3>
+
+                    <div class="box-tools pull-right">
+                        <button type="button"
+                                class="btn btn-box-tool"
+                                data-widget="collapse">
+                            <i class="fa fa-minus"></i>
+                        </button>
+                    </div>
+                </div>
+
+                <div class="box-body">
+
+                    <div class="table-responsive">
+
+                        <table id="itemMasterTable" class="table table-bordered table-striped table-hover">
+                            <thead>
+                                <tr style="background-color: aliceblue;">
+                                    <th>
+                                        @Html.DisplayNameFor(model => model.ItemCode)
+                                    </th>
+                                    <th>
+                                        @Html.DisplayNameFor(model => model.ItemName)
+                                    </th>
+                                    <th>
+                                        @Html.DisplayName("ManufactName")
+                                    </th>
+                                    <th>
+                                        @Html.DisplayNameFor(model => model.Material)
+                                    </th>
+                                    <th>
+                                        @Html.DisplayName("CategoryName")
+                                    </th>
+                                    <th>
+                                        @Html.DisplayName("SubCategoryName")
+                                    </th>
+                                    <th>
+                                        @Html.DisplayNameFor(model => model.ColourName)
+                                    </th>
+                                    <th>
+                                        @Html.DisplayNameFor(model => model.UOMName)
+                                    </th>
+                                    <th>
+                                        @Html.DisplayNameFor(model => model.HSNCODE)
+                                    </th>
+                                    <th>
+                                        @Html.DisplayNameFor(model => model.GSTRate)
+                                    </th>
+                                    <th>
+                                        @Html.DisplayNameFor(model => model.PurchaseCost)
+                                    </th>
+                                    <th>
+                                        @Html.DisplayNameFor(model => model.SellingPrice)
+                                    </th>
+                                    <th style="min-width: 90px;">
+                                        Action
+                                    </th>
+                                </tr>
+                            </thead>
+
+                            <tbody>
+                                @foreach (var row in grid.Rows)
+                                {
+                                    var item = (StandardMetals.MODEL.ItemMaster_MODEL_27March)row.Value;
+
+                                    <tr>
+                                        <td>
+                                            @Html.DisplayFor(modelItem => item.ItemCode)
+                                        </td>
+                                        <td>
+                                            @Html.DisplayFor(modelItem => item.ItemName)
+                                        </td>
+                                        <td>
+                                            @Html.DisplayFor(modelItem => item.ManufacturerName)
+                                        </td>
+                                        <td>
+                                            @Html.DisplayFor(modelItem => item.Material)
+                                        </td>
+                                        <td>
+                                            @Html.DisplayFor(modelItem => item.ItemCategeryName)
+                                        </td>
+                                        <td>
+                                            @Html.DisplayFor(modelItem => item.ItemSubCategeryName)
+                                        </td>
+                                        <td>
+                                            @Html.DisplayFor(modelItem => item.ColourName)
+                                        </td>
+                                        <td>
+                                            @Html.DisplayFor(modelItem => item.UOMName)
+                                        </td>
+                                        <td>
+                                            @Html.DisplayFor(modelItem => item.HSNCODE)
+                                        </td>
+                                        <td>
+                                            @Html.DisplayFor(modelItem => item.GSTRate)
+                                        </td>
+                                        <td>
+                                            @Html.DisplayFor(modelItem => item.PurchaseCost)
+                                        </td>
+                                        <td>
+                                            @Html.DisplayFor(modelItem => item.SellingPrice)
+                                        </td>
+
+                                        <td style="white-space: nowrap;">
+                                            <button type="button" class="btn btn-success btn-sm btnedit" data-id="@item.Id">
+                                                Edit
+                                            </button>
+                                            @*@Html.ActionLink("Edit", "Edit", new { id = item.Id }, new { @class = "btn btn-success btn-sm" })*@
+                                        </td>
+                                    </tr>
+                                }
+                            </tbody>
+
+                        </table>
+
+                    </div>
+
+                    <!-- Custom Pagination -->
+                    @if (grid.PageCount > 0)
+                    {
+                        <div class="custom-pagination">
+
+                            <a href="@Url.Action("ItemMasterList1", "Master",new { searchText = ViewBag.SearchText, page = 0 })"class="btn btn-default">
+                                First
+                            </a>
+
+                            <a href="@grid.GetPageUrl(Math.Max(0, grid.PageIndex - 1))" class="btn btn-default">
+                                Previous
+                            </a>
+
+                            @{
+                                int totalPages = grid.PageCount;
+                                int currentPage = grid.PageIndex;
+
+                                int startPage = Math.Max(0, currentPage - 2);
+                                int endPage = Math.Min(totalPages - 1, currentPage + 2);
+                            }
+
+                            @if (startPage > 0)
+                            {
+                                <a href="@grid.GetPageUrl(0)"
+                                   class="btn btn-default">1</a>
+
+                                if (startPage > 1)
+                                {
+                                    <span>...</span>
+                                }
+                            }
+
+                            @for (int i = startPage; i <= endPage; i++)
+                            {
+                                <a href="@grid.GetPageUrl(i)"
+                                   class="btn @(i == currentPage ? "btn-success": "btn-default")">
+                                    @(i + 1)
+                                </a>
+                            }
+
+                            @if (endPage < totalPages - 1)
+                            {
+                                if (endPage < totalPages - 2)
+                                {
+                                    <span>...</span>
+                                }
+
+                                <a href="@grid.GetPageUrl(totalPages - 1)"
+                                   class="btn btn-default">
+                                    @totalPages
+                                </a>
+                            }
+
+                            <a href="@grid.GetPageUrl(Math.Min(totalPages - 1, currentPage + 1))" class="btn btn-default">
+                                Next
+                            </a>
+
+                            <a href="@grid.GetPageUrl(totalPages - 1)" class="btn btn-default">
+                                Last
+                            </a>
+
+                        </div>
+                    }
+                </div>
+            </div>
+        </div>
+    </div>
+</section>
+
+<!-- Add Item Modal -->
+<div class="modal fade" id="itemModal" tabindex="-1" role="dialog" aria-labelledby="itemModalTitle">
+
+    <div class="modal-dialog modal-lg" role="document">
+
+        <div class="modal-content">
+
+            <div class="modal-header">
+                <button type="button" class="close"
+                        data-dismiss="modal"
+                        aria-label="Close">
+                    <span aria-hidden="true">&times;</span>
+                </button>
+
+                @*<h4 class="modal-title" id="itemModalTitle">
+                        Add New Item
+                    </h4>*@
+            </div>
+
+            <div class="modal-body" id="itemModalBody">
+                <p>Loading...</p>
+            </div>
+
+        </div>
+
+    </div>
+</div>
+
+<!-- Model Ajax-->
+
+<script>
+    $(document).ready(function () {
+
+        
+        $("#btnExportExcel").click(function () {
+            window.location.href ='@Url.Action("ExportItemMasterToExcel", "Master")';
+        });
+
+        // print Dialog
+
+        $("#btnPrintTable").click(function () {
+            window.print();
+        });
+
+
+      $("#btnSearch").click(function () {
+
+        var searchText = $("#txtSearch").val();
+
+        window.location.href =
+        '@Url.Action("ItemMasterList1", "Master")'
+        + '?searchText=' + encodeURIComponent(searchText);
+        });
+
+// Search when Enter is pressed
+        $("#txtSearch").keypress(function (e) {
+
+            if (e.which == 13) {
+            $("#btnSearch").click();
+            }
+
+        });
+        // ADD NEW ITEM
+        $("#btnAddItem").click(function () {
+
+            $("#itemModalBody").html("<p>Loading...</p>");
+            $("#itemModal").modal("show");
+
+            $("#itemModalBody").load(
+                '@Url.Action("CreateItemPartial", "Master")'
+            );
+        });
+
+
+        // EDIT ITEM
+        $(document).on("click", ".btnedit", function () {
+
+            var id = $(this).data("id");
+
+            $("#itemModalBody").html("<p>Loading item details...</p>");
+            $("#itemModal").modal("show");
+
+            $("#itemModalBody").load(
+                '@Url.Action("EditItemPartial", "Master")?id=' + id,
+                function (response, status, xhr) {
+
+                    if (status == "error") {
+                        $("#itemModalBody").html(
+                            '<div class="alert alert-danger">' +
+                            'Unable to load item details. Please try again.' +
+                            '</div>'
+                        );
+                    }
+                }
+            );
+        });
+
+
+        // UPDATE ITEM
+        $(document).on("submit", "#editItemForm", function (e) {
+
+            e.preventDefault();
+
+            var form = $(this);
+            var button = form.find("#btnUpdateItem");
+
+            $("#editError").hide().text("");
+            button.prop("disabled", true).text("Updating...");
+
+            $.ajax({
+                url: form.attr("action"),
+                type: "POST",
+                data: form.serialize(),
+
+                success: function (response) {
+
+                    if (response.success) {
+                        window.location.href = response.redirectUrl;
+                    }
+                    else {
+                        $("#editError")
+                            .text(response.message)
+                            .show();
+
+                        button.prop("disabled", false)
+                              .text("Update");
+                    }
+                },
+
+                error: function (xhr) {
+
+                    var message = "Unable to update item.";
+
+                    if (xhr.responseJSON &&
+                        xhr.responseJSON.message) {
+                        message = xhr.responseJSON.message;
+                    }
+
+                    $("#editError").text(message).show();
+
+                    button.prop("disabled", false)
+                          .text("Update");
+                }
+            });
+        });
+
+
+        // CATEGORY CHANGE - EDIT FORM
+        $(document).on("change", "#EditCategoryId", function () {
+
+            var categoryId = $(this).val();
+            var subCategory = $("#EditSubCategoryId");
+
+            subCategory.empty();
+            subCategory.append(
+                $("<option></option>")
+                    .val("")
+                    .text("-- Select Subcategory --")
+            );
+
+            if (categoryId == "") {
+                return;
+            }
+
+            $.ajax({
+                type: "POST",
+                url: '@Url.Action("GetItemSubCategoryAjax", "Master")',
+                data: { CategoryId: categoryId },
+                dataType: "json",
+
+                success: function (response) {
+
+                    $.each(response, function (i, item) {
+
+                        subCategory.append(
+                            $("<option></option>")
+                                .val(item.SubCategoryId)
+                                .text(item.SubCategoryName)
+                        );
+                    });
+                },
+
+                error: function (xhr) {
+                    console.log(xhr.responseText);
+
+                    $("#editError")
+                        .text("Unable to load subcategories.")
+                        .show();
+                }
+            });
+        });
+
+    });
+</script>
+
+<script>
+    $(document).on("change", "#ItemCategeryId", function () {
+
+        var categoryId = $(this).val();
+        var $subCategory = $("#ItemSubCatogoryId");
+
+        $subCategory.empty()
+            .append('<option value="">Select</option>');
+
+        if (!categoryId || categoryId === "0") {
+            return;
+        }
+
+        $.ajax({
+            type: "POST",
+            url: '@Url.Action("GetItemSubCategoryAjax", "Master")',
+            data: { CategoryId: categoryId },
+            dataType: "json",
+
+            success: function (response) {
+
+                $.each(response, function (i, item) {
+                    $subCategory.append(
+                        $("<option></option>")
+                            .val(item.SubCategoryId)
+                            .text(item.SubCategoryName)
+                    );
+                });
+
+            },
+
+            error: function (xhr) {
+                console.log(xhr.responseText);
+                alert("Error loading subcategories.");
+            }
+        });
+
+    });
+
+    // CREATE ITEM FORM AJAX SUBMIT
+    $(document).on("submit", "#frmCreateItem", function (e) {
+
+        e.preventDefault();
+
+        var form = $(this);
+        var submitButton = form.find("button[type='submit'], input[type='submit']");
+
+        submitButton.prop("disabled", true);
+
+        $.ajax({
+            url: form.attr("action"),
+            type: "POST",
+            data: form.serialize(),
+
+            success: function (response) {
+
+                // If controller returns JSON on successful save
+                if (typeof response === "object" && response.success) {
+
+                    $("#itemModal").modal("hide");
+
+                    window.location.href = response.redirectUrl;
+                    return;
+                }
+
+                // If controller returns partial view due to validation error
+                $("#itemModalBody").html(response);
+
+                // Keep the modal open
+                $("#itemModal").modal("show");
+            },
+
+            error: function (xhr) {
+
+                alert("Something went wrong while saving the item.");
+
+                console.log(xhr.responseText);
+            },
+
+            complete: function () {
+                submitButton.prop("disabled", false);
+            }
+        });
+
+    });
+</script>
+
+<style>
+    .custom-pagination {
+        display: flex;
+        justify-content: center;
+        align-items: center;
+        flex-wrap: wrap;
+        gap: 5px;
+        margin: 20px 0;
+    }
+
+        @@media print {
+        body * {
+            visibility: hidden;
+        }
+
+        #itemMasterTable,
+        #itemMasterTable * {
+            visibility: visible;
+        }
+
+        #itemMasterTable {
+            position: absolute;
+            left: 0;
+            top: 0;
+            width: 100%;
+        }
+
+        #itemMasterTable th:last-child,
+        #itemMasterTable td:last-child {
+            display: none !important;
+        }
+
+        @@page {
+            size: landscape;
+            margin: 1mm;
+        }
+    }
+</style>

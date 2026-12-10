@@ -1,0 +1,47 @@
+C:\Other Drive\F\Apps\StandardMetals_MVC Project\StandartMetalsERP\StandardMetals.MODEL\bin\Debug\StandardMetals.MODEL.dll
+C:\Other Drive\F\Apps\StandardMetals_MVC Project\StandartMetalsERP\StandardMetals.MODEL\bin\Debug\StandardMetals.MODEL.pdb
+C:\Other Drive\F\Apps\StandardMetals_MVC Project\StandartMetalsERP\StandardMetals.MODEL\obj\Debug\StandardMetals.MODEL.csproj.CoreCompileInputs.cache
+C:\Other Drive\F\Apps\StandardMetals_MVC Project\StandartMetalsERP\StandardMetals.MODEL\obj\Debug\StandardMetals.MODEL.dll
+C:\Other Drive\F\Apps\StandardMetals_MVC Project\StandartMetalsERP\StandardMetals.MODEL\obj\Debug\StandardMetals.MODEL.pdb
+C:\Other Drive\F\Apps\StandardMetals_MVC Project\StandartMetalsERP\StandardMetals.MODEL\obj\Debug\StandardMetals.MODEL.csprojAssemblyReference.cache
+F:\Standard Metal Project\MVC Standard Metals Project\StandartMetalsERP_MVCLatest_Dec21\StandartMetalsERP\StandardMetals.MODEL\bin\Debug\StandardMetals.MODEL.dll
+F:\Standard Metal Project\MVC Standard Metals Project\StandartMetalsERP_MVCLatest_Dec21\StandartMetalsERP\StandardMetals.MODEL\bin\Debug\StandardMetals.MODEL.pdb
+F:\Standard Metal Project\MVC Standard Metals Project\StandartMetalsERP_MVCLatest_Dec21\StandartMetalsERP\StandardMetals.MODEL\obj\Debug\StandardMetals.MODEL.csproj.CoreCompileInputs.cache
+F:\Standard Metal Project\MVC Standard Metals Project\StandartMetalsERP_MVCLatest_Dec21\StandartMetalsERP\StandardMetals.MODEL\obj\Debug\StandardMetals.MODEL.dll
+F:\Standard Metal Project\MVC Standard Metals Project\StandartMetalsERP_MVCLatest_Dec21\StandartMetalsERP\StandardMetals.MODEL\obj\Debug\StandardMetals.MODEL.pdb
+D:\F\Apps\MVC_ERP_Aaksh\Final Copy - 10March-23\StandartMetalsERP_MVCLatest_Dec21\StandartMetalsERP_MVCLatest_Dec21\StandartMetalsERP\StandardMetals.MODEL\bin\Debug\StandardMetals.MODEL.dll
+D:\F\Apps\MVC_ERP_Aaksh\Final Copy - 10March-23\StandartMetalsERP_MVCLatest_Dec21\StandartMetalsERP_MVCLatest_Dec21\StandartMetalsERP\StandardMetals.MODEL\bin\Debug\StandardMetals.MODEL.pdb
+D:\F\Apps\MVC_ERP_Aaksh\Final Copy - 10March-23\StandartMetalsERP_MVCLatest_Dec21\StandartMetalsERP_MVCLatest_Dec21\StandartMetalsERP\StandardMetals.MODEL\obj\Debug\StandardMetals.MODEL.csprojAssemblyReference.cache
+D:\F\Apps\MVC_ERP_Aaksh\Final Copy - 10March-23\StandartMetalsERP_MVCLatest_Dec21\StandartMetalsERP_MVCLatest_Dec21\StandartMetalsERP\StandardMetals.MODEL\obj\Debug\StandardMetals.MODEL.csproj.CoreCompileInputs.cache
+D:\F\Apps\MVC_ERP_Aaksh\Final Copy - 10March-23\StandartMetalsERP_MVCLatest_Dec21\StandartMetalsERP_MVCLatest_Dec21\StandartMetalsERP\StandardMetals.MODEL\obj\Debug\StandardMetals.MODEL.dll
+D:\F\Apps\MVC_ERP_Aaksh\Final Copy - 10March-23\StandartMetalsERP_MVCLatest_Dec21\StandartMetalsERP_MVCLatest_Dec21\StandartMetalsERP\StandardMetals.MODEL\obj\Debug\StandardMetals.MODEL.pdb
+D:\F\Apps\MVC_ERP_Aaksh\Final Copy - 10March-23\StandartMetalsERP\StandardMetals.MODEL\bin\Debug\StandardMetals.MODEL.dll
+D:\F\Apps\MVC_ERP_Aaksh\Final Copy - 10March-23\StandartMetalsERP\StandardMetals.MODEL\bin\Debug\StandardMetals.MODEL.pdb
+D:\F\Apps\MVC_ERP_Aaksh\Final Copy - 10March-23\StandartMetalsERP\StandardMetals.MODEL\obj\Debug\StandardMetals.MODEL.csprojAssemblyReference.cache
+D:\F\Apps\MVC_ERP_Aaksh\Final Copy - 10March-23\StandartMetalsERP\StandardMetals.MODEL\obj\Debug\StandardMetals.MODEL.csproj.CoreCompileInputs.cache
+D:\F\Apps\MVC_ERP_Aaksh\Final Copy - 10March-23\StandartMetalsERP\StandardMetals.MODEL\obj\Debug\StandardMetals.MODEL.dll
+D:\F\Apps\MVC_ERP_Aaksh\Final Copy - 10March-23\StandartMetalsERP\StandardMetals.MODEL\obj\Debug\StandardMetals.MODEL.pdb
+D:\MVC Project 15Dec\StandartMetalsERP\StandartMetalsERP\StandardMetals.MODEL\bin\Debug\StandardMetals.MODEL.dll
+D:\MVC Project 15Dec\StandartMetalsERP\StandartMetalsERP\StandardMetals.MODEL\bin\Debug\StandardMetals.MODEL.pdb
+D:\MVC Project 15Dec\StandartMetalsERP\StandartMetalsERP\StandardMetals.MODEL\obj\Debug\StandardMetals.MODEL.csproj.CoreCompileInputs.cache
+D:\MVC Project 15Dec\StandartMetalsERP\StandartMetalsERP\StandardMetals.MODEL\obj\Debug\StandardMetals.MODEL.dll
+D:\MVC Project 15Dec\StandartMetalsERP\StandartMetalsERP\StandardMetals.MODEL\obj\Debug\StandardMetals.MODEL.pdb
+D:\MVC Project 15Dec\StandartMetalsERP\StandartMetalsERP\StandardMetals.MODEL\obj\Debug\StandardMetals.MODEL.csprojAssemblyReference.cache
+C:\Users\RSC\Downloads\StandartMetalsERP1\StandartMetalsERP\StandartMetalsERP\StandardMetals.MODEL\bin\Debug\StandardMetals.MODEL.dll
+C:\Users\RSC\Downloads\StandartMetalsERP1\StandartMetalsERP\StandartMetalsERP\StandardMetals.MODEL\bin\Debug\StandardMetals.MODEL.pdb
+C:\Users\RSC\Downloads\StandartMetalsERP1\StandartMetalsERP\StandartMetalsERP\StandardMetals.MODEL\obj\Debug\StandardMetals.MODEL.csprojAssemblyReference.cache
+C:\Users\RSC\Downloads\StandartMetalsERP1\StandartMetalsERP\StandartMetalsERP\StandardMetals.MODEL\obj\Debug\StandardMetals.MODEL.csproj.CoreCompileInputs.cache
+C:\Users\RSC\Downloads\StandartMetalsERP1\StandartMetalsERP\StandartMetalsERP\StandardMetals.MODEL\obj\Debug\StandardMetals.MODEL.dll
+C:\Users\RSC\Downloads\StandartMetalsERP1\StandartMetalsERP\StandartMetalsERP\StandardMetals.MODEL\obj\Debug\StandardMetals.MODEL.pdb
+D:\StandartMetalsERP Students Provide\StandartMetalsERP Students Provide\StandartMetalsERP\StandartMetalsERP\StandardMetals.MODEL\bin\Debug\StandardMetals.MODEL.dll
+D:\StandartMetalsERP Students Provide\StandartMetalsERP Students Provide\StandartMetalsERP\StandartMetalsERP\StandardMetals.MODEL\bin\Debug\StandardMetals.MODEL.pdb
+D:\StandartMetalsERP Students Provide\StandartMetalsERP Students Provide\StandartMetalsERP\StandartMetalsERP\StandardMetals.MODEL\obj\Debug\StandardMetals.MODEL.csprojAssemblyReference.cache
+D:\StandartMetalsERP Students Provide\StandartMetalsERP Students Provide\StandartMetalsERP\StandartMetalsERP\StandardMetals.MODEL\obj\Debug\StandardMetals.MODEL.csproj.CoreCompileInputs.cache
+D:\StandartMetalsERP Students Provide\StandartMetalsERP Students Provide\StandartMetalsERP\StandartMetalsERP\StandardMetals.MODEL\obj\Debug\StandardMetals.MODEL.dll
+D:\StandartMetalsERP Students Provide\StandartMetalsERP Students Provide\StandartMetalsERP\StandartMetalsERP\StandardMetals.MODEL\obj\Debug\StandardMetals.MODEL.pdb
+D:\SMERP\StandartMetalsERP\StandardMetals.MODEL\bin\Debug\StandardMetals.MODEL.dll
+D:\SMERP\StandartMetalsERP\StandardMetals.MODEL\bin\Debug\StandardMetals.MODEL.pdb
+D:\SMERP\StandartMetalsERP\StandardMetals.MODEL\obj\Debug\StandardMetals.MODEL.csprojAssemblyReference.cache
+D:\SMERP\StandartMetalsERP\StandardMetals.MODEL\obj\Debug\StandardMetals.MODEL.csproj.CoreCompileInputs.cache
+D:\SMERP\StandartMetalsERP\StandardMetals.MODEL\obj\Debug\StandardMetals.MODEL.dll
+D:\SMERP\StandartMetalsERP\StandardMetals.MODEL\obj\Debug\StandardMetals.MODEL.pdb

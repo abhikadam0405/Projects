@@ -1,0 +1,433 @@
+Log Date = 29-11-2026 3.01.06 PM
+Step= Supplier Master DAL: Insert SQL execution started.
+---------------------------------------xxxxxxxx------------------------------------
+Log Date = 29-11-2026 3.04.16 PM
+Step= Supplier Master DAL: Insert SQL execution started.
+--------------------xxxxxxxx----------------------
+Log Date = 29-11-2026 3.05.02 PM
+Step= Supplier Master DAL: Insert SQL execution started.
+--------------------xxxxxxxx----------------------
+Log Date = 29-11-2026 3.23.28 PM
+Step= Supplier Master DAL: Insert SQL execution started.
+--------------------xxxxxxxx----------------------
+Log Date = 29-11-2026 3.24.21 PM
+Step= Supplier Master DAL: Insert SQL execution started.
+--------------------xxxxxxxx----------------------
+Log Date = 29-11-2026 4.17.36 PM
+Step= --GetallItemmaster BAL Called
+--------------------xxxxxxxx----------------------
+Log Date = 29-11-2026 4.17.36 PM
+Step= --GetAllItem DAL Fetching Data
+--------------------xxxxxxxx----------------------
+Log Date = 29-11-2026 4.17.37 PM
+Step= --GetAllItem Fill Fetched Data
+--------------------xxxxxxxx----------------------
+Log Date = 29-11-2026 4.17.37 PM
+Step= --GetAllItem DAL Fetched  Data returning
+--------------------xxxxxxxx----------------------
+Log Date = 29-11-2026 4.23.02 PM
+Step= --GetallItemmaster BAL Called
+--------------------xxxxxxxx----------------------
+Log Date = 29-11-2026 4.23.02 PM
+Step= --GetAllItem DAL Fetching Data
+--------------------xxxxxxxx----------------------
+Log Date = 29-11-2026 4.23.03 PM
+Step= --GetAllItem Fill Fetched Data
+--------------------xxxxxxxx----------------------
+Log Date = 29-11-2026 4.23.03 PM
+Step= --GetAllItem DAL Fetched  Data returning
+--------------------xxxxxxxx----------------------
+Log Date = 29-11-2026 4.24.23 PM
+Step= --GetallItemmaster BAL Called
+--------------------xxxxxxxx----------------------
+Log Date = 29-11-2026 4.24.23 PM
+Step= --GetAllItem DAL Fetching Data
+--------------------xxxxxxxx----------------------
+Log Date = 29-11-2026 4.24.24 PM
+Step= --GetAllItem Fill Fetched Data
+--------------------xxxxxxxx----------------------
+Log Date = 29-11-2026 4.24.24 PM
+Step= --GetAllItem DAL Fetched  Data returning
+--------------------xxxxxxxx----------------------
+Log Date = 29-11-2026 4.24.26 PM
+Step= Supplier Save Error: Procedure or function Insert_SupplierMaster_June26 has too many arguments specified.
+--------------------xxxxxxxx----------------------
+Log Date = 29-11-2026 4.24.35 PM
+Step= --GetallItemmaster BAL Called
+--------------------xxxxxxxx----------------------
+Log Date = 29-11-2026 4.24.35 PM
+Step= --GetAllItem DAL Fetching Data
+--------------------xxxxxxxx----------------------
+Log Date = 29-11-2026 4.24.35 PM
+Step= --GetAllItem Fill Fetched Data
+--------------------xxxxxxxx----------------------
+Log Date = 29-11-2026 4.24.35 PM
+Step= --GetAllItem DAL Fetched  Data returning
+--------------------xxxxxxxx----------------------
+Log Date = 29-11-2026 4.24.37 PM
+Step= Supplier Save Error: Procedure or function Insert_SupplierMaster_June26 has too many arguments specified.
+--------------------xxxxxxxx----------------------
+Log Date = 29-11-2026 4.33.23 PM
+Step= --GetallItemmaster BAL Called
+--------------------xxxxxxxx----------------------
+Log Date = 29-11-2026 4.33.23 PM
+Step= --GetAllItem DAL Fetching Data
+--------------------xxxxxxxx----------------------
+Log Date = 29-11-2026 4.33.25 PM
+Step= --GetAllItem Fill Fetched Data
+--------------------xxxxxxxx----------------------
+Log Date = 29-11-2026 4.33.25 PM
+Step= --GetAllItem DAL Fetched  Data returning
+--------------------xxxxxxxx----------------------
+Log Date = 29-11-2026 4.33.46 PM
+Step= --GetallItemmaster BAL Called
+--------------------xxxxxxxx----------------------
+Log Date = 29-11-2026 4.33.46 PM
+Step= --GetAllItem DAL Fetching Data
+--------------------xxxxxxxx----------------------
+Log Date = 29-11-2026 4.33.49 PM
+Step= --GetAllItem Fill Fetched Data
+--------------------xxxxxxxx----------------------
+Log Date = 29-11-2026 4.33.49 PM
+Step= --GetAllItem DAL Fetched  Data returning
+--------------------xxxxxxxx----------------------
+Log Date = 29-11-2026 4.33.52 PM
+Step= Supplier Save Error: System.Data.SqlClient.SqlException (0x80131904): Procedure or function Insert_SupplierMaster_June26 has too many arguments specified.
+   at System.Data.SqlClient.SqlConnection.OnError(SqlException exception, Boolean breakConnection, Action`1 wrapCloseInAction)
+   at System.Data.SqlClient.SqlInternalConnection.OnError(SqlException exception, Boolean breakConnection, Action`1 wrapCloseInAction)
+   at System.Data.SqlClient.TdsParser.ThrowExceptionAndWarning(TdsParserStateObject stateObj, Boolean callerHasConnectionLock, Boolean asyncClose)
+   at System.Data.SqlClient.TdsParser.TryRun(RunBehavior runBehavior, SqlCommand cmdHandler, SqlDataReader dataStream, BulkCopySimpleResultSet bulkCopyHandler, TdsParserStateObject stateObj, Boolean& dataReady)
+   at System.Data.SqlClient.SqlCommand.FinishExecuteReader(SqlDataReader ds, RunBehavior runBehavior, String resetOptionsString, Boolean isInternal, Boolean forDescribeParameterEncryption, Boolean shouldCacheForAlwaysEncrypted)
+   at System.Data.SqlClient.SqlCommand.RunExecuteReaderTds(CommandBehavior cmdBehavior, RunBehavior runBehavior, Boolean returnStream, Boolean async, Int32 timeout, Task& task, Boolean asyncWrite, Boolean inRetry, SqlDataReader ds, Boolean describeParameterEncryptionRequest)
+   at System.Data.SqlClient.SqlCommand.RunExecuteReader(CommandBehavior cmdBehavior, RunBehavior runBehavior, Boolean returnStream, String method, TaskCompletionSource`1 completion, Int32 timeout, Task& task, Boolean& usedCache, Boolean asyncWrite, Boolean inRetry)
+   at System.Data.SqlClient.SqlCommand.InternalExecuteNonQuery(TaskCompletionSource`1 completion, String methodName, Boolean sendToPipe, Int32 timeout, Boolean& usedCache, Boolean asyncWrite, Boolean inRetry)
+   at System.Data.SqlClient.SqlCommand.ExecuteNonQuery()
+   at StandardMetals.DAL.SupplierMasterDAL.InsertSupplierWithItems(SupplierMasterModel model, List`1 items) in D:\SMERP\StandartMetalsERP\StandardMetals.DAL\SupplierMasterDAL.cs:line 272
+   at StandardMetals.BAL.SupplierMasterBAL.InsertSupplierWithItems(SupplierMasterModel model, List`1 items) in D:\SMERP\StandartMetalsERP\StandardMetals.BAL\SupplierMasterBAL.cs:line 38
+   at StandardMetals.WebApp.Controllers.MasterController.SaveSupplier(SupplierMasterModel model) in D:\SMERP\StandartMetalsERP\StandardMetals.WebApp\Controllers\MasterController.cs:line 787
+ClientConnectionId:5a0899fa-6696-462a-b826-e7679954fb58
+Error Number:8144,State:2,Class:16
+--------------------xxxxxxxx----------------------
+Log Date = 29-11-2026 4.35.08 PM
+Step= --GetallItemmaster BAL Called
+--------------------xxxxxxxx----------------------
+Log Date = 29-11-2026 4.35.08 PM
+Step= --GetAllItem DAL Fetching Data
+--------------------xxxxxxxx----------------------
+Log Date = 29-11-2026 4.35.09 PM
+Step= --GetAllItem Fill Fetched Data
+--------------------xxxxxxxx----------------------
+Log Date = 29-11-2026 4.35.09 PM
+Step= --GetAllItem DAL Fetched  Data returning
+--------------------xxxxxxxx----------------------
+Log Date = 29-11-2026 4.35.36 PM
+Step= --GetallItemmaster BAL Called
+--------------------xxxxxxxx----------------------
+Log Date = 29-11-2026 4.35.36 PM
+Step= --GetAllItem DAL Fetching Data
+--------------------xxxxxxxx----------------------
+Log Date = 29-11-2026 4.35.37 PM
+Step= --GetAllItem Fill Fetched Data
+--------------------xxxxxxxx----------------------
+Log Date = 29-11-2026 4.35.37 PM
+Step= --GetAllItem DAL Fetched  Data returning
+--------------------xxxxxxxx----------------------
+Log Date = 29-11-2026 4.46.40 PM
+Step= --GetallItemmaster BAL Called
+--------------------xxxxxxxx----------------------
+Log Date = 29-11-2026 4.46.40 PM
+Step= --GetAllItem DAL Fetching Data
+--------------------xxxxxxxx----------------------
+Log Date = 29-11-2026 4.46.41 PM
+Step= --GetAllItem Fill Fetched Data
+--------------------xxxxxxxx----------------------
+Log Date = 29-11-2026 4.46.41 PM
+Step= --GetAllItem DAL Fetched  Data returning
+--------------------xxxxxxxx----------------------
+Log Date = 29-11-2026 4.47.06 PM
+Step= --GetallItemmaster BAL Called
+--------------------xxxxxxxx----------------------
+Log Date = 29-11-2026 4.47.06 PM
+Step= --GetAllItem DAL Fetching Data
+--------------------xxxxxxxx----------------------
+Log Date = 29-11-2026 4.47.09 PM
+Step= --GetAllItem Fill Fetched Data
+--------------------xxxxxxxx----------------------
+Log Date = 29-11-2026 4.47.09 PM
+Step= --GetAllItem DAL Fetched  Data returning
+--------------------xxxxxxxx----------------------
+Log Date = 29-11-2026 9.33.49 PM
+Step= --GetallItemmaster BAL Called
+--------------------xxxxxxxx----------------------
+Log Date = 29-11-2026 9.33.49 PM
+Step= --GetAllItem DAL Fetching Data
+--------------------xxxxxxxx----------------------
+Log Date = 29-11-2026 9.33.54 PM
+Step= --GetAllItem Fill Fetched Data
+--------------------xxxxxxxx----------------------
+Log Date = 29-11-2026 9.33.54 PM
+Step= --GetAllItem DAL Fetched  Data returning
+--------------------xxxxxxxx----------------------
+Log Date = 29-11-2026 9.34.27 PM
+Step= --GetallItemmaster BAL Called
+--------------------xxxxxxxx----------------------
+Log Date = 29-11-2026 9.34.27 PM
+Step= --GetAllItem DAL Fetching Data
+--------------------xxxxxxxx----------------------
+Log Date = 29-11-2026 9.34.29 PM
+Step= --GetAllItem Fill Fetched Data
+--------------------xxxxxxxx----------------------
+Log Date = 29-11-2026 9.34.29 PM
+Step= --GetAllItem DAL Fetched  Data returning
+--------------------xxxxxxxx----------------------
+Log Date = 29-11-2026 9.34.50 PM
+Step= --GetallItemmaster BAL Called
+--------------------xxxxxxxx----------------------
+Log Date = 29-11-2026 9.34.50 PM
+Step= --GetAllItem DAL Fetching Data
+--------------------xxxxxxxx----------------------
+Log Date = 29-11-2026 9.34.58 PM
+Step= --GetAllItem Fill Fetched Data
+--------------------xxxxxxxx----------------------
+Log Date = 29-11-2026 9.34.58 PM
+Step= --GetAllItem DAL Fetched  Data returning
+--------------------xxxxxxxx----------------------
+Log Date = 29-11-2026 9.34.59 PM
+Step= --GetallItemmaster BAL Called
+--------------------xxxxxxxx----------------------
+Log Date = 29-11-2026 9.34.59 PM
+Step= --GetAllItem DAL Fetching Data
+--------------------xxxxxxxx----------------------
+Log Date = 29-11-2026 9.35.03 PM
+Step= --GetAllItem Fill Fetched Data
+--------------------xxxxxxxx----------------------
+Log Date = 29-11-2026 9.35.03 PM
+Step= --GetAllItem DAL Fetched  Data returning
+--------------------xxxxxxxx----------------------
+Log Date = 29-11-2026 9.36.18 PM
+Step= --GetallItemmaster BAL Called
+--------------------xxxxxxxx----------------------
+Log Date = 29-11-2026 9.36.19 PM
+Step= --GetAllItem DAL Fetching Data
+--------------------xxxxxxxx----------------------
+Log Date = 29-11-2026 9.36.21 PM
+Step= --GetAllItem Fill Fetched Data
+--------------------xxxxxxxx----------------------
+Log Date = 29-11-2026 9.36.21 PM
+Step= --GetAllItem DAL Fetched  Data returning
+--------------------xxxxxxxx----------------------
+Log Date = 29-11-2026 9.36.28 PM
+Step= --GetallItemmaster BAL Called
+--------------------xxxxxxxx----------------------
+Log Date = 29-11-2026 9.36.28 PM
+Step= --GetAllItem DAL Fetching Data
+--------------------xxxxxxxx----------------------
+Log Date = 29-11-2026 9.36.30 PM
+Step= --GetAllItem Fill Fetched Data
+--------------------xxxxxxxx----------------------
+Log Date = 29-11-2026 9.36.30 PM
+Step= --GetAllItem DAL Fetched  Data returning
+--------------------xxxxxxxx----------------------
+Log Date = 29-11-2026 9.38.25 PM
+Step= --GetallItemmaster BAL Called
+--------------------xxxxxxxx----------------------
+Log Date = 29-11-2026 9.38.25 PM
+Step= --GetAllItem DAL Fetching Data
+--------------------xxxxxxxx----------------------
+Log Date = 29-11-2026 9.38.27 PM
+Step= --GetAllItem Fill Fetched Data
+--------------------xxxxxxxx----------------------
+Log Date = 29-11-2026 9.38.27 PM
+Step= --GetAllItem DAL Fetched  Data returning
+--------------------xxxxxxxx----------------------
+Log Date = 29-11-2026 9.39.46 PM
+Step= --GetallItemmaster BAL Called
+--------------------xxxxxxxx----------------------
+Log Date = 29-11-2026 9.39.46 PM
+Step= --GetAllItem DAL Fetching Data
+--------------------xxxxxxxx----------------------
+Log Date = 29-11-2026 9.39.48 PM
+Step= --GetAllItem Fill Fetched Data
+--------------------xxxxxxxx----------------------
+Log Date = 29-11-2026 9.39.48 PM
+Step= --GetAllItem DAL Fetched  Data returning
+--------------------xxxxxxxx----------------------
+Log Date = 29-11-2026 9.44.44 PM
+Step= --GetallItemmaster BAL Called
+--------------------xxxxxxxx----------------------
+Log Date = 29-11-2026 9.44.44 PM
+Step= --GetAllItem DAL Fetching Data
+--------------------xxxxxxxx----------------------
+Log Date = 29-11-2026 9.44.46 PM
+Step= --GetAllItem Fill Fetched Data
+--------------------xxxxxxxx----------------------
+Log Date = 29-11-2026 9.44.46 PM
+Step= --GetAllItem DAL Fetched  Data returning
+--------------------xxxxxxxx----------------------
+Log Date = 29-11-2026 9.46.29 PM
+Step= --GetallItemmaster BAL Called
+--------------------xxxxxxxx----------------------
+Log Date = 29-11-2026 9.46.29 PM
+Step= --GetAllItem DAL Fetching Data
+--------------------xxxxxxxx----------------------
+Log Date = 29-11-2026 9.46.30 PM
+Step= --GetAllItem Fill Fetched Data
+--------------------xxxxxxxx----------------------
+Log Date = 29-11-2026 9.46.30 PM
+Step= --GetAllItem DAL Fetched  Data returning
+--------------------xxxxxxxx----------------------
+Log Date = 29-11-2026 9.49.12 PM
+Step= --GetallItemmaster BAL Called
+--------------------xxxxxxxx----------------------
+Log Date = 29-11-2026 9.49.12 PM
+Step= --GetAllItem DAL Fetching Data
+--------------------xxxxxxxx----------------------
+Log Date = 29-11-2026 9.49.21 PM
+Step= --GetAllItem Fill Fetched Data
+--------------------xxxxxxxx----------------------
+Log Date = 29-11-2026 9.49.21 PM
+Step= --GetAllItem DAL Fetched  Data returning
+--------------------xxxxxxxx----------------------
+Log Date = 29-11-2026 9.59.14 PM
+Step= --GetallItemmaster BAL Called
+--------------------xxxxxxxx----------------------
+Log Date = 29-11-2026 9.59.14 PM
+Step= --GetAllItem DAL Fetching Data
+--------------------xxxxxxxx----------------------
+Log Date = 29-11-2026 9.59.28 PM
+Step= --GetAllItem Fill Fetched Data
+--------------------xxxxxxxx----------------------
+Log Date = 29-11-2026 9.59.28 PM
+Step= --GetAllItem DAL Fetched  Data returning
+--------------------xxxxxxxx----------------------
+Log Date = 29-11-2026 10.04.06 PM
+Step= --GetallItemmaster BAL Called
+--------------------xxxxxxxx----------------------
+Log Date = 29-11-2026 10.04.06 PM
+Step= --GetAllItem DAL Fetching Data
+--------------------xxxxxxxx----------------------
+Log Date = 29-11-2026 10.04.18 PM
+Step= --GetAllItem Fill Fetched Data
+--------------------xxxxxxxx----------------------
+Log Date = 29-11-2026 10.04.18 PM
+Step= --GetAllItem DAL Fetched  Data returning
+--------------------xxxxxxxx----------------------
+Log Date = 29-11-2026 10.04.59 PM
+Step= --GetallItemmaster BAL Called
+--------------------xxxxxxxx----------------------
+Log Date = 29-11-2026 10.04.59 PM
+Step= --GetAllItem DAL Fetching Data
+--------------------xxxxxxxx----------------------
+Log Date = 29-11-2026 10.05.05 PM
+Step= --GetAllItem Fill Fetched Data
+--------------------xxxxxxxx----------------------
+Log Date = 29-11-2026 10.05.05 PM
+Step= --GetAllItem DAL Fetched  Data returning
+--------------------xxxxxxxx----------------------
+Log Date = 29-11-2026 10.05.06 PM
+Step= Customer Save Error: System.Data.SqlClient.SqlException (0x80131904): @NewCustomerId is not a parameter for procedure Insert_CustomerMaster_June26.
+   at System.Data.SqlClient.SqlConnection.OnError(SqlException exception, Boolean breakConnection, Action`1 wrapCloseInAction)
+   at System.Data.SqlClient.SqlInternalConnection.OnError(SqlException exception, Boolean breakConnection, Action`1 wrapCloseInAction)
+   at System.Data.SqlClient.TdsParser.ThrowExceptionAndWarning(TdsParserStateObject stateObj, Boolean callerHasConnectionLock, Boolean asyncClose)
+   at System.Data.SqlClient.TdsParser.TryRun(RunBehavior runBehavior, SqlCommand cmdHandler, SqlDataReader dataStream, BulkCopySimpleResultSet bulkCopyHandler, TdsParserStateObject stateObj, Boolean& dataReady)
+   at System.Data.SqlClient.SqlCommand.FinishExecuteReader(SqlDataReader ds, RunBehavior runBehavior, String resetOptionsString, Boolean isInternal, Boolean forDescribeParameterEncryption, Boolean shouldCacheForAlwaysEncrypted)
+   at System.Data.SqlClient.SqlCommand.RunExecuteReaderTds(CommandBehavior cmdBehavior, RunBehavior runBehavior, Boolean returnStream, Boolean async, Int32 timeout, Task& task, Boolean asyncWrite, Boolean inRetry, SqlDataReader ds, Boolean describeParameterEncryptionRequest)
+   at System.Data.SqlClient.SqlCommand.RunExecuteReader(CommandBehavior cmdBehavior, RunBehavior runBehavior, Boolean returnStream, String method, TaskCompletionSource`1 completion, Int32 timeout, Task& task, Boolean& usedCache, Boolean asyncWrite, Boolean inRetry)
+   at System.Data.SqlClient.SqlCommand.InternalExecuteNonQuery(TaskCompletionSource`1 completion, String methodName, Boolean sendToPipe, Int32 timeout, Boolean& usedCache, Boolean asyncWrite, Boolean inRetry)
+   at System.Data.SqlClient.SqlCommand.ExecuteNonQuery()
+   at StandardMetals.DAL.CustomerMasterDAL.InsertCustomerWithItems(CustomerMasterModel model, List`1 items) in D:\SMERP\StandartMetalsERP\StandardMetals.DAL\CustomerMasterDAL.cs:line 241
+   at StandardMetals.BAL.CustomerMasterBAL.InsertCustomerWithItems(CustomerMasterModel model, List`1 items) in D:\SMERP\StandartMetalsERP\StandardMetals.BAL\CustomerMasterBAL.cs:line 22
+   at StandardMetals.WebApp.Controllers.MasterController.SaveCustomer(CustomerMasterModel model) in D:\SMERP\StandartMetalsERP\StandardMetals.WebApp\Controllers\MasterController.cs:line 510
+ClientConnectionId:03a6e844-ddd2-4401-977b-19f502bdc9bf
+Error Number:8145,State:1,Class:16
+--------------------xxxxxxxx----------------------
+Log Date = 29-11-2026 10.42.47 PM
+Step= --GetallItemmaster BAL Called
+--------------------xxxxxxxx----------------------
+Log Date = 29-11-2026 10.42.47 PM
+Step= --GetAllItem DAL Fetching Data
+--------------------xxxxxxxx----------------------
+Log Date = 29-11-2026 10.43.13 PM
+Step= --GetAllItem Fill Fetched Data
+--------------------xxxxxxxx----------------------
+Log Date = 29-11-2026 10.43.13 PM
+Step= --GetAllItem DAL Fetched  Data returning
+--------------------xxxxxxxx----------------------
+Log Date = 29-11-2026 10.44.00 PM
+Step= --GetallItemmaster BAL Called
+--------------------xxxxxxxx----------------------
+Log Date = 29-11-2026 10.44.00 PM
+Step= --GetAllItem DAL Fetching Data
+--------------------xxxxxxxx----------------------
+Log Date = 29-11-2026 10.44.28 PM
+Step= --GetAllItem Fill Fetched Data
+--------------------xxxxxxxx----------------------
+Log Date = 29-11-2026 10.44.28 PM
+Step= --GetAllItem DAL Fetched  Data returning
+--------------------xxxxxxxx----------------------
+Log Date = 29-11-2026 10.44.30 PM
+Step= Customer Save Error: System.Data.SqlClient.SqlException (0x80131904): Invalid column name 'CustomerId'.
+Invalid column name 'ItemId'.
+   at System.Data.SqlClient.SqlConnection.OnError(SqlException exception, Boolean breakConnection, Action`1 wrapCloseInAction)
+   at System.Data.SqlClient.SqlInternalConnection.OnError(SqlException exception, Boolean breakConnection, Action`1 wrapCloseInAction)
+   at System.Data.SqlClient.TdsParser.ThrowExceptionAndWarning(TdsParserStateObject stateObj, Boolean callerHasConnectionLock, Boolean asyncClose)
+   at System.Data.SqlClient.TdsParser.TryRun(RunBehavior runBehavior, SqlCommand cmdHandler, SqlDataReader dataStream, BulkCopySimpleResultSet bulkCopyHandler, TdsParserStateObject stateObj, Boolean& dataReady)
+   at System.Data.SqlClient.SqlCommand.FinishExecuteReader(SqlDataReader ds, RunBehavior runBehavior, String resetOptionsString, Boolean isInternal, Boolean forDescribeParameterEncryption, Boolean shouldCacheForAlwaysEncrypted)
+   at System.Data.SqlClient.SqlCommand.RunExecuteReaderTds(CommandBehavior cmdBehavior, RunBehavior runBehavior, Boolean returnStream, Boolean async, Int32 timeout, Task& task, Boolean asyncWrite, Boolean inRetry, SqlDataReader ds, Boolean describeParameterEncryptionRequest)
+   at System.Data.SqlClient.SqlCommand.RunExecuteReader(CommandBehavior cmdBehavior, RunBehavior runBehavior, Boolean returnStream, String method, TaskCompletionSource`1 completion, Int32 timeout, Task& task, Boolean& usedCache, Boolean asyncWrite, Boolean inRetry)
+   at System.Data.SqlClient.SqlCommand.InternalExecuteNonQuery(TaskCompletionSource`1 completion, String methodName, Boolean sendToPipe, Int32 timeout, Boolean& usedCache, Boolean asyncWrite, Boolean inRetry)
+   at System.Data.SqlClient.SqlCommand.ExecuteNonQuery()
+   at StandardMetals.DAL.CustomerMasterDAL.InsertCustomerWithItems(CustomerMasterModel model, List`1 items) in D:\SMERP\StandartMetalsERP\StandardMetals.DAL\CustomerMasterDAL.cs:line 241
+   at StandardMetals.BAL.CustomerMasterBAL.InsertCustomerWithItems(CustomerMasterModel model, List`1 items) in D:\SMERP\StandartMetalsERP\StandardMetals.BAL\CustomerMasterBAL.cs:line 22
+   at StandardMetals.WebApp.Controllers.MasterController.SaveCustomer(CustomerMasterModel model) in D:\SMERP\StandartMetalsERP\StandardMetals.WebApp\Controllers\MasterController.cs:line 510
+ClientConnectionId:c933eede-703e-4e52-8ead-bc3ce18601a5
+Error Number:207,State:1,Class:16
+--------------------xxxxxxxx----------------------
+Log Date = 29-11-2026 10.47.23 PM
+Step= --GetallItemmaster BAL Called
+--------------------xxxxxxxx----------------------
+Log Date = 29-11-2026 10.47.23 PM
+Step= --GetAllItem DAL Fetching Data
+--------------------xxxxxxxx----------------------
+Log Date = 29-11-2026 10.47.48 PM
+Step= --GetAllItem Fill Fetched Data
+--------------------xxxxxxxx----------------------
+Log Date = 29-11-2026 10.47.48 PM
+Step= --GetAllItem DAL Fetched  Data returning
+--------------------xxxxxxxx----------------------
+Log Date = 29-11-2026 10.48.10 PM
+Step= --GetallItemmaster BAL Called
+--------------------xxxxxxxx----------------------
+Log Date = 29-11-2026 10.48.10 PM
+Step= --GetAllItem DAL Fetching Data
+--------------------xxxxxxxx----------------------
+Log Date = 29-11-2026 10.48.34 PM
+Step= --GetAllItem Fill Fetched Data
+--------------------xxxxxxxx----------------------
+Log Date = 29-11-2026 10.48.34 PM
+Step= --GetAllItem DAL Fetched  Data returning
+--------------------xxxxxxxx----------------------
+Log Date = 29-11-2026 10.49.08 PM
+Step= --GetallItemmaster BAL Called
+--------------------xxxxxxxx----------------------
+Log Date = 29-11-2026 10.49.08 PM
+Step= --GetAllItem DAL Fetching Data
+--------------------xxxxxxxx----------------------
+Log Date = 29-11-2026 10.49.26 PM
+Step= --GetAllItem Fill Fetched Data
+--------------------xxxxxxxx----------------------
+Log Date = 29-11-2026 10.49.26 PM
+Step= --GetAllItem DAL Fetched  Data returning
+--------------------xxxxxxxx----------------------
+Log Date = 29-11-2026 10.50.19 PM
+Step= --GetallItemmaster BAL Called
+--------------------xxxxxxxx----------------------
+Log Date = 29-11-2026 10.50.19 PM
+Step= --GetAllItem DAL Fetching Data
+--------------------xxxxxxxx----------------------
+Log Date = 29-11-2026 10.50.46 PM
+Step= --GetAllItem Fill Fetched Data
+--------------------xxxxxxxx----------------------
+Log Date = 29-11-2026 10.50.46 PM
+Step= --GetAllItem DAL Fetched  Data returning
+--------------------xxxxxxxx----------------------

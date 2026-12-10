@@ -1,0 +1,6 @@
+D:\SMERP\StandartMetalsERP\StandardMetals.MODEL\bin\Release\StandardMetals.MODEL.dll
+D:\SMERP\StandartMetalsERP\StandardMetals.MODEL\bin\Release\StandardMetals.MODEL.pdb
+D:\SMERP\StandartMetalsERP\StandardMetals.MODEL\obj\Release\StandardMetals.MODEL.csprojAssemblyReference.cache
+D:\SMERP\StandartMetalsERP\StandardMetals.MODEL\obj\Release\StandardMetals.MODEL.csproj.CoreCompileInputs.cache
+D:\SMERP\StandartMetalsERP\StandardMetals.MODEL\obj\Release\StandardMetals.MODEL.dll
+D:\SMERP\StandartMetalsERP\StandardMetals.MODEL\obj\Release\StandardMetals.MODEL.pdb

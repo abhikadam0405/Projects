@@ -1,0 +1,11 @@
+D:\SMERP\StandartMetalsERP\StandardMetals.DAL\bin\Release\StandardMetals.DAL.dll
+D:\SMERP\StandartMetalsERP\StandardMetals.DAL\bin\Release\StandardMetals.DAL.pdb
+D:\SMERP\StandartMetalsERP\StandardMetals.DAL\bin\Release\StandardMetals.CommonLibrary.dll
+D:\SMERP\StandartMetalsERP\StandardMetals.DAL\bin\Release\StandardMetals.MODEL.dll
+D:\SMERP\StandartMetalsERP\StandardMetals.DAL\bin\Release\StandardMetals.CommonLibrary.pdb
+D:\SMERP\StandartMetalsERP\StandardMetals.DAL\bin\Release\StandardMetals.MODEL.pdb
+D:\SMERP\StandartMetalsERP\StandardMetals.DAL\obj\Release\StandardMetals.DAL.csprojAssemblyReference.cache
+D:\SMERP\StandartMetalsERP\StandardMetals.DAL\obj\Release\StandardMetals.DAL.csproj.CoreCompileInputs.cache
+D:\SMERP\StandartMetalsERP\StandardMetals.DAL\obj\Release\StandardMetals.DAL.csproj.CopyComplete
+D:\SMERP\StandartMetalsERP\StandardMetals.DAL\obj\Release\StandardMetals.DAL.dll
+D:\SMERP\StandartMetalsERP\StandardMetals.DAL\obj\Release\StandardMetals.DAL.pdb

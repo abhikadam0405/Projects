@@ -1,0 +1,504 @@
+﻿
+@model StandardMetals.MODEL.ItemMaster_MODEL_27March
+@{
+    ViewBag.Title = "_CreateItem";
+}
+@if (ViewBag.ErrorMessage != null)
+{
+    <div class="alert alert-danger">
+        <pre style="white-space:pre-wrap">@ViewBag.ErrorMessage</pre>
+    </div>
+}
+@using (Html.BeginForm("itemMasterFrm", "Master", FormMethod.Post,
+    new { id = "frmCreateItem" }))
+{
+    @Html.AntiForgeryToken()
+
+
+    <!-- ITEM INFORMATION -->
+    <div class="box box-info">
+        <div class="box-header with-border">
+            <h3 class="box-title">Item Information</h3>
+        </div>
+        <div class="box-body">
+            <div class="row">
+                <!-- Item Name -->
+                <div class="col-md-6 form-group">
+                    @Html.LabelFor(m => m.ItemName, "Item Name")
+                    @Html.EditorFor(m => m.ItemName,new{htmlAttributes = new{@class = "form-control",autocomplete = "off"}})
+                    @Html.ValidationMessageFor(m => m.ItemName,"", new { @class = "text-danger" })
+                    <span id="itemNameDuplicateError" class="text-danger"></span>
+                </div>
+                <!-- Material -->
+                <div class="col-md-6 form-group">
+                    @Html.LabelFor(m => m.Material, "Material")
+                    @Html.EditorFor(m => m.Material,new{ htmlAttributes = new{@class = "form-control"}})
+                    @Html.ValidationMessageFor(m => m.Material,"", new { @class = "text-danger" })
+                </div>
+                <!-- Manufacturer -->
+                <div class="col-md-6 form-group">
+                    @Html.LabelFor(m => m.ManufacturerId, "Manufacturer")
+                    @Html.DropDownListFor(m => m.ManufacturerId,new SelectList(ViewBag.ManufacturerList,"ManufacturerId", "ManufacturerName"),
+                    "Select",new { @class = "form-control" })
+                    @Html.ValidationMessageFor(m => m.ManufacturerId,"", new { @class = "text-danger" })
+                </div>
+                <!-- Category -->
+                <div class="col-md-6 form-group">
+                    @Html.LabelFor(m => m.ItemCategeryId, "Category")
+                    @Html.DropDownListFor(m => m.ItemCategeryId,new SelectList(ViewBag.BindingCategory,"CategoryId", "CategoryName"),
+                     "Select",new { @class = "form-control" })
+                    @Html.ValidationMessageFor(m => m.ItemCategeryId,"", new { @class = "text-danger" })
+                </div>
+                <!-- Sub Category -->
+                <div class="col-md-6 form-group">
+                    @Html.LabelFor(m => m.ItemSubCatogoryId, "Sub Category")
+                    @Html.DropDownListFor(m => m.ItemSubCatogoryId,Enumerable.Empty<SelectListItem>(),"Select subcategory",new { @class = "form-control" })
+                    @Html.ValidationMessageFor(m => m.ItemSubCatogoryId,"", new { @class = "text-danger" })
+                </div>
+                <!-- Colour -->
+                <div class="col-md-6 form-group">
+                    @Html.LabelFor(m => m.ColourId, "Colour")
+                    @Html.DropDownListFor(m => m.ColourId,new SelectList(ViewBag.BindingColour,"ColourId", "ColourName"),"Select",
+                    new { @class = "form-control" })
+                    @Html.ValidationMessageFor(m => m.ColourId,"", new { @class = "text-danger" })
+                </div>
+                <!-- UOM -->
+                <div class="col-md-6 form-group">
+                    @Html.LabelFor(m => m.UOMId, "Unit of Measurement")
+                    @Html.DropDownListFor(m => m.UOMId,new SelectList(ViewBag.BindUOM,"UOMId", "UOMName"),"Select",new { @class = "form-control" })
+                    @Html.ValidationMessageFor(m => m.UOMId,"", new { @class = "text-danger" })
+                </div>
+                <!-- HSN Code -->
+                <div class="col-md-6 form-group">
+                    @Html.LabelFor(m => m.HSNCODE, "HSN Code")
+                    @Html.EditorFor(m => m.HSNCODE,new{htmlAttributes = new{@class = "form-control"}})
+                    @Html.ValidationMessageFor(m => m.HSNCODE,"", new { @class = "text-danger" })
+                </div>
+                <!-- GST Rate -->
+                <div class="col-md-6 form-group">
+                    @Html.LabelFor(m => m.GSTRate, "GST Rate")
+                    @Html.EditorFor(m => m.GSTRate,new{htmlAttributes = new{@class = "form-control",type = "number",step = "1"}})
+                    @Html.ValidationMessageFor(m => m.GSTRate,"", new { @class = "text-danger" })
+                </div>
+                <!-- Purchase Cost -->
+                <div class="col-md-6 form-group">
+                    @Html.LabelFor(m => m.PurchaseCost, "Purchase Cost")
+                    @Html.EditorFor(m => m.PurchaseCost,new{htmlAttributes = new{@class = "form-control",type = "number",step = "1"}})
+                    @Html.ValidationMessageFor(m => m.PurchaseCost,
+                        "", new { @class = "text-danger" })
+                </div>
+                <!-- Selling Price -->
+                <div class="col-md-6 form-group">
+                    @Html.LabelFor(m => m.SellingPrice, "Selling Price")
+                    @Html.EditorFor(m => m.SellingPrice,new{htmlAttributes = new{@class = "form-control",type = "number",step = "1"}})
+                    @Html.ValidationMessageFor(m => m.SellingPrice,"", new { @class = "text-danger" })
+                </div>
+            </div>
+        </div>
+    </div>
+
+
+    <!-- SUPPLIER DETAILS -->
+    <div class="box box-info" id="supplierSection">
+        <div class="box-header with-border">
+            <h3 class="box-title">Supplier Details</h3>
+            <div class="box-tools pull-right">
+                <button type="button"
+                        class="btn btn-box-tool"
+                        data-widget="collapse">
+                    <i class="fa fa-minus"></i>
+                </button>
+            </div>
+        </div>
+        <div class="box-body">
+            <div class="row">
+                <!-- Supplier Code -->
+                <div class="col-md-5 form-group">
+                    <label>Supplier Code</label>
+                    @Html.DropDownList("SupplierCode",new SelectList(ViewBag.SupplierList,"SuppCode","SuppCode"),"Select Supplier Code",new{@class = "form-control",id = "SupplierCode"})
+                </div>
+
+                <!-- Supplier Name -->
+                <div class="col-md-5 form-group">
+                    <label>Supplier Name</label>
+                    @Html.DropDownList("SupplierName",new SelectList(
+                            ViewBag.SupplierList,
+                            "SuppCode",
+                            "SuppName"
+                        ),"Select Supplier Name",new
+                        {
+                            @class = "form-control",
+                            id = "SupplierName"
+                        })
+                </div>
+
+                <!-- Add Button -->
+                <div class="col-md-2 form-group">
+                    <label>&nbsp;</label>
+                    <button type="button"
+                            id="btnAddSupplier"
+                            class="btn btn-primary form-control">
+                        <i class="fa fa-plus"></i> Add
+
+                    </button>
+                </div>
+            </div>
+
+            <!-- SUPPLIER GRID -->
+            <div class="table-responsive">
+                <table class="table table-bordered table-hover"
+                       id="supplierTable">
+                    <thead>
+                        <tr>
+                            <th>Supplier Code</th>
+                            <th>Supplier Name</th>
+                            <th style="width:100px;">Action</th>
+                        </tr>
+                    </thead>
+                    <tbody id="supplierTableBody">
+                        <tr>
+                            <td colspan="3"
+                                class="text-center text-muted">
+                                No supplier added
+
+                            </td>
+                        </tr>
+                    </tbody>
+                </table>
+            </div>
+
+            <!-- Hidden field for supplier JSON -->
+            @Html.HiddenFor(m => m.SupplierRowsJson,
+                new { id = "SupplierRowsJson" })
+        </div>
+    </div>
+
+
+    <!-- ACTION BUTTONS -->
+    <div class="text-center" style="margin-bottom:15px;">
+        <button type="submit"
+                id="btnSubmit"
+                class="btn btn-success">
+            <i class="fa fa-save"></i> Submit
+
+        </button>
+        <button type="button"
+                class="btn btn-default"
+                data-dismiss="modal">
+            Cancel
+
+        </button>
+    </div>
+
+}
+
+
+<script>
+
+    (function () {
+
+        // Remove old handlers if partial is loaded again
+        $(document).off(".itemSupplier");
+
+        var supplierRows = [];
+
+        // Restore supplier data after validation failure
+        try {
+
+            supplierRows = JSON.parse(
+                $("#SupplierRowsJson").val() || "[]"
+            );
+
+        }
+        catch (e) {
+
+            supplierRows = [];
+
+        }
+
+
+        // Prepare supplier dropdown data
+        var supplierData = [];
+
+        $("#SupplierCode option").each(function () {
+
+            var code = $(this).val();
+
+            if (code) {
+
+                supplierData.push({
+
+                    code: code,
+
+                    name: $(this).text()
+
+                });
+
+            }
+
+        });
+
+
+        // SUPPLIER CODE -> SUPPLIER NAME
+
+        $(document).on("change.itemSupplier", "#SupplierCode",
+            function () {
+
+                var code = $(this).val();
+
+                $("#SupplierName").val(code);
+
+            });
+
+
+        // SUPPLIER NAME -> SUPPLIER CODE
+
+        $(document).on("change.itemSupplier", "#SupplierName",
+            function () {
+
+                var code = $(this).val();
+
+                $("#SupplierCode").val(code);
+
+            });
+
+
+        // ADD SUPPLIER
+
+        $(document).on("click.itemSupplier", "#btnAddSupplier",
+            function () {
+
+                var code = $("#SupplierCode").val();
+
+                if (!code) {
+
+                    alert("Please select a supplier.");
+
+                    return;
+
+                }
+
+                var supplier = supplierData.find(function (x) {
+
+                    return x.code === code;
+
+                });
+
+
+                if (!supplier) {
+
+                    alert("Invalid supplier.");
+
+                    return;
+
+                }
+
+
+                // Duplicate check
+
+                var exists = supplierRows.some(function (x) {
+
+                    return x.SuppCode.toLowerCase() ===
+                           supplier.code.toLowerCase();
+
+                });
+
+
+                if (exists) {
+
+                    alert("This supplier is already added.");
+
+                    return;
+
+                }
+
+
+                // Add supplier to array
+
+                supplierRows.push({
+
+                    SuppCode: supplier.code,
+
+                    SuppName: supplier.name
+
+                });
+
+
+                renderSupplierGrid();
+
+
+                // Reset dropdowns
+
+                $("#SupplierCode").val("");
+
+                $("#SupplierName").val("");
+
+            });
+
+
+        // RENDER SUPPLIER GRID
+
+        function renderSupplierGrid() {
+
+            var tbody = $("#supplierTableBody");
+
+            tbody.empty();
+
+
+            if (supplierRows.length === 0) {
+
+                tbody.append(
+
+                    '<tr>' +
+                    '<td colspan="3" class="text-center text-muted">' +
+                    'No supplier added' +
+                    '</td>' +
+                    '</tr>'
+
+                );
+
+            }
+
+
+            $.each(supplierRows, function (index, item) {
+
+                var row = $("<tr>");
+
+                $("<td>")
+                    .text(item.SuppCode)
+                    .appendTo(row);
+
+                $("<td>")
+                    .text(item.SuppName)
+                    .appendTo(row);
+
+
+                var removeButton = $("<button>")
+
+                    .attr("type", "button")
+
+                    .addClass("btn btn-danger btn-sm")
+
+                    .text("Remove")
+
+                    .on("click", function () {
+
+                        supplierRows.splice(index, 1);
+
+                        renderSupplierGrid();
+
+                    });
+
+
+                $("<td>").append(removeButton).appendTo(row);
+                tbody.append(row);
+
+            });
+
+
+            // Convert grid to JSON
+
+            $("#SupplierRowsJson").val(JSON.stringify(supplierRows));
+
+        }
+
+
+        // Initial grid rendering
+
+        renderSupplierGrid();
+
+
+        // ITEM NAME DUPLICATE VALIDATION
+
+        @*var itemNameValid = true;
+        var itemNameRequest = null;
+
+        $(document).on("blur.itemSupplier", "#ItemName",
+            function () {
+
+                var itemName = $.trim($(this).val());
+
+                $("#itemNameDuplicateError").text("");
+
+                itemNameValid = true;
+
+                if (itemName === "") {
+
+                    return;
+
+                }
+
+                if (itemNameRequest) {
+
+                    itemNameRequest.abort();
+
+                }
+
+                itemNameRequest = $.ajax({
+
+                    url: '@Url.Action("CheckItemName", "Master")',
+
+                    type: "GET",
+
+                    data: {itemName: itemName},
+
+                    success: function (response) {
+
+                        if (!response.isAvailable) {
+
+                            itemNameValid = false;
+
+                            $("#itemNameDuplicateError").text("This Item Name already exists.");
+
+                            $("#ItemName").focus();
+
+                        }
+
+                    },
+
+                    error: function (xhr, status) {
+
+                        if (status !== "abort") {
+
+                            $("#itemNameDuplicateError").text("Unable to validate Item Name.");
+
+                        }
+
+                    }
+
+                });
+
+            });*@
+
+
+        // FORM SUBMISSION
+
+        $(document).on("submit.itemSupplier", "#frmCreateItem",
+            function (e) {
+
+                // Always send latest supplier grid data
+
+                $("#SupplierRowsJson").val(JSON.stringify(supplierRows));
+
+
+                // Prevent duplicate item name submission
+
+                //if (!itemNameValid) {
+
+                //    e.preventDefault();
+
+                //    $("#ItemName").focus();
+
+                //    return false;
+
+                //}
+
+                return true;
+
+            });
+
+
+
+    })();
+
+</script>

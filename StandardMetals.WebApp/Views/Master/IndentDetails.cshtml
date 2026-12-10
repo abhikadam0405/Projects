@@ -1,0 +1,110 @@
+﻿
+@model IEnumerable<StandardMetals.MODEL.IndentListModel>
+
+@{
+    ViewBag.Title = "Indent Details";
+    Layout = "~/Views/Shared/_Layout.cshtml";
+}
+
+<div class="box box-info">
+    <div class="box-header with-border">
+        <h3 class="box-title">
+            Indent Details - @ViewBag.IndentNo
+        </h3>
+
+        <a href="@Url.Action("IndentMasterList", "Master")"
+           class="btn btn-default pull-right">
+            Back to Indent List
+        </a>
+    </div>
+
+    <div class="box-body">
+        <div class="table-responsive">
+            <table class="table table-bordered table-striped table-hover">
+                <thead>
+                    <tr style="background-color:aliceblue;">
+                        <th>Item Code</th>
+                        <th>Item Name</th>
+                        <th>Description</th>
+                        <th>Specification</th>
+                        <th>Drawing No</th>
+                        <th>Department</th>
+                        <th>Purpose</th>
+                        <th>Current Stock</th>
+                        <th>Required Date</th>
+                        <th>Required Qty</th>
+                        <th>Unit</th>
+                        @*<th>Action</th>*@
+                    </tr>
+                </thead>
+
+                <tbody>
+                    @foreach (var item in Model)
+                    {
+                        <tr>
+                            <td>@item.ItemCode</td>
+                            <td>@item.ItemName</td>
+                            <td>@item.Description</td>
+                            <td>@item.Specification</td>
+                            <td>@item.DrawingNo</td>
+                            <td>@item.DepartmentName</td>
+                            <td>@item.Purpose</td>
+                            <td>@item.CurrentStock</td>
+                            <td>
+                                @(item.RequiredDate.HasValue
+                                    ? item.RequiredDate.Value.ToString("dd-MM-yyyy")
+                                    : "")
+                            </td>
+                            <td>@item.ToOrderQuantity</td>
+                            <td>@item.UnitName</td>
+                            @*<td>
+                                <button type="button"
+                                        class="btn btn-warning btn-sm btnEditIndentDetail"
+                                        data-id="@item.IndentDetailId">
+                                    <i class="fa fa-edit"></i> Edit
+                                </button>
+                            </td>*@
+                        </tr>
+                    }
+                </tbody>
+            </table>
+        </div>
+    </div>
+</div>
+
+<!-- EDIT DETAIL MODAL -->
+<div class="modal fade" id="editIndentDetailModal" tabindex="-1" role="dialog">
+    <div class="modal-dialog modal-lg" role="document">
+        <div class="modal-content">
+
+            <div class="modal-header">
+                <button type="button" class="close" data-dismiss="modal">&times;</button>
+                <h4 class="modal-title">Edit Indent Detail</h4>
+            </div>
+
+            <div class="modal-body" id="editIndentDetailBody">
+                Loading...
+            </div>
+
+        </div>
+    </div>
+</div>
+
+<script>
+    $(document).ready(function () {
+
+        $(document).on("click", ".btnEditIndentDetail", function () {
+
+            var detailId = $(this).data("id");
+
+            $("#editIndentDetailBody").html("Loading...");
+            $("#editIndentDetailModal").modal("show");
+
+            $("#editIndentDetailBody").load(
+                '@Url.Action("EditIndentDetailPartial", "Master")'
+                + '?indentDetailId=' + detailId
+            );
+        });
+
+    });
+</script>

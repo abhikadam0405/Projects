@@ -1,0 +1,269 @@
+﻿@model StandardMetals.MODEL.EmployeeMasterModel
+@{
+    ViewBag.Title = "InsertEmployee";
+}
+@Scripts.Render("~/bundles/jqueryval")
+<div class="modal-body form-group-sm">
+    @using (Html.BeginForm("SaveEmployee", "Master", FormMethod.Post))
+    {
+        @Html.AntiForgeryToken()
+
+        <div class="box-body">
+            @if (ViewBag.ErrorMessage != null)
+            {
+                <div class="alert alert-danger">
+                    @ViewBag.ErrorMessage
+                </div>
+            }
+            <table class="table-condensed table-hover table-responsive" width="100%">
+                <tr>
+                    <th width="15%">Employee Code</th>
+                    <td width="35%">
+                        @Html.TextBoxFor(m => m.EmpCode, new { @class = "form-control", placeholder = "Employee Code" })
+                        @Html.ValidationMessageFor(m => m.EmpCode, "", new { @class = "text-danger" })
+                    </td>
+                    <th width="15%">Title</th>
+                    <td width="35%">
+                        @Html.TextBoxFor(m => m.Title, new { @class = "form-control", placeholder = "Mr / Mrs / Ms" })
+                    </td>
+                </tr>
+                <tr>
+                    <th>First Name</th>
+                    <td>
+                        @Html.TextBoxFor(m => m.FirstName, new { @class = "form-control", placeholder = "First Name" })
+                        @Html.ValidationMessageFor(m => m.FirstName, "", new { @class = "text-danger" })
+                    </td>
+                    <th>Middle Name</th>
+                    <td>
+                        @Html.TextBoxFor(m => m.MiddleName, new { @class = "form-control", placeholder = "Middle Name" })
+                    </td>
+                </tr>
+                <tr>
+                    <th>Last Name</th>
+                    <td>
+                        @Html.TextBoxFor(m => m.LastName, new { @class = "form-control", placeholder = "Last Name" })
+                    </td>
+                    <th>Mobile No</th>
+                    <td>
+                        @Html.TextBoxFor(m => m.MobileNo, new { @class = "form-control", placeholder = "Mobile Number", maxlength = "10" })
+                    </td>
+                </tr>
+                <tr>
+                    <th>Contact No</th>
+                    <td>
+                        @Html.TextBoxFor(m => m.ContactNo, new { @class = "form-control", placeholder = "Contact Number", maxlength = "10" })
+                    </td>
+                    <th>Email ID</th>
+                    <td>
+                        @Html.TextBoxFor(m => m.EmailId, new { @class = "form-control", placeholder = "Email ID" })
+                    </td>
+                </tr>
+                <tr>
+                    <th>Date of Birth</th>
+                    <td>
+                        @Html.TextBoxFor(m => m.DOB, "{0:yyyy-MM-dd}", new { @class = "form-control", type = "date" })
+                    </td>
+                    <th>Gender</th>
+                    <td>
+                        @Html.DropDownListFor(m => m.GID,
+                            new SelectList(ViewBag.GenderList, "DropdownValue", "DropdownText"),
+                            "-- Select Gender --",
+                            new { @class = "form-control" })
+                    </td>
+                </tr>
+                <tr>
+                    <th>Blood Group</th>
+                    <td>
+                        @Html.DropDownListFor(m => m.BloodGroupID,
+                            new SelectList(ViewBag.BloodGroupList, "DropdownValue", "DropdownText"),
+                            "-- Select Blood Group --",
+                            new { @class = "form-control" })
+                    </td>
+                    <th>Marital Status</th>
+                    <td>
+                        @Html.DropDownListFor(m => m.MSID,
+                            new SelectList(ViewBag.MaritalStatusList, "DropdownValue", "DropdownText"),
+                            "-- Select Marital Status --",
+                            new { @class = "form-control" })
+                    </td>
+                </tr>
+                <tr>
+                    <th>Qualification</th>
+                    <td>
+                        @Html.DropDownListFor(m => m.QualificationId,
+                            new SelectList(ViewBag.QualificationList, "DropdownValue", "DropdownText"),
+                            "-- Select Qualification --",
+                            new { @class = "form-control" })
+                    </td>
+                    <th>Designation</th>
+                    <td>
+                        @Html.DropDownListFor(m => m.DesignationId,
+                            new SelectList(ViewBag.DesignationList, "DropdownValue", "DropdownText"),
+                            "-- Select Designation --",
+                            new { @class = "form-control" })
+                    </td>
+                </tr>
+                <tr>
+                    <th>Department</th>
+                    <td>
+                        @Html.DropDownListFor(m => m.DepartmentId,
+                            new SelectList(ViewBag.DepartmentList, "DropdownValue", "DropdownText"),
+                            "-- Select Department --",
+                            new { @class = "form-control" })
+                    </td>
+                    <th>Category</th>
+                    <td>
+                        @Html.DropDownListFor(m => m.CategoryId,
+                            new SelectList(ViewBag.CategoryList, "DropdownValue", "DropdownText"),
+                            "-- Select Category --",
+                            new { @class = "form-control" })
+                    </td>
+                </tr>
+                <tr>
+                    <th>Week Off</th>
+                    <td>
+                        @Html.DropDownListFor(m => m.WeekOffId,
+                            new SelectList(ViewBag.WeekOffList, "DropdownValue", "DropdownText"),
+                            "-- Select Week Off --",
+                            new { @class = "form-control" })
+                    </td>
+                    <th>Contractor</th>
+                    <td>
+                        @Html.DropDownListFor(m => m.ContractorId,
+                            new SelectList(ViewBag.ContractorList, "DropdownValue", "DropdownText"),
+                            "-- Select Contractor --",
+                            new { @class = "form-control" })
+                    </td>
+                </tr>
+                <tr>
+                    <th>Type of Staff</th>
+                    <td>
+                        @Html.DropDownListFor(m => m.StaffId,
+                            new SelectList(ViewBag.StaffTypeList, "DropdownValue", "DropdownText"),
+                            "-- Select Staff Type --",
+                            new { @class = "form-control" })
+                    </td>
+                    <th>Pay Type</th>
+                    <td>
+                        @Html.DropDownListFor(m => m.PayTypeId,
+                            new SelectList(ViewBag.PayTypeList, "DropdownValue", "DropdownText"),
+                            "-- Select Pay Type --",
+                            new { @class = "form-control" })
+                    </td>
+                </tr>
+                <tr>
+                    <th>Unit</th>
+                    <td>
+                        @Html.DropDownListFor(m => m.UnitId,
+                            new SelectList(ViewBag.UnitList, "DropdownValue", "DropdownText"),
+                            "-- Select Unit --",
+                            new { @class = "form-control" })
+                    </td>
+                    <th>Leave Rule</th>
+                    <td>
+                        @Html.DropDownListFor(m => m.LeaveId,
+                            new SelectList(ViewBag.LeaveRuleList, "DropdownValue", "DropdownText"),
+                            "-- Select Leave Rule --",
+                            new { @class = "form-control" })
+                    </td>
+                </tr>
+                <tr>
+                    <th>Date of Joining</th>
+                    <td>
+                        @Html.TextBoxFor(m => m.DateofJoin, "{0:yyyy-MM-dd}", new { @class = "form-control", type = "date" })
+                    </td>
+                    <th>CTC</th>
+                    <td>
+                        @Html.TextBoxFor(m => m.CTC, new { @class = "form-control", type = "number", step = "1" })
+                    </td>
+                </tr>
+                <tr>
+                    <th>Gross Amount</th>
+                    <td>
+                        @Html.TextBoxFor(m => m.GrossAmount, new { @class = "form-control", type = "number", step = "1" })
+                    </td>
+                    <th>Balance</th>
+                    <td>
+                        @Html.TextBoxFor(m => m.Balance, new { @class = "form-control", type = "number", step = "1" })
+                    </td>
+                </tr>
+                <tr>
+                    <th>PAN No</th>
+                    <td>
+                        @Html.TextBoxFor(m => m.PanNo, new { @class = "form-control", placeholder = "PAN Number" })
+                    </td>
+                    <th>Aadhaar No</th>
+                    <td>
+                        @Html.TextBoxFor(m => m.AadharNo, new { @class = "form-control", placeholder = "12 digit Aadhaar", maxlength = "12" })
+                    </td>
+                </tr>
+                <tr>
+                    <th>PF Account No</th>
+                    <td>
+                        @Html.TextBoxFor(m => m.PFAccNo, new { @class = "form-control" })
+                    </td>
+                    <th>ESIC Account No</th>
+                    <td>
+                        @Html.TextBoxFor(m => m.ESICACCNO, new { @class = "form-control" })
+                    </td>
+                </tr>
+                <tr>
+                    <th>Temporary Address</th>
+                    <td>
+                        @Html.TextAreaFor(m => m.TempAddress, new { @class = "form-control", rows = "2" })
+                    </td>
+                    <th>Permanent Address</th>
+                    <td>
+                        @Html.TextAreaFor(m => m.PermanentAddress, new { @class = "form-control", rows = "2" })
+                    </td>
+                </tr>
+                <tr>
+                    <th>Training Details</th>
+                    <td>
+                        @Html.TextAreaFor(m => m.TrainingDetails, new { @class = "form-control", rows = "2" })
+                    </td>
+                    <th>Asset</th>
+                    <td>
+                        @Html.TextBoxFor(m => m.Asset, new { @class = "form-control" })
+                    </td>
+                </tr>
+                <tr>
+                    <th>Document Name</th>
+                    <td>
+                        @Html.TextBoxFor(m => m.DocumentName, new { @class = "form-control" })
+                    </td>
+                    <th>Auto Mail</th>
+                    <td>
+                        @Html.TextBoxFor(m => m.AutoMail, new { @class = "form-control" })
+                    </td>
+                </tr>
+                <tr>
+                    <th>Is Left</th>
+                    <td>
+                        @Html.TextBoxFor(m => m.IsLeft, new { @class = "form-control" })
+                    </td>
+                    <th>Left Date</th>
+                    <td>
+                        @Html.TextBoxFor(m => m.LeftDate, "{0:yyyy-MM-dd}", new { @class = "form-control", type = "date" })
+                    </td>
+                </tr>
+                <tr>
+                    <th>Appraisal History</th>
+                    <td colspan="3">
+                        @Html.TextAreaFor(m => m.ApprasalHistory, new { @class = "form-control", rows = "2" })
+                    </td>
+                </tr>
+                <tr>
+                    <td colspan="4" class="text-center" style="padding-top:20px;">
+                        <button type="submit" class="btn btn-primary">
+                            <i class="fa fa-save"></i> Save Employee
+                        </button>
+                        <button type="button" class="btn btn-default" data-dismiss="modal">
+                            Close
+                        </button>
+                    </td>
+                </tr>
+            </table>
+        </div>
+    }
+</div>

@@ -1,0 +1,309 @@
+﻿@model StandardMetals.MODEL.SupplierMasterModel
+
+@{
+    ViewBag.Title = "EditSupplier";
+}
+
+@Scripts.Render("~/bundles/jqueryval")
+
+<div class="modal-body form-group-sm">
+
+
+    @using (Html.BeginForm("UpdateSupplier", "Master", FormMethod.Post))
+    {
+        @Html.AntiForgeryToken()
+
+        @Html.HiddenFor(m => m.Id)
+
+        <div class="box-body">
+
+            <table class="table-condensed table-hover table-responsive" width="100%">
+
+                <!-- ROW 1 -->
+
+                <tr>
+                    <th width="15%">
+                        @Html.LabelFor(m => m.SuppCode, "Supplier Code")
+                    </th>
+
+                    <td width="35%">
+                        @Html.TextBoxFor(m => m.SuppCode, new { @class = "form-control", placeholder = "Supplier Code", @readonly = "readonly" })
+
+                        @Html.ValidationMessageFor(m => m.SuppCode, "", new { @class = "text-danger" })
+                    </td>
+
+                    <th width="15%">
+                        @Html.LabelFor(m => m.SuppName, "Supplier Name")
+                    </th>
+
+                    <td width="35%">
+                        @Html.TextBoxFor(m => m.SuppName, new { @class = "form-control", placeholder = "Supplier Name" })
+
+                        @Html.ValidationMessageFor(m => m.SuppName, "", new { @class = "text-danger" })
+                    </td>
+                </tr>
+
+                <!-- ROW 2 -->
+
+                <tr>
+                    <th>
+                        @Html.LabelFor(m => m.ContactPerson)
+                    </th>
+
+                    <td>
+                        @Html.TextBoxFor(m => m.ContactPerson, new { @class = "form-control", placeholder = "Contact Person" })
+
+                        @Html.ValidationMessageFor(m => m.ContactPerson, "", new { @class = "text-danger" })
+                    </td>
+
+                    <th>
+                        @Html.LabelFor(m => m.BranchName, "Branch")
+                    </th>
+
+                    <td>
+                        @Html.TextBoxFor(m => m.BranchName, new { @class = "form-control", placeholder = "Branch" })
+
+                        @Html.ValidationMessageFor(m => m.BranchName, "", new { @class = "text-danger" })
+                    </td>
+                </tr>
+
+                <!-- ROW 3 -->
+
+                <tr>
+                    <th>
+                        @Html.LabelFor(m => m.Address1, "Address 1")
+                    </th>
+
+                    <td>
+                        @Html.TextBoxFor(m => m.Address1, new { @class = "form-control", placeholder = "Address 1" })
+                    </td>
+
+                    <th>
+                        @Html.LabelFor(m => m.Address2, "Address 2")
+                    </th>
+
+                    <td>
+                        @Html.TextBoxFor(m => m.Address2, new { @class = "form-control", placeholder = "Address 2" })
+                    </td>
+                </tr>
+
+                <!-- ROW 4 -->
+
+                <tr>
+                    <th>
+                        @Html.LabelFor(m => m.CountryId, "Country")
+                    </th>
+
+                    <td>
+                        @Html.DropDownListFor(m => m.CountryId,
+                            new SelectList(
+                                ViewBag.CountryList,
+                                "CountryID",
+                                "CountryName",
+                                Model.CountryId),
+                            "-- Select Country --",
+                            new { @class = "form-control", id = "CountryId" })
+
+                        @Html.ValidationMessageFor(m => m.CountryId, "", new { @class = "text-danger" })
+                    </td>
+
+                    <th>
+                        @Html.LabelFor(m => m.StateId, "State")
+                    </th>
+
+                    <td>
+                        @Html.DropDownListFor(m => m.StateId,
+                            new SelectList(
+                                ViewBag.StateList,
+                                "StateID",
+                                "StateName",
+                                Model.StateId),
+                            "-- Select State --",
+                            new { @class = "form-control", id = "StateId" })
+
+                        @Html.ValidationMessageFor(m => m.StateId, "", new { @class = "text-danger" })
+                    </td>
+                </tr>
+
+                <!-- ROW 5 -->
+
+                <tr>
+                    <th>
+                        @Html.LabelFor(m => m.CityId, "City")
+                    </th>
+
+                    <td>
+                        @Html.DropDownListFor(m => m.CityId,
+                            new SelectList(
+                                ViewBag.CityList,
+                                "CityID",
+                                "CityName",
+                                Model.CityId),
+                            "-- Select City --",
+                            new { @class = "form-control", id = "CityId" })
+
+                        @Html.ValidationMessageFor(m => m.CityId, "", new { @class = "text-danger" })
+                    </td>
+
+                    <th>
+                        @Html.LabelFor(m => m.PinCode)
+                    </th>
+
+                    <td>
+                        @Html.TextBoxFor(m => m.PinCode, new { @class = "form-control", placeholder = "Pin Code" })
+                    </td>
+                </tr>
+
+                <!-- ROW 6 -->
+
+                <tr>
+                    <th>
+                        @Html.LabelFor(m => m.EmailID, "Email ID")
+                    </th>
+
+                    <td>
+                        @Html.TextBoxFor(m => m.EmailID, new { @class = "form-control", placeholder = "Email ID" })
+                    </td>
+
+                    <th>
+                        @Html.LabelFor(m => m.Mobile)
+                    </th>
+
+                    <td>
+                        @Html.TextBoxFor(m => m.Mobile, new { @class = "form-control", placeholder = "Mobile" })
+                    </td>
+                </tr>
+
+                <!-- ROW 7 -->
+
+                <tr>
+                    <th>
+                        @Html.LabelFor(m => m.Telephone)
+                    </th>
+
+                    <td>
+                        @Html.TextBoxFor(m => m.Telephone, new { @class = "form-control", placeholder = "Telephone" })
+                    </td>
+
+                    <th>
+                        @Html.LabelFor(m => m.Fax)
+                    </th>
+
+                    <td>
+                        @Html.TextBoxFor(m => m.Fax, new { @class = "form-control", placeholder = "Fax" })
+                    </td>
+                </tr>
+
+                <!-- ROW 8 -->
+
+                <tr>
+                    <th>
+                        @Html.LabelFor(m => m.Website)
+                    </th>
+
+                    <td>
+                        @Html.TextBoxFor(m => m.Website, new { @class = "form-control", placeholder = "Website" })
+                    </td>
+
+                    <th>
+                        @Html.LabelFor(m => m.GSTIN)
+                    </th>
+
+                    <td>
+                        @Html.TextBoxFor(m => m.GSTIN, new { @class = "form-control", placeholder = "GSTIN" })
+                    </td>
+                </tr>
+
+                <!-- ROW 9 -->
+
+                <tr>
+                    <th>
+                        @Html.LabelFor(m => m.Remarks)
+                    </th>
+
+                    <td colspan="3">
+                        @Html.TextAreaFor(m => m.Remarks, new { @class = "form-control", rows = "2", placeholder = "Remarks" })
+                    </td>
+                </tr>
+
+                <!-- BUTTONS -->
+
+                <tr>
+                    <td colspan="4" class="text-center" style="padding-top:20px;">
+
+                        <button type="submit" class="btn btn-primary">
+                            <i class="fa fa-edit"></i> Update Supplier
+                        </button>
+
+                        <button type="button" class="btn btn-default" data-dismiss="modal">
+                            Close
+                        </button>
+
+                    </td>
+                </tr>
+
+            </table>
+
+        </div>
+    }
+
+</div>
+
+<script>
+    $(document).ready(function () {
+
+        $("#CountryId").change(function () {
+
+            var countryId = $(this).val();
+
+            $("#StateId").empty();
+            $("#StateId").append('<option value="">-- Select State --</option>');
+
+            $("#CityId").empty();
+            $("#CityId").append('<option value="">-- Select City --</option>');
+
+            if (countryId != "") {
+
+                $.getJSON('@Url.Action("GetStates", "Master")',
+                    { CountryId: countryId },
+                    function (data) {
+
+                        $.each(data, function (i, item) {
+
+                            $("#StateId").append(
+                                $('<option></option>').val(item.Value).text(item.Text)
+                            );
+
+                        });
+
+                    });
+            }
+        });
+
+        $("#StateId").change(function () {
+
+            var stateId = $(this).val();
+
+            $("#CityId").empty();
+            $("#CityId").append('<option value="">-- Select City --</option>');
+
+            if (stateId != "") {
+
+                $.getJSON('@Url.Action("GetCities", "Master")',
+                    { StateId: stateId },
+                    function (data) {
+
+                        $.each(data, function (i, item) {
+
+                            $("#CityId").append(
+                                $('<option></option>').val(item.Value).text(item.Text)
+                            );
+
+                        });
+
+                    });
+            }
+        });
+
+    });
+</script>

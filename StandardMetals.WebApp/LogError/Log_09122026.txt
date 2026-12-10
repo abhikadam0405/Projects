@@ -1,0 +1,63 @@
+Log Date = 09-12-2026 3.35.41 PM
+Step= Geting an Auto Gen code
+---------------------------------------xxxxxxxx------------------------------------
+Log Date = 09-12-2026 3.35.58 PM
+Step= Geting an Auto Gen code
+--------------------xxxxxxxx----------------------
+Log Date = 09-12-2026 3.36.26 PM
+Step= Geting an Auto Gen code
+--------------------xxxxxxxx----------------------
+----------------------------------Exception-----------------------------------------
+Log Date = 09-12-2026 3.36.29 PM
+Error = D:\SMERP\StandartMetalsERP\StandardMetals.WebApp\Views\Master\_CreateIndent.cshtml(232): error CS1503: Argument 3: cannot convert from 'object' to 'string'
+Stack Trace =    at System.Web.Compilation.AssemblyBuilder.Compile()
+   at System.Web.Compilation.BuildProvidersCompiler.PerformBuild()
+   at System.Web.Compilation.BuildManager.CompileWebFile(VirtualPath virtualPath)
+   at System.Web.Compilation.BuildManager.GetVPathBuildResultInternal(VirtualPath virtualPath, Boolean noBuild, Boolean allowCrossApp, Boolean allowBuildInPrecompile, Boolean throwIfNotFound, Boolean ensureIsUpToDate)
+   at System.Web.Compilation.BuildManager.GetVPathBuildResultWithNoAssert(HttpContext context, VirtualPath virtualPath, Boolean noBuild, Boolean allowCrossApp, Boolean allowBuildInPrecompile, Boolean throwIfNotFound, Boolean ensureIsUpToDate)
+   at System.Web.Compilation.BuildManager.GetVirtualPathObjectFactory(VirtualPath virtualPath, HttpContext context, Boolean allowCrossApp, Boolean throwIfNotFound)
+   at System.Web.Compilation.BuildManager.GetCompiledType(VirtualPath virtualPath)
+   at System.Web.Compilation.BuildManager.GetCompiledType(String virtualPath)
+   at System.Web.Mvc.BuildManagerWrapper.System.Web.Mvc.IBuildManager.GetCompiledType(String virtualPath)
+   at System.Web.Mvc.BuildManagerCompiledView.Render(ViewContext viewContext, TextWriter writer)
+   at System.Web.Mvc.ViewResultBase.ExecuteResult(ControllerContext context)
+   at System.Web.Mvc.ControllerActionInvoker.InvokeActionResult(ControllerContext controllerContext, ActionResult actionResult)
+   at System.Web.Mvc.ControllerActionInvoker.InvokeActionResultFilterRecursive(IList`1 filters, Int32 filterIndex, ResultExecutingContext preContext, ControllerContext controllerContext, ActionResult actionResult)
+   at System.Web.Mvc.ControllerActionInvoker.InvokeActionResultFilterRecursive(IList`1 filters, Int32 filterIndex, ResultExecutingContext preContext, ControllerContext controllerContext, ActionResult actionResult)
+   at System.Web.Mvc.ControllerActionInvoker.InvokeActionResultWithFilters(ControllerContext controllerContext, IList`1 filters, ActionResult actionResult)
+   at System.Web.Mvc.Async.AsyncControllerActionInvoker.<>c__DisplayClass3_6.<BeginInvokeAction>b__3()
+   at System.Web.Mvc.Async.AsyncControllerActionInvoker.<>c__DisplayClass3_1.<BeginInvokeAction>b__5(IAsyncResult asyncResult)
+---------------------------------------xxxxxxxx------------------------------------
+Log Date = 09-12-2026 3.37.25 PM
+Step= Geting an Auto Gen code
+--------------------xxxxxxxx----------------------
+Log Date = 09-12-2026 3.39.39 PM
+Step= Geting an Auto Gen code
+--------------------xxxxxxxx----------------------
+Log Date = 09-12-2026 3.41.23 PM
+Step= Geting an Auto Gen code
+--------------------xxxxxxxx----------------------
+Log Date = 09-12-2026 3.42.51 PM
+Step= Geting an Auto Gen code
+--------------------xxxxxxxx----------------------
+Log Date = 09-12-2026 3.46.17 PM
+Step= Geting an Auto Gen code
+--------------------xxxxxxxx----------------------
+Log Date = 09-12-2026 3.46.46 PM
+Step= Geting an Auto Gen code
+--------------------xxxxxxxx----------------------
+Log Date = 09-12-2026 3.47.10 PM
+Step= Geting an Auto Gen code
+--------------------xxxxxxxx----------------------
+Log Date = 09-12-2026 3.58.07 PM
+Step= Geting an Auto Gen code
+--------------------xxxxxxxx----------------------
+Log Date = 09-12-2026 3.59.05 PM
+Step= Geting an Auto Gen code
+--------------------xxxxxxxx----------------------
+Log Date = 09-12-2026 4.00.05 PM
+Step= Geting an Auto Gen code
+--------------------xxxxxxxx----------------------
+Log Date = 09-12-2026 4.01.18 PM
+Step= Geting an Auto Gen code
+--------------------xxxxxxxx----------------------

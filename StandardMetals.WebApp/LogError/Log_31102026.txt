@@ -1,0 +1,15 @@
+Log Date = 31-10-2026 3.18.12 PM
+Step= --ItemMAster List Open
+--------------------xxxxxxxx----------------------
+Log Date = 31-10-2026 3.18.12 PM
+Step= --GetallItemmaster BAL Called
+--------------------xxxxxxxx----------------------
+Log Date = 31-10-2026 3.18.12 PM
+Step= --GetAllItem DAL Fetching Data
+--------------------xxxxxxxx----------------------
+Log Date = 31-10-2026 3.18.17 PM
+Step= --GetAllItem Fill Fetched Data
+--------------------xxxxxxxx----------------------
+Log Date = 31-10-2026 3.18.17 PM
+Step= --GetAllItem DAL Fetched  Data returning
+--------------------xxxxxxxx----------------------

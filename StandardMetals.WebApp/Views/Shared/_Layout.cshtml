@@ -1,0 +1,218 @@
+﻿
+@using System.Collections;
+@using System.Collections.Generic;
+@using System.Data;
+@using System.Configuration;
+@using System.Linq;
+<!DOCTYPE html>
+<html>
+<head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>SM | Home</title>
+    <script src="~/Scripts/jquery-3.3.1.js"></script>
+    <script src="~/Scripts/bootstrap.min.js"></script>
+    <script type="text/javascript">
+
+        var API_URL = '@ConfigurationManager.AppSettings["APIURL"]';
+        var Token = '@Session["Token"]';
+        var BranchName = '@Session["Branch"]';
+
+    </script>
+</head>
+<style>
+    html, body {
+        margin: 0 !important;
+        padding: 0 !important;
+    }
+
+    .form-content {
+        margin-top: 0 !important;
+        padding-top: 0 !important;
+        overflow-y: auto;
+        height: calc(100vh - 60px);
+    }
+</style>
+<body class="hold-transition skin-blue sidebar-mini">
+    <div class="wrapper">
+        <!-- Main Header -->
+        <header runat="server" class="main-header">
+            <div id="Div1" runat="server">
+            </div>
+            <!-- Logo -->
+            <a href="#" class="logo">
+                <span class="logo-mini"><b>SM</b></span>
+                <span class="logo-lg">
+                    <b>Standard Metals</b>
+                </span>
+            </a>
+            <!-- Header Navbar -->
+            <nav class="navbar navbar-static-top" role="navigation">
+                <!-- Sidebar toggle button -->
+                <a href="#" class="sidebar-toggle"
+                   data-toggle="push-menu" role="button">
+                    <span class="sr-only">Toggle navigation</span>
+                </a>
+                <!-- Navbar Right Menu -->
+                <div class="navbar-custom-menu"
+                     style="background-color:transparent">
+                    <ul class="nav navbar-nav">
+                        <!-- User Account Menu -->
+                        <li class="dropdown user user-menu">
+                            <strong>
+                                Language:
+
+                                <asp:DropDownList ID="ddlLanguages"
+                                                  runat="server"
+                                                  AutoPostBack="true">
+                                    <asp:ListItem Text="English" Value="en-US" />
+                                    <asp:ListItem Text="French" Value="fr" />
+                                    <asp:ListItem Text="Marathi" Value="mr-IN" />
+                                    <asp:ListItem Text="Hindi" Value="hi-IN" />
+                                </asp:DropDownList>
+                            </strong>
+                            <a href="#" class="dropdown-toggle"
+                               data-toggle="dropdown">
+                                <strong>
+                                    <span class="hidden-xs">
+                                        User Name: @Session["Username"]
+                                    </span>
+                                </strong>
+                                <strong>
+                                    <span class="hidden-xs"
+                                          style="padding-left:5px">
+                                        Branch Name: @Session["Branch"]
+                                    </span>
+                                </strong>
+                                <br />
+                                <strong>
+                                    <span class="hidden-xs">
+                                        LogIn Date: @DateTime.Now
+                                    </span>
+                                </strong>
+                            </a>
+                            @Html.ActionLink("Sign Out", "Login", "Account")
+                        </li>
+                    </ul>
+                </div>
+            </nav>
+        </header>
+        <!-- Left Side Sidebar -->
+        <aside class="main-sidebar">
+            <section class="sidebar">
+                <!-- Sidebar Menu -->
+                <ul class="sidebar-menu" data-widget="tree">
+                    <li class="header">Main Navigation</li>
+                    <!-- Dashboard -->
+                    <li>
+                        @Html.ActionLink(
+                            "DashBoard",
+                            "DefaultDashboard",
+                            "Master",
+                            null,
+                            new { @class = "fa fa-dashboard text-yellow font-weight-bold" }
+                        )
+                    </li>
+                    <!-- Dynamic Master and SubMenu Binding -->
+                    @{
+                        List<StandardMetals.MODEL.LoginDetailsModel> menuDt =
+                            Session["MenuSubMenu"] as
+                            List<StandardMetals.MODEL.LoginDetailsModel>;
+
+                        if (menuDt == null)
+                        {
+                            menuDt = new List<StandardMetals.MODEL.LoginDetailsModel>();
+                        }
+
+                        // Get distinct Master Menus
+                        var masterMenu = menuDt
+                            .GroupBy(m => new
+                            {
+                                m.MasterMenuId,
+                                m.MenuName
+                            })
+                            .Select(g => g.First())
+                            .ToList();
+                    }
+                    @foreach (var data in masterMenu)
+                    {
+                        <li class="treeview">
+                            <a href="#">
+                                <i class="fa fa-circle-o text-aqua"></i>
+                                <span>@data.MenuName</span>
+                                <span class="pull-right-container">
+                                    <i class="fa fa-angle-left pull-right"></i>
+                                </span>
+                            </a>
+                            @{
+                                // Get submenu for current Master Menu
+
+                                var submenu = menuDt
+                                    .Where(m =>
+                                        m.MasterMenuId == data.MasterMenuId
+                                    )
+                                    .GroupBy(m => new
+                                    {
+                                        m.SubMenuName,
+                                        m.SubMasterMenuId,
+                                        m.MenuLink
+                                    })
+                                    .Select(g => g.First())
+                                    .ToList();
+                            }
+                            <ul class="treeview-menu">
+                                @foreach (var subdata in submenu)
+                                {
+                                    <li>
+                                        <a href="@Url.Content(subdata.MenuLink)">
+                                            <i class="fa fa-circle-o"></i>
+                                            @subdata.SubMenuName
+                                        </a>
+                                    </li>
+                                }
+                            </ul>
+                        </li>
+                    }
+                </ul>
+                <!-- End Sidebar Menu -->
+            </section>
+        </aside>
+        <!-- Content Wrapper -->
+        <div class="content-wrapper">
+            <!-- Content Header -->
+            <section class="content-header">
+                <h1></h1>
+            </section>
+            <!-- Main Content -->
+            <section class="content container-fluid">
+                @RenderBody()
+            </section>
+        </div>
+        <!-- Main Footer -->
+        <footer class="main-footer">
+            <div class="pull-right hidden-xs">
+                Developed by NextGen SoftTech, Pune
+            </div>
+            <strong>
+                Copyright &copy; 2017
+
+                <a href="http://books.standardmetalspune.com"
+                   target="_blank">
+                    Standard Metals
+                </a>.
+            </strong>
+            All rights reserved.
+
+        </footer>
+    </div>
+    <!-- CSS and Scripts -->
+    @Styles.Render("~/bower_componentsDistCSS")
+    @Styles.Render("~/Content/css")
+    @Scripts.Render("~/bundles/modernizr")
+    @Scripts.Render("~/bundles/jqueryval")
+    <link rel="stylesheet"
+          href="https://fonts.googleapis.com/css?family=Source+Sans+Pro:300,400,600,700,300italic,400italic,600italic"
+          type="text/css" />
+    @RenderSection("HeadScripts", required: false)
+</body>
+</html>
